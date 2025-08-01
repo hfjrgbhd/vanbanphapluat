@@ -1,0 +1,619 @@
+Index: 188290
+Tiêu đề: Quyết định 2480/QĐ-TCĐBVN năm 2021 về công bố giao thức truyền dữ liệu hình ảnh camera lắp trên ô tô kinh doanh vận tải về máy chủ của Tổng cục Đường bộ Việt Nam
+Loại văn bản: Quyết định
+Số hiệu: 2480/QĐ-TCĐBVN
+Ngày ban hành: 24/05/2021
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Văn Huyện
+Nơi ban hành: Tổng cục đường bộ Việt Nam
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT
+ĐỊNH
+VỀ
+VIỆC CÔNG BỐ GIAO THỨC TRUYỀN DỮ LIỆU HÌNH ẢNH TỪ CAMERA LẮP TRÊN XE Ô TÔ KINH
+DOANH VẬN TẢI VỀ MÁY CHỦ CỦA TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM.
+TỔNG CỤC TRƯỞNG TỔNG CỤC ĐƯỜNG
+BỘ VIỆT NAM
+Căn cứ Luật Công nghệ thông tin số
+67/2006/QH11 ngày 29/6/2006;
+Căn cứ Luật An toàn thông tin mạng số
+86/2015/QH13 ngày 19/11/2015;
+Căn cứ Nghị định số 10/2020/NĐ-CP  ngày
+17/01/2020 của Chính phủ quy định về kinh doanh và điều kiện kinh doanh vận tải
+bằng xe ô tô;
+Căn cứ Thông tư số 12/2020/TT-BGTVT 
+ngày 29/5/2020 của Bộ trưởng Bộ Giao thông vận tải quy định về tổ chức, quản lý,
+hoạt động vận tải bằng xe ô tô và dịch vụ hỗ trợ vận tải đường bộ;
+Căn cứ Thông tư số 02/2021/TT-BGTVT 
+ngày 04/2/2021 của Bộ trưởng Bộ Giao thông vận tải sửa đổi, bổ sung một số điều
+của Thông tư số 12/2020/TT-BGTVT  ngày 29/5/2020 của Bộ trưởng Bộ Giao thông vận
+tải quy định về tổ chức, quản lý, hoạt động vận tải bằng xe ô tô và dịch vụ hỗ
+trợ vận tải đường bộ;
+Căn cứ Quyết định số 35/2018/QĐ-TTg 
+ngày 14/08/2018 của Thủ tướng Chính phủ quy định chức năng, nhiệm vụ, quyền hạn
+và cơ cấu tổ chức của Tổng cục đường bộ Việt Nam trực thuộc Bộ giao thông vận
+tải;
+Theo đề nghị của Vụ trưởng Vụ Vận tải
+và Vụ trưởng Vụ Khoa học công nghệ, Môi trường và Hợp tác quốc tế.
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này “Giao thức truyền dữ
+liệu hình ảnh từ camera lắp trên xe ô tô kinh doanh vận tải về máy chủ của Tổng
+cục Đường bộ Việt Nam (Phiên bản 1.1-2021)”.
+Giao thức truyền dữ liệu hình ảnh từ camera
+lắp trên xe ô tô kinh doanh vận tải sẽ được tiếp tục cập nhật, bổ sung, sửa đổi
+để phù hợp với xu thế phát triển khoa học công nghệ và trong quá trình triển
+khai hệ thống xử lý dữ liệu hình ảnh từ camera của Tổng cục Đường bộ Việt Nam.
+Điều 2. Quyết định này có hiệu lực kể từ ngày ký.
+Điều 3. Vụ trưởng các Vụ: Vận tải; KHCN, MT&HTQT; Tổ chức - Hành
+chính; Pháp chế - Thanh tra và Thủ trưởng các cơ quan, đơn vị có liên quan chịu
+trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+GIAO
+THỨC TRUYỀN DỮ LIỆU HÌNH ẢNH TỪ CAMERA
+VỀ
+MÁY CHỦ CỦA TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM.
+(phiên bản 1.1-2021)
+(Kèm theo Quyết định số 2480/QĐ-TCĐBVN ngày 24/5/2021)
+Lịch sử biên soạn tài liệu:
+<jsontable name="bang_2"> </jsontable>
+Giải thích từ ngữ:
+1. Đơn vị kinh doanh vận tải/Đơn vị cung cấp
+dịch vụ truyền dữ liệu sau đây gọi chung là Đơn vị truyền dữ liệu.
+2. GTVT: Giao thông vận tải.
+3. ĐBVN: Đường bộ Việt Nam.
+ 
+Mục lục
+1. Mô hình kết nối, truyền dữ liệu
+hình ảnh từ camera
+1.1. Mô hình tổng thể hệ thống xử lý
+dữ liệu
+1.2. Lưu đồ truyền dữ liệu hình ảnh về
+máy chủ của Tổng cục ĐBVN
+1.3. Quy trình đối với Đơn vị truyền
+dữ liệu tham gia vào hệ thống
+2. Hướng dẫn về truyền dữ liệu
+2.1. Các yêu cầu chung
+2.2. Yêu cầu đối với dữ liệu khi
+truyền
+2.3. Các bước của quá trình truyền dữ
+liệu
+2.4. Đăng nhập và duy trì phiên truyền
+dữ liệu
+2.5. Các phương thức truyền dữ liệu
+2.6. Truyền lại dữ liệu
+2.7. Đối soát dữ liệu
+2.8. Danh sách các lỗi được trả về và
+nguyên nhân
+3. Nghiệp vụ phát sinh trong quá trình
+truyền dữ liệu
+3.1. Quy trình truyền lại dữ liệu
+3.2. Quy trình chuyển đổi đơn vị
+truyền dữ liệu
+3.3. Quy trình thực hiện đổi đầu mối
+liên hệ
+3.4. Đầu mối liên hệ tại Tổng cục ĐBVN
+Phụ lục 1: Giấy đăng ký kết nối truyền
+dữ liệu
+Phụ lục 2: Một số hướng dẫn lắp đặt
+camera (nội dung dùng để tham khảo)
+1. Hướng dẫn lắp đặt camera đảm bảo quan sát
+được toàn bộ quá trình làm việc của người lái xe
+2. Hướng dẫn lắp đặt camera đảm bảo quan sát
+được khoang hành khách trên xe
+3. Hướng dẫn lắp đặt camera đảm bảo quan sát
+được cửa lên xuống của xe
+ 
+1. Mô hình kết nối,
+truyền dữ liệu hình ảnh từ camera
+1.1. Mô hình tổng thể hệ thống xử lý
+dữ liệu
+
+Hình 1 - Mô
+hình hệ thống truyền dữ liệu
+Diễn giải mô hình truyền dữ liệu từ các Đơn
+vị kinh doanh vận tải/Đơn vị cung cấp dịch vụ truyền dữ liệu về máy chủ Tổng
+cục Đường bộ Việt Nam (ĐBVN):
+- Đơn vị tham gia tại mô hình gồm: Đơn vị
+kinh doanh vận tải/ Đơn vị cung cấp dịch vụ truyền dữ liệu; Sở GTVT các tỉnh,
+thành phố trực thuộc TW; Bộ GTVT; Cảnh sát giao thông.
+- Dữ liệu hình ảnh và thông tin đính kèm từ
+đầu ghi camera được truyền về máy chủ của Đơn vị truyền dữ liệu. Dữ liệu tại
+đầu ghi và dữ liệu tại máy chủ của Đơn vị truyền dữ liệu được lưu tối thiểu 72h
+gần nhất.
+- Khi máy chủ Đơn vị truyền dữ liệu nhận được
+dữ liệu thì đơn vị truyền dữ liệu phải có trách nhiệm chuyển tiếp dữ liệu cho
+máy chủ Tổng cục ĐBVN trong thời gian không quá 2 phút.
+- Mỗi Đơn vị truyền dữ liệu được cấp một tài
+khoản truy cập, kết nối và truyền dữ liệu về máy chủ của Tổng cục ĐBVN.
+- Đơn vị truyền dữ liệu phải thông báo danh
+sách địa chỉ IP được phép truyền dữ liệu lên máy chủ Tổng cục ĐBVN. Để đảm bảo yêu
+cầu về bảo mật dữ liệu trong quá trình truyền nhận, chỉ có những địa chỉ IP đã
+đăng ký được phép truy cập; địa chỉ IP máy chủ của Đơn vị truyền dữ liệu phải
+đặt tại Việt Nam theo quy định của Luật An ninh mạng.
+- Đơn vị truyền dữ liệu có trách nhiệm bảo
+mật thông tin đăng nhập, thông tin quản lý khác. Có trách nhiệm thay đổi thông
+tin password định kỳ theo khuyến cáo tại Tiêu chuẩn cơ sở về An toàn thông tin
+của Bộ Thông tin và Truyền thông.
+- Thông tin, dữ liệu hình ảnh truyền về máy
+chủ của Tổng cục ĐBVN phải đảm bảo tuân thủ đúng quy định tại Thông tư
+02/2020/TT-BGTVT  và Thông tư 02/2021/TT- BGTVT.
+1.2. Lưu đồ truyền dữ liệu hình ảnh về
+máy chủ của Tổng cục ĐBVN
+
+Hình 2 - Lưu
+đồ truyền dữ liệu
+1.3. Quy trình đối với Đơn vị truyền
+dữ liệu tham gia vào hệ thống
+- Bước 1: Đơn vị truyền dữ
+liệu gửi văn bản đăng ký khởi tạo tài khoản tới Tổng cục ĐBVN (qua Vụ Vận tải). Danh sách
+các tài liệu tham khảo mục 1.1 về các yêu cầu cần thiết với Đơn vị truyền dữ
+liệu đăng ký truyền dẫn.
+- Bước 2: Đơn vị truyền dữ
+liệu gửi email đến địa chỉ camera.drvn@gmail.com.
+o Tiêu đề: “Đề nghị khởi tạo tài khoản truyền
+dữ liệu lên Tổng cục ĐBVN”
+o Nội dung: tại Phụ lục 1 kèm theo.
+- Bước 3: Tổng cục ĐBVN kiểm
+tra thông tin, cấp khởi tạo tài khoản và cung cấp mẫu code, gửi thông tin kênh
+truyền cho đơn vị qua email đã đăng ký bao gồm các nội dung sau:
+o Thông tin kênh truyền: địa chỉ URL của kênh
+truyền
+o Thông tin tài khoản truyền dữ liệu lên Hệ
+thống: Username / password
+o Thông tin truy cập website:
+https://camera.drvn.gov.vn
+■ Username/password:
+- Bước 4: Đơn vị truyền dữ
+liệu kiểm tra thông tin ở Bước 3, thực hiện truyền thử dữ liệu của 1 xe.
+- Bước 6: Bộ phận kỹ thuật
+kiểm tra việc truyền dữ liệu của Đơn vị truyền dữ liệu, yêu cầu chỉnh sửa (nếu
+có); thực hiện thông báo qua Email cho đơn vị truyền dữ liệu về việc chính thức
+sau khi kiểm tra dữ liệu đã phù hợp với quy định và yêu cầu về truyền dữ liệu.
+2. Hướng dẫn về
+truyền dữ liệu
+2.1. Các yêu cầu
+chung
+<jsontable name="bang_3"> </jsontable>
+Bảng 1 - Yêu
+cầu chung cho việc truyền dữ liệu.
+Dữ liệu trả về cho Đơn vị truyền dữ liệu có
+định dạng chung như sau:
+<jsontable name="bang_4"> </jsontable>
+• Lưu ý: Do cần thời gian kết nối và thời
+gian xử lý yêu cầu nên kết quả trả về có thể phải chờ 1 khoảng thời gian
+(khuyến nghị Đơn vị truyền dữ liệu nên đề thời gian timeout khi gửi yêu cầu
+khoảng 60-120 giây).
+
+Hình 3 - Mô
+hình RESTful API
+2.2. Yêu cầu đối với
+dữ liệu khi truyền
+a) Bảo mật kênh truyền bằng HTTPS.
+Áp dụng đối với máy chủ của Đơn vị truyền dữ
+liệu tham gia truyền dữ liệu và máy chủ của Tổng cục ĐBVN.
+b) Bảo mật bằng IP.
+- Đơn vị truyền dữ liệu phải đăng ký danh
+sách IP tại Việt Nam với Tổng cục ĐBVN. Các IP không được đăng ký sẽ không tham
+gia truyền dữ liệu đến máy chủ của Tổng cục ĐBVN.
+- Khi có sự thay đổi, bổ sung IP, Đơn vị
+truyền dữ liệu phải thông báo cho Tổng cục ĐBVN trước khi thực hiện truyền dữ
+liệu.
+c) Bảo mật JWT.
+Sử dụng phương thức bảo mật là JWT (JSON Web
+Token).
+Tham khảo:
+https://aita.gov.vn/ma-thong-bao-web-json-%E2%80%93-json-web-token-jwt. "Ngoài
+yếu tố bảo mật về quyền riêng tư, JWT gần như tuyệt đối an toàn nằm xác thực ủy
+quyền”
+
+Hình 4 - Chu
+trình các bước bảo mật bằng JWT
+Diễn giải chu trình các bước bảo mật bằng JWT
+tại Hình 4 như sau:
+• Bước 1: Người dùng (user) sử
+dụng trình duyệt web để đăng nhập theo tên đăng nhập và mật khẩu.
+• Bước 2: Máy chủ Tổng cục ĐBVN
+sẽ nhận được yêu cầu của người dùng, đồng thời kiểm tra thông tin về tên đăng
+nhập và mật khẩu, nếu đúng sẽ tạo một JWT bí mật và gửi về cho người dùng, nếu
+không quay lại bước 1.
+• Bước 3: Người dùng sẽ sử dụng
+mã JWT để tiếp tục sử dụng cho các yêu cầu kế tiếp trên máy chủ của Đơn vị
+truyền dữ liệu.
+• Bước 4: Máy chủ của Tổng cục
+ĐBVN sẽ không cần phải kiểm tra lại thông tin người dùng mà chỉ cần kiểm tra
+đúng JWT đã được cấp từ đó tăng tốc độ sử dụng trên miền giảm thời gian truy
+vấn.
+• Bước 5: Máy chủ Tổng cục ĐBVN
+kiểm tra chữ ký JWT, lấy thông tin người dùng từ JWT và gửi phản hồi lại cho
+người dùng.
+2.3. Các bước của quá
+trình truyền dữ liệu
+• Bước 1: Đơn vị truyền dữ liệu
+hoàn thành quá trình đăng ký cấp user với Tổng cục ĐBVN (qua Vụ vận tải). Sau
+bước này thì Đơn vị truyền dữ liệu có được user & password để truyền dữ
+liệu về máy chủ của Tổng cục ĐBVN.
+• Bước 2: Đơn vị truyền dữ liệu
+thực hiện login vào hệ thống của Tổng cục ĐBVN. Nếu đăng nhập thành công, Đơn
+vị truyền dữ liệu sẽ nhận được mã Token. Đây là mã bảo mật truyền dữ liệu qua
+lại giữa máy chủ của Đơn vị truyền dữ liệu và máy chủ của Tổng cục ĐBVN; mã
+Token là mã có thời hạn. Đơn vị truyền dữ liệu chú ý kiểm tra Token có hết hạn
+hay không trong quá trình truyền dữ liệu.
+• Bước 3: Khởi tạo quá trình
+truyền dữ liệu thông qua tập lệnh API được mô tả kèm theo tài liệu này. Đơn vị
+truyền dữ liệu tiến hành tra soát các thông tin mà hệ thống của Tổng cục ĐBVN
+trả về, nếu mã trả về là OK thì hệ thống của Tổng cục ĐBVN đã nhận được hình
+ảnh, nếu lỗi xảy ra thì Đơn vị truyền dữ liệu kiểm tra thông báo đi kèm về
+nguyên nhân gây lỗi để khắc phục.
+• Bước 4: Trong quá trình
+truyền dữ liệu, Đơn vị truyền dữ liệu định kỳ kiểm tra thông tin về trạng thái
+hệ thống của Tổng cục ĐBVN. Nếu hệ thống bận thì vui lòng chờ đến chu kỳ kiểm
+tra kế tiếp. Chỉ khi máy chủ của Tổng cục ĐBVN trả về trạng thái sẵn sàng nhận
+ảnh, khi đó Đơn vị truyền dữ liệu mới thực hiện truyền dữ liệu (các quá trình
+này được thực hiện tự động).
+• Bước 5: Lắp lại bước 3 và
+bước 4. Đơn vị truyền dữ liệu phải có hệ thống cảnh báo những ảnh lỗi và kiểm
+tra toàn bộ các ảnh lỗi hàng ngày để tránh trường hợp bị lỗi kéo dài. Tổng cục
+ĐBVN sẽ ghi nhận các ảnh lỗi này để đánh giá chất lượng truyền dẫn, ghi nhận
+hình ảnh của Đơn vị truyền dữ liệu.
+Một số lưu ý đối với Đơn vị truyền dữ liệu:
+- Thường xuyên kiểm tra thời gian của máy chủ
+truyền dẫn với máy chủ của Tổng cục ĐBVN để tránh trường hợp lệch thời gian.
+- Hàng ngày, Đơn vị truyền dữ liệu phải có
+trách nhiệm đối soát số lượng ảnh truyền hàng ngày (số lượng ảnh lỗi, số lượng
+ảnh truyền thành công) để tiến hành khắc phục ngay các trường hợp ảnh lỗi hoặc
+truyền thiếu dữ liệu. Trường hợp phải truyền lại dữ liệu, Đơn vị truyền dữ liệu
+thực hiện theo hướng dẫn ở Mục 3.1.
+- Kiểm tra định kỳ trạng thái
+truyền-nhận/bận/sẵn sàng của máy chủ để tránh trường hợp gây quá tải đường
+truyền.
+- Có cơ chế giám sát việc truyền-nhận dữ
+liệu, tránh truyền lặp dữ liệu số lượng lớn. Máy chủ Tổng cục ĐBVN có thể khóa
+tạm thời một user trong trường hợp thực hiện truyền sai quy định, truyền dữ
+liệu ảo, truyền dữ liệu quá lớn trong thời gian dài.
+2.4. Đăng nhập và duy
+trì phiên truyền dữ liệu
+a) Hàm đăng nhập
+<jsontable name="bang_5"> </jsontable>
+Bảng 2- Bảng
+mô tả hàm đăng nhập để truyền dữ liệu
+Một số lưu ý:
+- Trường hợp đăng nhập thành công thì hệ
+thống của Tổng cục ĐBVN sẽ trả về trường Token là giá trị mã bảo mật phiên hiện
+tại.
+- Trường hợp đăng nhập không thành công thì
+hệ thống của Tổng cục ĐBVN sẽ trả về mã lỗi. Tham khảo bảng mã trạng thái lỗi
+tại Mục 2.8.
+b) Hàm đăng xuất
+<jsontable name="bang_6"> </jsontable>
+Bảng 3 - Bảng
+mô tả hàm đăng xuất
+c) Hàm đổi mật khẩu
+<jsontable name="bang_7"> </jsontable>
+Bảng 4 - Bảng
+mô tả hàm đổi mật khẩu
+d) Hàm kiểm tra thời gian máy chủ
+<jsontable name="bang_8"> </jsontable>
+Bảng 5 - Bảng
+mô tả hàm kiểm tra thời gian của máy chủ
+2.5. Các phương thức
+truyền dữ liệu
+Đơn vị truyền dữ liệu lựa chọn 1 trong 2 phương
+thức truyền dữ liệu sau để thực hiện việc truyền dữ liệu về máy chủ của Tổng
+cục ĐBVN.
+a) Phương thức 1: Truyền dữ liệu bằng API
+dưới dạng Base64
+A1. Truyền một ảnh:
+<jsontable name="bang_9"> </jsontable>
+Bảng 6 - Bảng
+mô tả thông tin truyền dữ liệu của một ảnh được mã hóa dưới dạng Base64.
+Một số lưu ý:
+- Mỗi một ảnh được gắn với một ImageGuid do
+máy chủ của Đơn vị truyền dữ liệu tự sinh ra trước khi truyền dữ liệu về Tổng
+cục ĐBVN. ImageGuid này được dùng để đối soát về sau.
+- Tham khảo hàm kiểm tra trạng thái hệ thống
+(khuyến cáo kiểm tra 5 phút/lần). Đơn vị truyền dữ liệu chỉ thực hiện truyền dữ
+liệu khi trạng thái hệ thống sẵn sàng nhận ảnh.
+- Dữ liệu hình ảnh và thông tin đính kèm
+(gồm: số giấy phép người lái xe, biển số đăng ký xe (biển kiểm soát xe), vị trí
+(tọa độ GPS) của xe và thời gian) được truyền bởi những trường khác nhau trong
+JSON. Trường hợp các thông tin đã được ghi trên bề mặt ảnh thì dữ liệu của hình
+ảnh đó truyền về vẫn phải đính kèm theo các thông tin này.
+- Đơn vị truyền dữ liệu có trách nhiệm bảo
+mật đường link dạng HTTPS đến máy chủ của Đơn vị truyền dữ liệu chứa ảnh vừa
+truyền để phục vụ công tác đối sánh, kiểm tra, truy xuất dữ liệu khi cần.
+A2. Truyền một danh sách hình ảnh:
+<jsontable name="bang_10"> </jsontable>
+Bảng 7 - Bảng
+mô tả hàm truyền một danh sách hình ảnh được mã hóa dưới dạng Base64.
+Một số lưu ý:
+- Trong một phiên truyền dữ liệu về máy chủ
+Tổng cục ĐBVN có dung lượng tối đa 10MB. Dữ liệu hình ảnh có thể được tập hợp
+từ các xe khác nhau, từ các loại camera khác nhau trong cùng một Đơn vị truyền
+dữ liệu.
+- Tham khảo hàm kiểm tra trạng thái hệ thống
+(khuyến cáo kiểm tra 5 phút/lần). Đơn vị truyền dữ liệu chỉ thực hiện truyền dữ
+liệu khi trạng thái hệ thống sẵn sàng nhận ảnh.
+b) Phương thức 2: Truyền dữ liệu bằng API
+dưới dạng HTTP Multipart Form.
+B1. Truyền một ảnh
+<jsontable name="bang_11"> </jsontable>
+Bảng 8 - Bảng
+mô tả hàm truyền một ảnh được mã hóa dưới dạng HTTP Multipart Form.
+B2. Truyền một danh sách hình ảnh.
+<jsontable name="bang_12"> </jsontable>
+Bảng 9 - Bảng
+mô tả hàm truyền một danh sách hình ảnh dưới dạng HTTP Multipart Form.
+Một số lưu ý:
+- Trong một phiên truyền dữ liệu về máy chủ
+Tổng cục ĐBVN có dung lượng tối đa 10MB. Dữ liệu hình ảnh có thể được tập hợp từ
+các xe khác nhau, từ các loại camera khác nhau trong cùng một Đơn vị truyền dữ
+liệu.
+- Tham khảo hàm kiểm tra trạng thái hệ thống
+(khuyến cáo kiểm tra 5 phút/lần). Đơn vị truyền dữ liệu chỉ thực hiện
+truyền dữ liệu khi trạng thái hệ thống sẵn sàng nhận ảnh.
+- Tham khảo thêm source code về quy định
+truyền các params.
+c) Hàm lầy trạng thái hệ thống
+<jsontable name="bang_13"> </jsontable>
+Bảng 10- Bảng
+mô tả hàm lấy trạng thái máy chủ của Tổng cục ĐBVN.
+Danh sách các trạng thái hệ thống:
+- State = 1: Hệ thống hoạt động bình thường,
+sẵn sàng tiếp nhận dữ liệu.
+- State = 2: Hệ thống đang bận. Vui lòng kiểm
+tra chu kỳ cập nhật tiếp theo.
+2.6. Truyền lại dữ
+liệu
+Để thực hiện các bước của việc truyền lại dữ
+liệu, Đơn vị truyền dữ liệu tham khảo mục 3.2 trong tài liệu này.
+a) Truyền lại dữ liệu
+- Tương tự như hàm truyền dữ liệu của một
+ảnh. Vui lòng tham khảo quy trình truyền lại dữ liệu.
+- Chú ý hệ thống chỉ chấp nhận truyền lại dữ
+liệu cũ trong vòng 5 ngày.
+b) Truyền lại một danh sách hình ảnh
+- Tương tự như hàm truyền một danh sách hình
+ảnh. Vui lòng tham khảo quy trình truyền dữ liệu.
+- Chú ý hệ thống chì chấp nhận truyền lại dữ
+liệu cũ trong vòng 5 ngày.
+2.7. Đối soát
+dữ liệu
+a) Giao diện giám sát kết quả truyền dữ liệu
+theo ngày.
+Mỗi một Đơn vị truyền dữ liệu (ứng với một
+ProviderlD) sẽ được cung cấp 01 bộ user & password để truy cập trang theo
+dõi trạng thái truyền dữ liệu về máy chủ của Tổng cục ĐBVN qua email trong quá
+trình đăng ký tài khoản. Đơn vị truyền dữ liệu truy cập đề nhận những thông tin
+của Tổng cục ĐBVN và kiểm tra kết quả truyền dữ liệu hàng ngày phục vụ mục tiêu
+đối soát và so sánh.
+b) Hàm lấy kết quả nhận dữ liệu của máy chủ
+Tổng cục ĐBVN.
+<jsontable name="bang_14"> </jsontable>
+Bảng 11 -
+Bảng mô tả hàm lấy kết quả truyền-nhận từ Tổng cục ĐBVN
+c) Đối soát tự động
+<jsontable name="bang_15"> </jsontable>
+Bảng 12- Bảng
+mô tả hàm đối soát tự động
+Đơn vị truyền dữ liệu căn cứ vào danh sách
+ImageGuid mà máy chủ của Tổng cục ĐBVN đã trả về để so sánh với dữ liệu đang
+lưu trên máy chủ của Đơn vị truyền dữ liệu và tiến hành truyền bổ sung (nếu
+có).
+d) Hiển thị hình ảnh từ máy chủ Đơn vị truyền
+dữ liệu: Nội dung này phục vụ việc truy xuất, kiểm tra dữ liệu hình ảnh của một
+phương tiện bất kỳ trong trường hợp máy chủ của Tổng cục ĐBVN gặp sự cố kỹ
+thuật hoặc bảo trì, không bắt buộc Đơn vị truyền dữ liệu phải thực hiện cung
+cấp.
+- Đơn vị truyền dữ liệu gửi một link truy cập
+hình ảnh được lưu tại máy chủ của Đơn vị truyền dữ liệu khi truyền hình ảnh đến
+máy chủ của Tổng cục ĐBVN.
+- Đường link này được sử dụng để truy cập và
+hiển thị hình ảnh thông qua trình duyệt internet trong trường hợp máy chủ của
+Tổng cục ĐBVN đang trong thời gian bảo trì hoặc gặp sự cố hoặc cần phải kiểm
+tra, đối chiếu lại thông tin.
+- Đơn vị truyền dữ liệu có trách nhiệm bảo
+mật đường link và dữ liệu.
+e) Hàm tra cứu thông tin đơn vị truyền nhận
+<jsontable name="bang_16"> </jsontable>
+Bảng 13- Bảng
+mô tả hàm tra cứu đơn vị truyền-nhận.
+Một số lưu ý:
+- Hàm này cho phép kiểm tra thông tin một xe
+trên hệ thống của Tổng cục ĐBVN xem đã nhận đúng thông tin về đơn vị truyền dữ
+liệu hay chưa; phục vụ cho quá trình xác nhận Đơn vị truyền dữ liệu mới truyền
+dữ liệu về hệ thống của Tổng cục ĐBVN.
+- Số lượng yêu cầu tra cứu tối đa là 10.000
+yêu cầu/ngày/đơn vị.
+2.8. Danh sách các
+lỗi được trả về và nguyên nhân
+<jsontable name="bang_17"> </jsontable>
+Bảng 14: Danh
+sách các mã lỗi trả về bởi hệ thống và mô tả nguyên nhân (danh sách này sẽ được
+cập nhật bổ sung các lỗi trong quá trình thực hiện)
+3. Nghiệp vụ phát
+sinh trong quá trình truyền dữ liệu
+3.1. Quy trình truyền
+lại dữ liệu
+3.1.1. Đối tượng áp dụng
+Quy trình này áp dụng khi Đơn vị truyền dữ
+liệu gặp sự cố không truyền được dữ liệu, khi xe đi vào vùng mất sóng viễn
+thông hoặc khi hệ thống của Tổng cục gặp sự cố kỹ thuật không nhận được dữ
+liệu, khi đường truyền internet gặp sự số.
+3.1.2. Cách thức thực hiện
+a) Đối với Đơn vị truyền dữ liệu gặp sự cố
+không truyền được dữ liệu về máy chủ của Tổng cục ĐBVN trong thời gian từ 2
+ngày đến 5 ngày.
+Bước 1: Đơn vị truyền dữ liệu
+gửi yêu cầu lên Hệ thống của Tổng cục qua email: camera.drvn@gmail.com bao
+gồm các thông tin sau:
+o Tiêu đề: “Xin truyền lại dữ liệu từ ngày
+... đến ngày ... về Tổng cục ĐBVN”
+o Nội dung email bao gồm:
+■ Tên đơn vị truyền dữ liệu:
+■ Số điện thoại kỹ thuật:
+■ Danh sách xe cần truyền lại dữ liệu:
+■ Khoảng thời gian cần truyền lại dữ liệu:
+■ Lý do cần truyền lại dữ liệu:
+- Bước 2: Tổng cục ĐBVN xem
+xét và phê duyệt yêu cầu truyền lại dữ liệu. Nếu đồng ý sẽ thực hiện tiếp Bước
+3
+- Bước 3: Sau khi nhận được sự
+đồng ý từ Tổng cục ĐBVN, bộ phận hỗ trợ kỹ thuật sẽ gửi thông tin kênh truyền
+lại đến cho đơn vị truyền dữ liệu, bao gồm các nội dung sau: địa chỉnh kênh
+truyền, user & password.
+o Lưu ý: Các xe liệt kê trong danh sách xe
+cần truyền lại dữ liệu ở Bước 1 phải là các xe chưa được truyền dữ liệu lên Hệ
+thống trong khoảng thời gian đơn vị cần truyền lại dữ liệu (tránh tình trạng
+trùng lặp dữ liệu).
+o Khi đơn vị thực hiện truyền lại dữ liệu cần
+báo lại luồn vào số hotline trên hệ thống để bộ phận hỗ trợ kỹ thuật theo dõi
+xem truyền thành công chưa để có hướng xử lý kịp thời.
+o Dữ liệu truyền lại phải theo đúng trình tự
+thời gian
+- Bước 4: Khi Đơn vị truyền dữ
+liệu truyền lại dữ liệu xong cần báo ngay cho bộ phận hỗ trợ kỹ thuật qua
+email: camera.drvn@gmail.com, bộ phận hỗ
+trợ kỹ thuật sẽ thực hiện đóng kênh truyền lịch sử lại.
+b) Khi gặp sự cố không truyền được dữ liệu về
+máy chủ của Tổng cục ĐBVN trong thời gian dưới 2 ngày, Đơn vị truyền dữ liệu
+tiếp tục truyền dữ liệu đuổi theo trình tự thời gian từ thời điểm mất sóng đến
+hiện tại theo kênh đang truyền.
+Lưu ý: Việc truyền dữ liệu phải theo trình tự
+thời gian của gói tin
+3.2. Quy trình chuyển
+đổi đơn vị truyền dữ liệu
+3.2.1. Đối tượng áp dụng
+Áp dụng đối với xe đang có Đơn vị truyền dữ
+liệu truyền dữ liệu về hệ thống của Tổng cục ĐBVN cần chuyển đổi sang Đơn vị
+truyền dữ liệu mới.
+3.2.2. Cách thức thực hiện
+Bước 1: Đơn vị truyền dữ liệu
+gửi yêu cầu lên Hệ thống của Tổng cục ĐBVN qua email: camera.drvn@gmail.com bao
+gồm các thông tin sau:
+■ Tiêu đề: “Đề nghị chuyển đổi đơn vị truyền
+dữ liệu của xe có biển kiểm soát:
+■ Nội dung email bao gồm:
+• Ảnh chụp (hoặc bản scan) Biên bản nghiệm
+thu lắp đặt giữa đơn vị truyền dữ liệu và đơn vị vận tải (Biên bản phải có
+thông tin Biển số xe, chữ ký của Đơn vị truyền dữ liệu và khách hàng).
+• Ảnh chụp (hoặc bản scan) Giấy chứng nhận
+đăng ký xe.
+Lưu ý: Biên bản nghiệm thu của đại lý phải có
+kèm theo giấy ủy quyền lắp đặt, nghiệm thu của Đơn vị truyền dữ liệu.
+Bước 2: Sau khi nhận được
+yêu cầu, bộ phận hỗ trợ kỹ thuật của Tổng cục ĐBVN sẽ kiểm tra Biên bản nghiệm
+thu lắp đặt và giấy chứng nhận đăng ký xe. Nếu thông tin chính xác và trùng
+khớp sẽ tiến hành việc chuyển đổi trên Hệ thống của Tổng cục.
+Bước 3: Sau khi thực hiện
+chuyển đổi xong, Hệ thống sẽ gửi email cho Đơn vị truyền dữ liệu thông báo đã
+chuyển đổi thành công.
+3.3. Quy trình thực
+hiện đổi đầu mối liên hệ của đơn vị truyền dữ liệu
+3.3.1. Đối tượng áp dụng
+Áp dụng đối với trường hợp Đơn vị truyền dữ
+liệu thay đổi đầu mối làm việc với Bộ phận hỗ trợ kỹ thuật của Tổng cục ĐBVN.
+3.3.2. Cách thức thực hiện
+Khi thay đổi đầu mối liên hệ để xử lý các vấn
+đề về kỹ thuật liên quan đến việc truyền dữ liệu, Đơn vị truyền dữ liệu gửi
+thông tin đến Tổng cục ĐBVN qua email email: camera.drvn@gmail.com như sau:
+■ Tiêu đề: “Đề nghị thay đổi đầu mối liên hệ
+với Tổng cục ĐBVN”
+■ Nội dung email:
+1. Thông tin đầu mối liên hệ cũ
++ Họ tên nhân viên:
++ Số điện thoại liên hệ:
++ Địa chỉ Email:
+2. Thông tin đầu mối liên hệ mới
++ Họ tên nhân viên:
++ Số điện thoại liên hệ:
++ Địa chỉ Email:
+3.4. Đầu mối liên hệ
+tại Tổng cục ĐBVN.
+Trịnh Hữu Trung - Chuyên viên Vụ Vận tải.
+Số điện thoại: 0949 549 805.
+Địa chỉ Email: trinhhuutrung0712@gmail.com.
+ 
+PHỤ
+LỤC 1:
+GIẤY ĐĂNG KÝ
+KẾT NỐI TRUYỀN DỮ LIỆU.
+<jsontable name="bang_18"> </jsontable>
+ 
+GIẤY ĐĂNG KÝ
+KẾT NỐI TRUYỀN DỮ LIỆU VỀ HỆ THỐNG XỬ LÝ HÌNH ẢNH CAMERA
+CỦA TỔNG CỤC ĐBVN
+Kính gửi:
+Tổng cục Đường bộ Việt Nam.
+Thực hiện quy định tại Thông tư
+12/2020/TT-BGTVT  và Thông tư 02/2021/TT-BGTVT ,………. (Tên đơn vị) ……….đề nghị
+Tổng cục ĐBVN hỗ trợ để kết nối và thực hiện truyền dữ liệu về hệ thống xử lý
+dữ liệu hình ảnh từ Camera lắp trên xe của Tổng cục ĐBVN như sau:
+1. Tên đơn vị:
+2. Địa chỉ:
+3. Số điện thoại của Giám
+đốc:                             Email:
+4. Thông tin về thiết bị truyền dữ liệu
+- Tên chủng loại camera (CameralD):
+- Nhãn hiệu:
+- Địa chỉ nhà sản xuất:
+- Địa chỉ nhà nhập khẩu (nếu có):
+- Loại bộ nhớ:                                            
+Số kênh:
+5. Thông tin về máy chủ truyền dẫn (Hệ thống
+của Tổng cục chi tiếp nhận dữ liệu truyền về từ máy chủ có địa chỉ IP tại Việt
+Nam)
+5.1. Danh sách các địa chỉ IP:
+<jsontable name="bang_19"> </jsontable>
+ 
+<jsontable name="bang_20"> </jsontable>
+ 
+PHỤ
+LỤC 2:
+MỘT
+SỐ HƯỚNG DẪN LẮP ĐẶT CAMERA (NỘI DUNG DÙNG ĐỂ THAM KHẢO).
+Nội dung tại mục này dùng phục vụ cho các đơn
+vị kinh doanh vận tải, đơn vị cung cấp thiết bị, lắp đặt camera trên xe ô tô
+tham khảo (không bắt buộc) thực hiện lắp đặt camera trên xe để đạt được hình
+ảnh tốt nhất nhẩm đảm bảo quan sát được toàn bộ quá trình làm việc của lái xe,
+cửa lên xuống xe và khoang hành khách trên xe.
+1. Hướng dẫn lắp đặt
+camera đảm bảo quan sát được toàn bộ quá trình làm việc của người lái xe.
+- Vị trí lắp đặt mắt camera phải đảm bảo quan
+sát được hình ảnh khi người lái xe làm việc, hình ảnh phải đảm bảo nhìn thấy
+người lái xe từ phần bụng trở lên và tối thiểu 50% vô lăng điều khiển xe.
+- Vị trí lắp đặt camera tối ưu ở phía trước
+mặt người lái xe, nằm trong không gian góc α ≤ 80 độ (như hình vẽ dưới đây).
+Tùy theo loại mắt camera, đơn vị lắp đặt có thể lắp ở vị trí phía trên đầu
+người lái xe (trong khoảng từ vô lăng đến đầu xe).
+
+Hình ảnh minh họa như sau:
+
+2. Hướng dẫn lắp đặt
+camera đảm bảo quan sát được khoang hành khách trên xe
+- Vị trí lắp camera đảm bảo quan sát được tối
+thiểu toàn bộ không gian lối đi giữa của xe của khoang hành khách (1 hoặc 2 lối
+đi tùy theo từng loại xe).
+- Vị trí lắp đặt camera tối ưu ở phía đầu xe
+như hình vẽ. Tùy theo loại mắt camera, đơn vị lắp đặt có thể lắp ở vị trí trên
+nóc xe phía đầu xe.
+
+Hình ảnh minh họa (xe 1 lối đi, xe giường nằm
+2 lối đi giữa) như sau:
+
+ 
+3. Hướng dẫn lắp đặt
+camera đảm bảo quan sát được cửa lên xuống của xe.
+Vị trí lắp đặt camera phải đảm bảo quan sát
+được việc đóng, mở xe; đảm bảo quan
+sát được tối thiểu 30% hình ảnh cửa xe để quan sát hành khách lên, xuống xe.
+Hình ảnh minh họa (xe 1 cửa trên và xe 2
+cửa);
+
+Một số hình ảnh minh hoạ vị trí lắp 1
+mắt camera trên một số loại xe có thể quan sát được cả 3 yếu tố: hình ảnh làm
+việc của người lái xe, khoang hành khách và cửa lên xuống xe.

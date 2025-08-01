@@ -1,0 +1,635 @@
+Index: 96128
+Tiêu đề: Quyết định 418/QĐ-TCHQ năm 2011 Quy chế tạm thời trao đổi thông tin về thu nộp thuế, phí, lệ phí, các khoản thu khác của Ngân sách nhà nước và bảo lãnh thuế liên quan đến hoạt động xuất khẩu, nhập khẩu tại cổng thanh toán điện tử của Tổng cục Hải quan do Tổng cục trưởng Tổng cục Hải quan ban hành
+Loại văn bản: Quyết định
+Số hiệu: 418/QĐ-TCHQ
+Ngày ban hành: 21/03/2011
+Ngày hiệu lực: Đã biết
+Người ký: Hoàng Việt Cường
+Nơi ban hành: Tổng cục Hải quan
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC BAN HÀNH QUY CHẾ TẠM THỜI TRAO ĐỔI THÔNG TIN VỀ THU
+NỘP THUẾ HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU, PHÍ, LỆ PHÍ, CÁC KHOẢN THU KHÁC CỦA
+NGÂN SÁCH NHÀ NƯỚC VÀ BẢO LÃNH THUẾ LIÊN QUAN ĐẾN HOẠT ĐỘNG XUẤT KHẨU, NHẬP
+KHẨU TẠI CỔNG THANH TOÁN ĐIỆN TỬ CỦA TỔNG CỤC HẢI QUAN
+TỔNG CỤC TRƯỞNG TỔNG CỤC HẢI QUAN
+Căn cứ Luật các tổ chức tín dụng
+số 07/1997/QH10 được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua
+ngày 12 tháng 12 năm 1997 và Luật sửa đổi, bổ sung một số điều của Luật các tổ
+chức tín dụng số 20/2004/QH11 ngày 15/06/2004;
+Căn cứ Luật Hải quan số 29/2001/QH10 ngày 29/6/2001 và Luật số 42/2005/QH11
+ngày 14/6/2005 sửa đổi, bổ sung một số điều của Luật Hải quan;
+Căn cứ Luật Công nghệ thông tin số 67/2006/QH11 ngày 29/09/2006;
+Căn cứ Luật Quản lý thuế số 78/2006/QH11 ngày 29/11/2006;
+Căn cứ Luật Giao dịch điện tử số 51/2005/QH11 ngày 29/11/2005;
+Và các văn bản quy định chi tiết, hướng dẫn thi hành luật;
+Căn cứ Thỏa thuận hợp tác tổ chức phối hợp thu Ngân sách Nhà nước, bảo lãnh
+thuế đối với hàng hóa XNK bằng phương thức điện tử giữa Tổng cục Hải quan với
+các ngân hàng thương mại;
+Xét đề nghị của Cục trưởng Cục Công nghệ thông tin và Thống kê Hải quan và Cục
+trưởng Cục Thuế xuất nhập khẩu,
+QUYẾT ĐỊNH:
+Điều
+1. Ban hành kèm theo quyết định này
+“Quy chế tạm thời trao đổi thông tin về thu nộp thuế, phí, lệ phí, các khoản
+thu khác của Ngân sách nhà nước và bảo lãnh thuế liên quan đến hoạt động xuất
+khẩu, nhập khẩu tại cổng thanh toán điện tử của Tổng cục Hải quan”.
+Điều
+2. Quyết định này có hiệu lực thi hành kể
+từ ngày ký.
+Điều
+3. Cục trưởng Cục Công nghệ thông tin và
+Thống kê Hải quan; Cục trưởng Cục Thuế xuất nhập khẩu; các Cục trưởng Cục Hải
+quan tỉnh, thành phố chịu trách nhiệm hướng dẫn và tổ chức thi hành Quyết định
+này.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY CHẾ
+TRAO ĐỔI THÔNG TIN VỀ THU NỘP THUẾ, PHÍ, LỆ PHÍ, CÁC KHOẢN
+THU KHÁC CỦA NSNN VÀ BẢO LÃNH THUẾ LIÊN QUAN ĐẾN HOẠT ĐỘNG XUẤT KHẨU, NHẬP KHẨU
+TẠI CỔNG THANH TOÁN ĐIỆN TỬ CỦA TỔNG CỤC HẢI QUAN
+(Ban hành kèm theo Quyết định số 418/QĐ-TCHQ ngày 21 tháng 3 năm 2011 của
+Tổng cục trưởng Tổng cục Hải quan)
+Chương 1.
+QUY ĐỊNH CHUNG
+Điều 1. Đối tượng và phạm vi áp dụng 
+1. Quy chế này
+quy định về các hoạt động kết nối, khai thác, trao đổi, quản lý và sử dụng hệ
+thống thông tin của cơ quan Hải quan về phục vụ thu nộp thuế, phí, lệ phí, các
+khoản thu khác vào ngân sách nhà nước và bảo lãnh tiền thuế liên quan đến hoạt
+động xuất nhập khẩu (sau đây gọi tắt là thu nộp thuế) bằng phương thức điện tử.
+2. Các định dạng
+thông điệp dữ liệu điện tử, bảng mã chuẩn và các quy định bảo đảm an ninh, an
+toàn ban hành kèm theo Quy chế này được áp dụng đối với hệ thống thông tin của
+cơ quan Hải quan, và là cơ sở để các hệ thống thông tin khác khi tham gia kết
+nối, xử lý thông tin với hệ thống thông tin của cơ quan Hải quan.
+Điều 2. Giải thích các thuật ngữ và khái niệm
+1. Thu nộp
+thuế qua ngân hàng bằng phương thức điện tử là quá trình xử lý các giao
+dịch chuyển tiền từ tài khoản của người nộp thuế (sau đây viết tắt là NNT) vào
+tài khoản của cơ quan Hải quan tại Kho bạc Nhà nước (sau đây viết tắt là KBNN)
+bằng các lệnh chuyển tiền điện tử thực hiện thành công và được lưu giữ tại cơ
+sở dữ liệu trong hệ thống thông tin của cơ quan Hải quan.
+2. Hệ
+thống thông tin của cơ quan Hải quan phục vụ thu nộp thuế bằng phương
+thức điện tử gồm: Cổng thanh toán điện tử phục vụ kết nối, xử lý thông tin đặt
+tại Trung tâm xử lý dữ liệu của Tổng cục Hải quan (sau đây gọi là Cổng thanh
+toán điện tử của Hải quan) và hệ thống kế toán thuế của Hải quan triển khai tại
+các Cục, Chi cục Hải quan.
+3. Các
+loại thông điệp dữ liệu được hệ thống thông tin của cơ quan Hải quan sử
+dụng trong kết nối, xử lý, nhận các thông tin từ các hệ thống thông tin của các
+ngân hàng, gồm:
+i. Thông điệp
+truy vấn số thuế phải thu.
+ii.  Thông điệp
+trả lời số thuế phải thu.
+iii. Thông điệp
+xác nhận nộp thuế của ngân hàng.
+iv. Thông điệp
+xác nhận nộp thuế của cơ quan Hải quan.
+v. Thông điệp đề
+nghị hủy xác nhận nộp thuế của ngân hàng.
+vi. Thông điệp
+xác nhận hủy nộp thuế của cơ quan Hải quan.
+vii. Thông điệp
+đối chiếu dữ liệu giao dịch thành công.
+viii. Thông điệp
+trả lời nhận đối chiếu dữ liệu giao dịch thành công.
+iv. Thông điệp
+truy vấn kết quả đối chiếu dữ liệu giao dịch chứng từ.
+x. Thông điệp
+trả lời kết quả đối chiếu dữ liệu giao dịch thành công.
+xi. Thông điệp
+đối chiếu dữ liệu giao dịch hủy chứng từ.
+xii. Thông điệp
+trả lời nhận đối chiếu dữ liệu giao dịch hủy chứng từ.
+xiii. Thông điệp
+truy vấn kết quả đối chiếu dữ liệu giao dịch hủy chứng từ.
+xiv. Thông điệp
+trả lời đối chiếu dữ liệu giao dịch hủy chứng từ.
+xv. Thông điệp
+xác nhận bảo lãnh thuế của ngân hàng.
+xvi. Thông điệp
+xác nhận bảo lãnh thuế của cơ quan Hải quan.
+xvii. Thông điệp
+đề nghị hủy xác nhận bảo lãnh thuế của ngân hàng.
+xviii. Thông
+điệp xác nhận hủy bảo lãnh thuế của cơ quan Hải quan.
+xix. Thông điệp
+đối chiếu dữ liệu giao dịch thành công.
+xx. Thông điệp
+trả lời nhận đối chiếu dữ liệu giao dịch bảo lãnh chứng từ.
+xxi. Thông điệp truy
+vấn kết quả đối chiếu dữ liệu giao dịch bảo lãnh.
+xxii. Thông điệp
+trả lời kết quả đối chiếu dữ liệu giao dịch bảo lãnh thành công.
+xxiii. Thông
+điệp đối chiếu dữ liệu giao dịch hủy chứng từ.
+xxiv. Thông điệp
+nhận đối chiếu dữ liệu giao dịch hủy bảo lãnh chứng từ.
+xxv. Thông điệp
+truy vấn kết quả đối chiếu dữ liệu giao dịch hủy bảo lãnh.
+xxvi. Thông điệp
+đối chiếu dữ liệu giao dịch hủy bảo lãnh.
+xxvii. Thông
+điệp báo lỗi khi thực hiện truy vấn.
+4. Ngôn
+ngữ trao đổi thông tin:
+Ngôn ngữ áp dụng
+để trao đổi các thông điệp dữ liệu điện tử giữa hệ thống thông tin của cơ quan
+Hải quan và hệ thống thông tin của các ngân hàng phục vụ thu thuế bằng phương
+thức điện tử là ngôn ngữ XML. XML (eXtensible Markup Language - Ngôn ngữ đánh
+dấu mở rộng): là một bộ quy luật về cách chia một tài liệu ra làm nhiều phần,
+rồi đánh dấu và ráp các phần khác nhau lại để dễ nhận diện chúng.
+Thành phần của
+một thông điệp XML: Là một khối tạo thành thông điệp XML bắt đầu bằng 1 thẻ mở,
+và kết thúc bằng thẻ đóng cùng tên, theo công thức.
+Thuộc tính của 1
+thành phần: cung cấp thông tin bổ sung về thành phần đó và luôn được đặt bên
+trong thẻ của thành phần đó.
+Một thông điệp
+XML trao đổi dữ liệu điện tử hệ thống thông tin của cơ quan Hải quan và hệ
+thống thông tin của các ngân hàng được gọi là hoàn chỉnh và hợp lệ nếu nó không
+vi phạm các quy tắc về cú pháp và cấu trúc các thông điệp dữ liệu tại quy định
+này.
+Chương 2.
+QUY TRÌNH TRAO ĐỔI THÔNG
+TIN
+Điều 3. Quy trình trao đổi, xử lý thông tin 
+1. Quy ước về
+cách nhập dữ liệu tại Cổng thanh toán điện tử của Hải quan từ tờ khai hải quan
+vào bảng kê nộp thuế.
+Để phục vụ việc
+thu nộp thuế bằng phương thức điện tử theo Thỏa thuận hợp tác giữa Tổng cục Hải
+quan (sau đây viết tắt là TCHQ) và ngân hàng thương mại (sau đây viết tắt là
+NHTM), TCHQ và các NHTM đã ký kết Thỏa thuận hợp tác phối hợp thu Ngân sách Nhà
+nước, bảo lãnh thuế sẽ thực hiện kết nối hoặc dừng kết nối với nhau qua Cổng
+thanh toán điện tử của Hải quan.
+Để đảm bảo dữ
+liệu điện tử đúng định dạng trên Cổng thanh toán điện tử của Hải quan, các công
+chức Hải quan được phân công thực hiện hướng dẫn NNT kê khai các chỉ tiêu vào
+đúng ô trên bảng kê khi nộp tiền:
+Trên ô tờ khai
+Hải quan bao gồm ký tự số và ký tự chữ (ví dụ: 12345/AAA11/B11B11 hoặc
+12345/2011/AAA11/B11B11) cách nhận vào bảng kê nộp tiền như sau:
+- Nhập ký tự số
+(12345) vào trường tờ khai, (nếu trường hợp ký tự số là “2011” thì nhập vào
+trường “năm đăng ký tờ khai”);
+- Nhập ký tự chữ
+(AAA11) vào các trường “loại hình XNK”; 
+- Nhập ký tự chữ
+(B11B11) vào trường “mã Hải quan phát hành”.
+2. Các bước
+xử lý thông tin 
+- Khi người nộp
+thuế có nhu cầu sử dụng phương thức điện tử để nộp thuế, NNT đến NHTM (đối với
+NHTM đã ký thỏa thuận hợp tác trao đổi thông tin với TCHQ), NHTM sẽ gửi thông
+điệp truy vấn về số thuế phải thu (theo mẫu 01 Phụ lục 02 của Quy chế này) đối
+với tờ khai xuất nhập khẩu tới cổng thanh toán điện tử của TCHQ;
+- Khi nhận được thông
+điệp truy vấn số thuế phải thu của NHTM, hệ thống thông tin của cơ quan Hải
+quan kiểm tra thông điệp vấn tin và kết xuất dữ liệu trả về cho NHTM các thông
+tin chi tiết về số thuế phải thu đối với tờ khai hải quan được truy vấn (theo
+mẫu 02 phụ lục 02 của Quy chế này).
+- Khi nhận được
+thông điệp dữ liệu điện tử “Thông điệp xác nhận nộp thuế” (theo mẫu 03 phụ lục
+02 của Quy chế này) hoặc bảo lãnh thuế (theo mẫu 15 phụ lục 02 của Quy chế này)
+của NHTM, hệ thống thông tin của cơ quan Hải quan kiểm tra, ghi nhận và gửi lại
+NHTM thông điệp xác nhận:
++ Khi nhận thông
+điệp nộp thuế: Chấp nhận thông điệp đã nộp thuế cho cơ quan Hải quan (theo mẫu
+04 phụ lục 02 ban hành kèm theo Quy chế này) hoặc không chấp nhận thông điệp
+nộp thuế cho cơ quan Hải quan (theo mẫu 27 phụ lục 02 của Quy chế này).
++ Khi nhận thông
+điệp bảo lãnh thuế: Chấp nhận thông điệp Bảo lãnh thuế của NHTM đối với tờ khai
+hải quan (theo mẫu 16 phụ lục 02 của Quy chế này) hoặc không chấp nhận thông
+điệp bảo lãnh thuế (theo mẫu 27 phụ lục 02 của Quy chế này).
+3. Sai sót và
+xử lý:
+3.1. Trình tự
+xử lý các sai sót khi hủy thông tin số thuế đã thu (hoặc hủy bảo lãnh
+thuế).
+- Sau khi nhận
+được thông điệp xin hủy xác nhận nộp thuế (theo mẫu 05 phụ lục 02 của Quy chế
+này) hoặc thông điệp đề nghị hủy xác nhận bảo lãnh thuế của NHTM (theo mẫu 17
+phụ lục 02 của Quy chế này), hệ thống thông tin của cơ quan Hải quan kiểm tra
+thông điệp, ghi nhận thông tin xử lý và trả về cho ngân hàng thông điệp xác
+nhận:
++ Khi nhận thông
+điệp xin hủy chứng từ nộp thuế của NHTM: Cơ quan Hải quan chấp nhận hủy thông
+điệp xác nhận nộp thuế (theo mẫu 06 phụ lục 02 của Quy chế này) hoặc không chấp
+nhận hủy thông điệp nộp thuế (theo mẫu 27 phụ lục 02 của Quy chế này).
++ Khi nhận thông
+điệp xin hủy bảo lãnh thuế của NHTM: Cơ quan Hải quan chấp nhận hủy thông điệp
+bảo lãnh thuế đối với tờ khai hải quan (theo mẫu 18 phụ lục 02 của Quy chế này)
+hoặc không chấp nhận hủy thông điệp bảo lãnh thuế (theo mẫu 27 phụ lục 02 của
+Quy chế này).
+3.2. Trách
+nhiệm xử lý một số trường hợp chấp nhận và không chấp nhận hủy thông tin:
+thực hiện theo các cam kết tại Thỏa thuận hợp tác giữa TCHQ và NHTM.
+Điều
+4. Quy trình đối chiếu thông tin 
+Hàng ngày, Cổng
+thanh toán điện tử của Hải quan thực hiện đối chiếu tự động các thông điệp dữ
+liệu đã thực hiện. Nguyên tắc, trình tự và biểu mẫu đối chiếu với các NHTM được
+thực hiện theo Thỏa thuận hợp tác ký kết giữa Tổng cục Hải quan và NHTM.
+Trong trường hợp
+đối chiếu dữ liệu có sự sai lệch thông tin giữa TCHQ và NHTM, cán bộ Hải quan
+kiểm tra chi tiết các khoản chênh lệch, thông báo sang NHTM để xác định nguyên
+nhân và có giải pháp xử lý kịp thời.
+Điều
+5. Thời gian xử lý thông tin áp dụng trong thu nộp thuế hàng hóa XNK bằng
+phương thức điện tử 
+Các thời điểm xử
+lý thông tin áp dụng trong thu thuế, bảo lãnh thuế bằng phương thức điện tử
+được quy định như sau:
+1. Cổng thanh
+toán điện tử của Hải quan tiếp nhận, xử lý thông tin 24 giờ/ngày và 7 ngày/tuần.
+2. Các giao dịch
+giữa TCHQ và NHTM thực hiện từ 00 giờ 00 đến 24 giờ được tính là giao dịch
+trong ngày và được sử dụng để đối chiếu dữ liệu trong ngày giao dịch đó.
+3. Hệ thống
+thông tin của cơ quan Hải quan đối chiếu cuối ngày với hệ thống thông tin của
+từng NHTM tại cấp trung ương vào cuối ngày làm việc hoặc đầu giờ của ngày làm
+việc tiếp theo.
+Chương 3.
+HỆ THỐNG THÔNG TIN
+Điều
+6. Mô hình trao đổi, xử lý thông tin
+Hệ thống thông
+tin của cơ quan Hải quan và hệ thống thông tin của các NHTM kết nối trực tiếp
+hoặc kết nối thông qua một bên thứ ba được căn cứ theo Thỏa thuận hợp tác giữa
+TCHQ và NHTM.
+Điều
+7. Thông điệp dữ liệu 
+1. Các thông
+điệp dữ liệu trao đổi giữa hệ thống thông tin của cơ quan Hải quan và hệ thống
+thông tin của các NHTM dưới dạng XML. Cấu trúc, kiểu dữ liệu của các trường và
+độ dài dữ liệu theo phụ lục 02 của Quy chế này.
+2. Các thông
+điệp dữ liệu trao đổi giữa hai bên được ký bằng chữ ký số.
+3. Thời gian trễ
+(time-out) của mỗi giao dịch truyền nhận thông điệp dữ liệu được tham số hóa để
+có thể điều chỉnh cho phù hợp với yêu cầu giao dịch. Nếu quá thời gian time-out
+mà không có phản hồi thì thông điệp dữ liệu đó sẽ được hủy và thực hiện gửi
+lại.
+Điều
+8. Gửi, nhận lại thông điệp dữ liệu 
+Thông điệp dữ
+liệu được gửi, nhận lại trong các trường hợp:
+- Do sự cố kỹ
+thuật hoặc lần gửi, nhận trước chưa thành công;
+- Gửi lại theo
+yêu cầu của bên nhận (được xác nhận bằng thông điệp có chữ ký số của người có
+thẩm quyền). Ghi nhật ký các thông điệp dữ liệu.
+Quá trình xử lý
+các thông điệp dữ liệu được hệ thống thông tin của cơ quan Hải quan và hệ thống
+thông tin của các NHTM tự động ghi lại trong cơ sở dữ liệu của TCHQ. Định kỳ,
+các dữ liệu này được lưu trữ ra các thiết bị lưu trữ (băng từ, đĩa mềm, đĩa
+cứng, CD-ROM, DVD, …) và được bảo quản theo chế độ quy định như đối với việc
+bảo quản chứng từ điện tử.
+Điều
+9. Bảo quản, lưu trữ dữ liệu điện tử 
+Lưu trữ dữ liệu
+điện tử thu, nộp thuế qua NHTM bằng phương thức điện tử đảm bảo:
+1. Tính an toàn
+bảo mật, toàn vẹn, đầy đủ, không bị thay đổi, sai lệch, kịp thời và hợp pháp của
+chứng từ điện tử trong suốt thời gian lưu trữ;
+2. Lưu trữ đúng
+và đủ thời hạn đối với từng loại chứng từ theo các quy định của pháp luật.
+3. In được ra
+giấy hoặc tra cứu được khi có yêu cầu.
+Điều
+10. Sử dụng chữ ký số 
+Các thông điệp
+dữ liệu trao đổi giữa hệ thống thông tin của cơ quan Hải quan và hệ thống thông
+tin của các NHTM sẽ sử dụng chữ ký số theo các cam kết tại Thỏa thuận hợp tác
+đã ký kết giữa Tổng cục Hải quan và ngân hàng thương mại. Chứng thư số do TCHQ
+và các NHTM sử dụng được cung cấp dịch vụ bởi đơn vị chứng thực số công cộng đã
+được cơ quan có thẩm quyền công nhận.
+Điều
+11. Giải pháp bảo mật
+Giải pháp bảo
+mật về đường truyền, thông điệp dữ liệu, cặp khóa giữa hệ thống thông tin của
+cơ quan Hải quan và hệ thống thông tin của các NHTM được thực hiện theo Thỏa
+thuận hợp tác giữa Tổng cục Hải quan và ngân hàng thương mại.
+Chương 4.
+TỔ CHỨC THỰC HIỆN
+Điều
+12. Trách nhiệm của Cục Thuế xuất nhập khẩu 
+1. Chủ trì, tham
+mưu trong nghiệp vụ thu, nộp thuế, bảo lãnh thuế qua NHTM bằng phương thức điện
+tử.
+2. Thực hiện
+kiểm soát, đối chiếu thông tin thu, nộp thuế, bảo lãnh thuế trên cổng thanh
+toán điện tử của Hải quan với các NHTM hàng ngày. Kịp thời phát hiện, xử lý
+những sai sót, chênh lệch đảm bảo hạch toán chính xác, an toàn.
+Điều
+13. Trách nhiệm của Cục công nghệ thông tin và thống kê Hải quan 
+1. Chủ trì trong
+xây dựng, nâng cấp, vận hành hệ thống thông tin phục vụ thu nộp thuế, bảo lãnh
+thuế qua NHTM bằng phương thức điện tử.
+2. Trực tiếp đảm
+bảo kỹ thuật, hoạt động của cổng thanh toán điện tử triển khai tại TCHQ.
+3. Xây dựng,
+thiết kế, kết xuất được ra file dữ liệu (đuôi .xls, .doc) để khai thác các biểu
+mẫu đối chiếu khi phối hợp thu nộp thuế, bảo lãnh thuế với NHTM trong hệ thống
+theo đề nghị của Cục Thuế XNK.
+4. Chủ trì hướng
+dẫn các đơn vị khai thác và sử dụng dữ liệu trên Cổng thanh toán điện tử của
+Hải quan.
+Điều
+14. Trách nhiệm của các Cục Hải quan tỉnh, thành phố 
+1. Tổ chức thực
+hiện vận hành hệ thống thông tin phục vụ thu nộp thuế qua NHTM bằng phương thức
+điện tử triển khai tại đơn vị đúng quy định.
+2. Đảm bảo tính
+chính xác, đầy đủ, kịp thời các thông tin đã cung cấp và xử lý trong quá trình
+trao đổi với hệ thống thông tin của các NHTM.
+3. Kiểm tra,
+khai thác, sử dụng thông tin từ NHTM cập nhật trong hệ thống để làm cơ sở xem xét
+cho phép NNT thông quan hàng hóa, xét thời gian ân hạn thuế, …
+Điều
+15. Xử lý vi phạm 
+Các công chức
+Hải quan khi thực hiện Quy chế này bị sai phạm tùy theo tính chất sai phạm và
+hậu quả xảy ra mà bị xử lý kỷ luật hành chính hoặc truy cứu trách nhiệm hình sự
+theo quy định của Pháp luật.
+Trong quá trình
+thực hiện có phát sinh vướng mắc, các đơn vị kịp thời phản ánh về TCHQ xem xét,
+giải quyết.
+ 
+PHỤ LỤC 01
+VĂN BẢN ĐỀ NGHỊ DỪNG KẾT NỐI THÔNG TIN PHỤC VỤ THU THUẾ
+XUẤT KHẨU, NHẬP KHẨU, QUA NHTM BẰNG PHƯƠNG THỨC ĐIỆN TỬ
+(Ban hành kèm theo Quyết định số 418/QĐ-TCHQ ngày 21/3/2011 của Tổng cục Hải
+quan)
+<jsontable name="bang_2"> </jsontable>
+ 
+Kính
+gửi: Tổng cục Hải quan 
+Ngân hàng:
+………………………..
+Địa chỉ: 
+Điện thoại:                                Fax:
+
+Đề nghị được
+dừng kết nối thông tin kết nối với hệ thống thông tin của TCHQ phục vụ thu nộp
+thuế hàng hóa xuất khẩu, nhập khẩu, phí, lệ phí và các khoản thu khác của ngân
+sách nhà nước liên quan đến hoạt động xuất khẩu, nhập khẩu bằng phương thức
+điện tử.
+Ngày dự kiến
+dừng kết nối:
+Lý do:
+ 
+<jsontable name="bang_3"> </jsontable>
+ 
+PHỤ LỤC 02
+THÔNG ĐIỆP DỮ LIỆU
+(Ban hành kèm theo Quyết định số 418/QĐ-TCHQ ngày 21/3/2011 của Tổng cục
+Hải quan)
+Phần 1.
+CẤU TRÚC THÔNG ĐIỆP DỮ LIỆU
+TRAO ĐỔI THÔNG TIN
+TÊN THÔNG
+ĐIỆP
+Msg 11- Thông
+điệp truy vấn số thuế phải thu - Mẫu 1
+Msg 12- Thông
+điệp trả lời số thuế phải thu - Mẫu 2
+Msg 21- Thông
+điệp xác nhận nộp thuế của ngân hàng - Mẫu 3
+Msg 22- Thông
+điệp xác nhận nộp thuế của cơ quan Hải quan - Mẫu 4
+Msg 31- Thông
+điệp đề nghị hủy xác nhận nộp thuế của ngân hàng - Mẫu 5
+Msg 32- Thông
+điệp xác nhận hủy nộp thuế của cơ quan Hải quan - Mẫu 6
+Msg 41- Thông
+điệp đối chiếu dữ liệu giao dịch thành công - Mẫu 7
+Msg 42- Thông
+điệp trả lời nhận đối chiếu dữ liệu giao dịch thành công - Mẫu 8
+Msg 43- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch chứng từ - Mẫu 9
+Msg 44- Thông
+điệp trả lời kết quả đối chiếu dữ liệu giao dịch thành công - Mẫu 10
+Msg 51- Thông
+điệp đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 11
+Msg 52- Thông
+điệp trả lời nhận đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 12 
+Msg 53- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 13 
+Msg 54- Thông
+điệp trả lời đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 14
+Msg 61- Thông
+điệp xác nhận bảo lãnh thuế của ngân hàng - Mẫu 15
+Msg 62- Thông
+điệp xác nhận bảo lãnh thuế của cơ quan Hải quan - Mẫu 16
+Msg 71- Thông
+điệp đề nghị hủy xác nhận bảo lãnh thuế của ngân hàng - Mẫu 17
+Msg 72- Thông
+điệp xác nhận hủy bảo lãnh thuế của cơ quan Hải quan - Mẫu 18
+Msg 81- Thông
+điệp đối chiếu dữ liệu giao dịch thành công - Mẫu 19
+Msg 82- Thông
+điệp trả lời nhận đối chiếu dữ liệu giao dịch bảo lãnh chứng từ - Mẫu 20 
+Msg 83- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch bảo lãnh - Mẫu 21
+Msg 84- Thông
+điệp trả lời kết quả đối chiếu dữ liệu giao dịch bảo lãnh thành công - Mẫu 22
+Msg 91- Thông
+điệp đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 23 
+Msg 92- Thông
+điệp nhận đối chiếu dữ liệu giao dịch hủy bảo lãnh chứng từ - Mẫu 24 
+Msg 93- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch hủy bảo lãnh - Mẫu 25 
+Msg 94- Thông
+điệp đối chiếu dữ liệu giao dịch hủy bảo lãnh - Mẫu 26
+Error MSG - Thông
+điệp báo lỗi khi thực hiện truy vấn - Mẫu 27
+- Ngôn ngữ
+trao đổi thông tin (eXtensible Markup Language - Ngôn ngữ đánh dấu mở
+rộng): là một bộ qui luật về cách chia một tài liệu ra làm nhiều phần, rồi đánh
+dấu và ráp các phần khác nhau lại để dễ nhận diện chúng.
+Ngôn ngữ XML
+được áp dụng để trao đổi các thông điệp dữ liệu điện tử giữa hệ thống thông tin
+của cơ quan Hải quan và hệ thống thông tin của ngân hàng phục vụ thu NSNN bằng
+phương thức điện tử.
+Thành phần của
+một tập tin XML: Là một khối tạo thành tập tin XML bắt đầu bằng 1 thẻ mở, và
+kết thúc bằng thẻ đóng cùng tên, theo công thức.
+Thuộc tính của 1
+thành phần: cung cấp thông tin bổ sung về thành phần đó. Và luôn được đặt bên
+trong thẻ của thành phần đó.
+Một tập tin XML
+trao đổi dữ liệu điện tử giữa hệ thống thông tin của cơ quan Hải quan và hệ
+thống thông tin của ngân hàng được gọi là hoàn chỉnh và hợp lệ nếu nó không vi
+phạm các quy tắc về cú pháp và cấu trúc các thông điệpn dữ liệu tại quy định
+này.
+Phần
+2.
+CẤU TRÚC THÔNG ĐIỆP DỮ LIỆU
+TRAO ĐỔI THÔNG TIN
+Msg 11 -
+Thông điệp truy vấn số thuế phải thu - Mẫu 1 
+
+Msg 12 -
+Thông điệp trả lời số thuế phải thu - Mẫu 2
+
+
+Msg 21 -
+Thông điệp xác nhận nộp thuế của ngân hàng - Mẫu 3
+
+
+Msg 22 -
+Thông điệp xác nhận nộp thuế của cơ quan Hải quan - Mẫu 4
+
+
+Msg 31 -
+Thông điệp đề nghị hủy xác nhận nộp thuế của ngân hàng - Mẫu 5
+
+Msg 32 -
+Thông điệp xác nhận hủy nộp thuế của cơ quan Hải quan - Mẫu 6
+
+
+Msg 41- Thông
+điệp đối chiếu dữ liệu giao dịch thành công - Mẫu 7
+
+
+
+Msg 42- Thông
+điệp trả lời nhận đối chiếu dữ liệu giao dịch thành công - Mẫu 8
+
+Msg 43- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch chứng từ - Mẫu 9
+
+
+Msg 44- Thông
+điệp trả lời kết quả đối chiếu dữ liệu giao dịch thành công - Mẫu 10
+
+
+
+Msg 51- Thông
+điệp đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 11
+
+Msg 52- Thông
+điệp trả lời nhận đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 12 
+
+
+Msg 53- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 13 
+
+Msg 54- Thông
+điệp trả lời đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 14
+
+
+Msg 61- Thông
+điệp xác nhận bảo lãnh thuế của ngân hàng - Mẫu 15
+
+
+Msg 62- Thông
+điệp xác nhận bảo lãnh thuế của cơ quan Hải quan - Mẫu 16
+
+
+Msg 71- Thông
+điệp đề nghị hủy xác nhận bảo lãnh thuế của ngân hàng - Mẫu 17
+
+Msg 72- Thông
+điệp xác nhận hủy bảo lãnh thuế của cơ quan Hải quan - Mẫu 18
+
+
+Msg 81- Thông
+điệp đối chiếu dữ liệu giao dịch thành công - Mẫu 19
+
+
+Msg 82- Thông
+điệp trả lời nhận đối chiếu dữ liệu giao dịch bảo lãnh chứng từ - Mẫu 20 
+
+
+Msg 83- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch bảo lãnh - Mẫu 21
+
+Msg 84- Thông
+điệp trả lời kết quả đối chiếu dữ liệu giao dịch bảo lãnh thành công - Mẫu 22
+
+
+
+Msg 91- Thông
+điệp đối chiếu dữ liệu giao dịch hủy chứng từ - Mẫu 23 
+
+
+Msg 92- Thông
+điệp nhận đối chiếu dữ liệu giao dịch hủy bảo lãnh chứng từ - Mẫu 24 
+
+
+Msg 93- Thông
+điệp truy vấn kết quả đối chiếu dữ liệu giao dịch hủy bảo lãnh - Mẫu 25 
+
+Msg 94- Thông
+điệp đối chiếu dữ liệu giao dịch hủy bảo lãnh - Mẫu 26
+
+
+Error MSG -
+Thông điệp thông báo lỗi khi thực hiện truy vấn - Mẫu 27
+
+Phần 3.
+KIỂU DỮ LIỆU VÀ ĐỘ DÀI DỮ
+LIỆU CHO CÁC TRƯỜNG TRONG THÔNG ĐIỆP DỮ LIỆU
+<jsontable name="bang_4"> </jsontable>
+ 
+<jsontable name="bang_5"> </jsontable>
+ 
+<jsontable name="bang_6"> </jsontable>
+ 
+<jsontable name="bang_7"> </jsontable>
+ 
+<jsontable name="bang_8"> </jsontable>
+ 
+<jsontable name="bang_9"> </jsontable>
+ 
+<jsontable name="bang_10"> </jsontable>
+ 
+<jsontable name="bang_11"> </jsontable>
+ 
+<jsontable name="bang_12"> </jsontable>
+ 
+<jsontable name="bang_13"> </jsontable>
+ 
+<jsontable name="bang_14"> </jsontable>
+ 
+<jsontable name="bang_15"> </jsontable>
+ 
+<jsontable name="bang_16"> </jsontable>
+ 
+<jsontable name="bang_17"> </jsontable>
+ 
+<jsontable name="bang_18"> </jsontable>
+ 
+<jsontable name="bang_19"> </jsontable>
+ 
+<jsontable name="bang_20"> </jsontable>
+ 
+<jsontable name="bang_21"> </jsontable>
+ 
+<jsontable name="bang_22"> </jsontable>
+ 
+<jsontable name="bang_23"> </jsontable>
+ 
+<jsontable name="bang_24"> </jsontable>
+ 
+<jsontable name="bang_25"> </jsontable>
+ 
+<jsontable name="bang_26"> </jsontable>
+ 
+<jsontable name="bang_27"> </jsontable>
+ 
+<jsontable name="bang_28"> </jsontable>
+ 
+<jsontable name="bang_29"> </jsontable>
+ 
+<jsontable name="bang_30"> </jsontable>

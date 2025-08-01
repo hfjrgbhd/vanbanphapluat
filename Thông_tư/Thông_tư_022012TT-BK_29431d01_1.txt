@@ -1,0 +1,495 @@
+Index: 84877
+Tiêu đề: Thông tư 02/2012/TT-BKHĐT quy định năm 2010 làm năm gốc thay cho năm gốc 1994 để tính các chỉ tiêu thông kê theo giá so sánh do Bộ Kế hoạch và Đầu tư ban hành
+Loại văn bản: Thông tư
+Số hiệu: 02/2012/TT-BKHĐT
+Ngày ban hành: 04/04/2012
+Ngày hiệu lực: Đã biết
+Người ký: Bùi Quang Vinh
+Nơi ban hành: Bộ Kế hoạch và Đầu tư
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG TƯ
+QUY ĐỊNH NĂM 2010 LÀM NĂM GỐC THAY CHO NĂM GỐC 1994 ĐỂ TÍNH
+CÁC CHỈ TIÊU THỐNG KÊ THEO GIÁ SO SÁNH
+Căn cứ Luật Tổ chức Chính phủ
+ngày 25 tháng 12 năm 2001;
+Căn cứ Luật Thống kê ngày 26
+tháng 6 năm 2003;
+Căn cứ Nghị định số 116/2008/NĐ-CP
+ngày 14 tháng 11 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn
+và cơ cấu tổ chức của Bộ Kế hoạch và Đầu tư;
+Căn cứ Quyết định số 54/2010/QĐ-TTg
+ngày 24 tháng 8 năm 2010 của Thủ tướng Chính phủ quy định chức năng, nhiệm vụ,
+quyền hạn và cơ cấu tổ chức của Tổng cục Thống kê trực thuộc Bộ Kế hoạch và Đầu
+tư;
+Xét đề nghị của Tổng cục trưởng
+Tổng cục Thống kê;
+Bộ Kế hoạch và Đầu tư quy định
+năm 2010 làm năm gốc thay cho năm gốc 1994 để tính các chỉ tiêu thống kê theo
+giá so sánh như sau:
+Điều 1. Sử
+dụng Bảng giá bán sản phẩm của người sản xuất nông, lâm nghiệp và thủy sản năm
+2010 (Phụ lục I kèm theo) để tính toán các chỉ tiêu thống kê theo giá so sánh
+thuộc ngành nông, lâm nghiệp và thủy sản.
+Điều 2. Sử
+dụng Hệ thống chỉ số giá để tính các chỉ tiêu theo giá so sánh thuộc các ngành
+trong Hệ thống ngành kinh tế của Việt Nam 2007 trừ ngành nông, lâm nghiệp và
+thủy sản
+1. Hệ thống chỉ
+số giá để tính các chỉ tiêu theo giá so sánh gồm:
+- Chỉ số giá tiêu dùng;
+- Chỉ số giá sinh hoạt theo không
+gian;
+- Chỉ số giá nguyên, nhiên, vật
+liệu dùng cho sản xuất;
+- Chỉ số giá sản xuất;
+- Chỉ số giá xây dựng;
+- Chỉ số giá bất động sản;
+- Chỉ số giá hàng hóa xuất khẩu;
+- Chỉ số giá hàng hóa nhập khẩu.
+2. Công thức tính
+chỉ số giá
+Công thức tổng quát:
+
+Trong đó:
+It->0: Chỉ số
+giá kỳ báo cáo t so với năm gốc 2010;
+Pt: Giá kỳ báo
+cáo t;
+P0: Giá năm gốc
+2010;
+W0: Quyền số cố
+định năm gốc 2010.
+Hoặc công thức chuyển đổi:
+
+Trong đó:
+It->0: Chỉ số
+giá kỳ báo cáo t so với năm gốc 2010;
+:
+Chỉ số giá nhóm mặt hàng j kỳ báo cáo t so với kỳ trước t - 1;
+:
+Chỉ số giá nhóm mặt hàng j kỳ trước kỳ báo cáo so với năm gốc 2010;
+:
+Quyền số nhóm mặt hàng j năm 2010.
+3. Danh mục chỉ
+tiêu tính theo giá so sánh
+<jsontable name="bang_1"> </jsontable>
+4. Tính toán
+các chỉ tiêu thống kê theo giá so sánh bằng phương pháp sử dụng Hệ thống chỉ số
+giá
+4.1. Giá trị sản xuất ngành công
+nghiệp, xây dựng
+Giá trị sản xuất ngành công nghiệp,
+xây dựng năm báo cáo theo giá so sánh năm gốc 2010 ()
+được tính theo Công thức (1) như sau:
+<jsontable name="bang_2"> </jsontable>
+Khi tính toán cụ thể cần lưu ý:
+- Đối với giá trị sản xuất ngành
+công nghiệp: Sử dụng chỉ số giá bán sản phẩm của người sản xuất hàng công
+nghiệp năm báo cáo so với năm gốc 2010.
+- Đối với giá trị sản xuất ngành
+xây dựng: Sử dụng chỉ số giá tiêu dùng năm báo cáo so với năm gốc 2010 của nhóm
+vật liệu xây dựng.
+4.2. Giá trị sản xuất thương nghiệp
+bán buôn
+Giá trị sản xuất thương nghiệp bán
+buôn năm báo cáo theo giá so sánh năm gốc 2010 ()
+được tính theo Công thức (2) như sau:
+<jsontable name="bang_3"> </jsontable>
+Trong đó:
+<jsontable name="bang_4"> </jsontable>
+ 
+<jsontable name="bang_5"> </jsontable>
+4.3. Giá trị sản xuất thương
+nghiệp bán lẻ 
+Giá trị sản xuất thương nghiệp bán
+lẻ năm báo cáo theo giá so sánh năm gốc 2010 ()
+được tính theo Công thức (3) như sau:
+<jsontable name="bang_6"> </jsontable>
+Trong đó:
+<jsontable name="bang_7"> </jsontable>
+4.4. Giá trị sản xuất của các
+ngành: (i) sửa chữa ôtô, mô tô xe máy và xe có động cơ khác; (ii) dịch vụ lưu
+trú; (iii) dịch vụ ăn uống; (iv) thông tin và truyền thông; (v) nhà ở tự có tự
+ở; (vi) hoạt động hành chính và dịch vụ hỗ trợ; (vii) giáo dục và đào tạo;
+(viii) y tế và hoạt động cứu trợ xã hội; (ix) nghệ thuật, vui chơi và giải trí
+Giá trị sản xuất năm báo cáo theo
+giá so sánh năm gốc 2010 của các ngành nêu tại Mục 4.4 Thông tư này (GTSXSS2010)
+được tính theo Công thức (4) như sau:
+<jsontable name="bang_8"> </jsontable>
+Khi tính toán cụ thể cần lưu ý:
+- Đối với giá trị sản xuất sửa chữa
+ô tô, mô tô xe máy và xe có động cơ khác: Sử dụng Chỉ số giá tiêu dùng bình
+quân năm báo cáo so với năm gốc 2010 của nhóm dịch vụ sửa chữa thiết bị, đồ
+dùng gia đình, sửa chữa phương tiện đi lại.
+- Đối với giá trị sản xuất dịch vụ
+lưu trú: Sử dụng chỉ số giá tiêu dùng bình quân năm báo cáo so với năm gốc 2010
+của nhóm khách sạn, nhà trọ.
+- Đối với giá trị sản xuất dịch vụ
+ăn uống: Sử dụng chỉ số giá tiêu dùng bình quân năm báo cáo so với năm gốc 2010
+của nhóm hàng ăn, dịch vụ ăn uống và đồ uống, hút.
+- Đối với giá trị sản xuất thông
+tin và truyền thông: Sử dụng chỉ số giá sản xuất năm báo cáo so với năm 2010
+của ngành thông tin truyền thông.
+- Đối với giá trị sản xuất nhà ở tự
+có tự ở: Sử dụng chỉ số giá tiêu dùng bình quân năm báo cáo so với năm gốc 2010
+của nhóm nhà ở thuê.
+- Đối với giá trị sản xuất hoạt
+động hành chính và dịch vụ hỗ trợ: Sử dụng chỉ số giá tiêu dùng bình quân năm
+báo cáo so với năm gốc 2010.
+- Đối với giá trị sản xuất giáo dục
+và đào tạo: Sử dụng chỉ số giá tiêu dùng bình quân năm báo cáo so với năm gốc
+2010 của nhóm dịch vụ giáo dục.
+- Đối với giá trị sản xuất y tế và
+hoạt động cứu trợ xã hội: Sử dụng chỉ số giá tiêu dùng bình quân năm báo cáo so
+với năm gốc 2010 của nhóm dịch vụ y tế, chăm sóc sức khỏe và trợ giúp xã hội
+không tập trung.
+- Đối với giá trị sản xuất nghệ
+thuật, vui chơi và giải trí: Sử dụng chỉ số giá tiêu dùng bình quân năm báo cáo
+so với năm gốc 2010 của nhóm văn hóa, thể thao và giải trí.
+4.5. Giá trị sản xuất vận tải
+hàng hóa, hành khách 
+Giá trị sản xuất vận tải hàng hóa,
+hành khách năm báo cáo theo giá so sánh năm gốc ()
+được tính theo Công thức (5) như sau:
+<jsontable name="bang_9"> </jsontable>
+Khi tính toán cụ thể cần lưu ý:
+- Đối với giá trị sản xuất vận tải
+hàng hóa: Sử dụng giá trị sản xuất vận tải hàng hóa và chỉ số giá cước vận tải
+hàng hóa năm báo cáo so với năm gốc 2010.
+- Đối với giá trị sản xuất vận tải
+hành khách: Sử dụng giá trị sản xuất vận tải hành khách và chỉ số giá cước vận
+tải hành khách năm báo cáo so với năm gốc 2010.
+4.6. Giá trị sản xuất của các
+ngành: (i) kinh doanh bất động sản không kể giá trị nhà ở tự có tự ở; (ii) hoạt
+động tài chính, ngân hàng và bảo hiểm; (iii) hoạt động của Đảng cộng sản tổ
+chức chính trị - xã hội, quản lý nhà nước, an ninh quốc phòng, bảo đảm xã hội
+bắt buộc; (iv) chuyên môn khoa học và công nghệ; (v) làm thuê các công việc
+trong hộ gia đình; (vi) các tổ chức và các cơ quan quốc tế; và (vii) hoạt động
+dịch vụ khác
+Giá trị sản xuất năm báo cáo theo
+giá so sánh năm gốc 2010 của các ngành nêu tại Mục 4.6 Thông tư này (GTSXSS2010)
+được tính theo Công thức (6) như sau:
+<jsontable name="bang_10"> </jsontable>
+4.7. Tổng sản phẩm trong nước
+Tổng sản phẩm trong nước báo cáo so
+với năm gốc 2010 (GDPSS2010) được tính theo hai cách tương
+ứng với hai Công thức (7a) và (7b) như sau:
+Cách 1:
+<jsontable name="bang_11"> </jsontable>
+Trong đó:
+<jsontable name="bang_12"> </jsontable>
+- Giá trị sản xuất theo giá so sánh
+năm gốc 2010 của các ngành đã được xác định ở các Mục từ 4.1 đến 4.6 của Thông
+tư này.
+- Chi phí trung gian theo giá so
+sánh năm gốc 2010 được tính như sau:
+<jsontable name="bang_13"> </jsontable>
+- Thuế nhập khẩu của năm báo cáo
+theo giá so sánh năm gốc 2010 được tính như sau:
+<jsontable name="bang_14"> </jsontable>
+Cách 2:
+<jsontable name="bang_15"> </jsontable>
+Trong đó:
+- Tiêu dùng cuối cùng theo giá so
+sánh năm gốc 2010 được tính như sau:
+<jsontable name="bang_16"> </jsontable>
+- Tích lũy tài sản theo giá so sánh
+năm gốc 2010 được tính như sau:
+<jsontable name="bang_17"> </jsontable>
+- Xuất, nhập khẩu hàng hóa theo giá
+so sánh năm gốc 2010 được tính như sau:
+<jsontable name="bang_18"> </jsontable>
+4.8. Tổng sản phẩm trong nước
+xanh
+Tổng sản phẩm trong nước xanh năm
+báo cáo so với năm gốc 2010 () được tính theo
+Công thức (8) như sau:
+<jsontable name="bang_19"> </jsontable>
+Trong đó: Chi phí khử chất
+thải, tiêu dùng tài nguyên của các hoạt động kinh tế, bao gồm:
+- Chi phí khử chất thải từ các hoạt
+động sản xuất và tiêu dùng cần được khử.
+- Giá trị sản xuất của các ngành
+khai thác.
+- Chi phí sử dụng đất.
+4.9. Tích lũy tài sản gộp
+Tích lũy tài sản gộp năm báo cáo so
+với năm gốc 2010 theo loại tài sản được tính theo Công thức (9) như sau:
+<jsontable name="bang_20"> </jsontable>
+4.10. Tích lũy sản xuất thuần
+năm
+Tích lũy tài sản thuần năm báo cáo
+so với năm gốc 2010 được tính theo Công thức (10) như sau:
+<jsontable name="bang_21"> </jsontable>
+Trong đó: Khấu hao tài sản
+cố định theo giá so sánh năm gốc 2010 được tính từ tỷ lệ khấu hao tài sản cố
+định theo giá hiện hành so với tổng tài sản cố định theo giá hiện hành và giá
+trị tài sản cố định theo giá so sánh.
+4.11. Tiêu dùng cuối cùng của
+Nhà nước 
+Tiêu dùng cuối cùng của Nhà nước
+năm báo cáo so với năm gốc 2010 được tính theo Công thức (11) như sau:
+<jsontable name="bang_22"> </jsontable>
+4.12. Tiêu dùng cuối cùng của hộ
+dân cư 
+a) Tiêu dùng cuối cùng của hộ dân
+cư do chi mua sản phẩm hàng hóa và dịch vụ ở thị trường từ ngân sách của gia
+đình theo giá so sánh năm gốc 2010 được tính theo Công thức (12a) như sau:
+<jsontable name="bang_23"> </jsontable>
+b) Tiêu dùng cuối cùng của hộ dân
+cư từ sản phẩm tự túc theo giá so sánh năm gốc 2010 được tính theo Công thức (12b)
+như sau: 
+<jsontable name="bang_24"> </jsontable>
+c) Tiêu dùng cuối cùng của hộ dân
+cư được hưởng thụ không phải trả tiền theo giá so sánh năm gốc 2010 được tính
+theo Công thức (12c) như sau:
+<jsontable name="bang_25"> </jsontable>
+4.13. Thu nhập quốc gia 
+Thu nhập quốc gia năm báo cáo so
+với năm gốc 2010 được tính theo Công thức (13) như sau:
+<jsontable name="bang_26"> </jsontable>
+4.14. Thu nhập quốc gia khả dụng
+Thu nhập quốc gia khả dụng năm báo
+cáo so với năm gốc 2010 được tính theo Công thức (14) như sau:
+<jsontable name="bang_27"> </jsontable>
+4.15. Mức tiêu hao và tăng/giảm
+mức tiêu hao năng lượng cho sản xuất so với tổng sản phẩm trong nước
+Mức tiêu hao và tăng/giảm mức tiêu
+hao năng lượng cho sản xuất so với tổng sản phẩm trong nước năm báo cáo so với
+năm gốc 2010 được tính theo Công thức (15) như sau:
+<jsontable name="bang_28"> </jsontable>
+4.16. Vốn đầu tư phát triển toàn
+xã hội 
+a) Vốn đầu tư phát triển toàn xã
+hội năm báo cáo theo giá so sánh năm gốc 2010 được tính theo Công thức (16a)
+như sau:
+<jsontable name="bang_29"> </jsontable>
+b) Vốn đầu tư xây dựng cơ bản năm
+báo cáo theo giá so sánh năm gốc 2010 được tính theo Công thức (16b) như sau:
+<jsontable name="bang_30"> </jsontable>
+c) Vốn thực hiện của các dự án đầu
+tư nước ngoài theo giá hiện hành tính bằng VNĐ được tính theo Công thức (16c)
+như sau:
+<jsontable name="bang_31"> </jsontable>
+d) Thiết bị nhập khẩu (máy móc,
+thiết bị) tính chuyển trị giá nhập khẩu máy móc, thiết bị từ giá hiện hành về
+giá so sánh được tính theo Công thức (16d) như sau:
+<jsontable name="bang_32"> </jsontable>
+4.17. Doanh thu dịch vụ lưu trú
+và ăn uống, vận tải, kho bãi và hỗ trợ vận tải, bưu chính, chuyển phát và viễn
+thông, du lịch
+Doanh thu dịch vụ lưu trú và ăn
+uống, vận tải, kho bãi và hỗ trợ vận tải, bưu chính, chuyển phát và viễn thông,
+du lịch năm báo cáo so với năm gốc 2010 được tính theo Công thức (17) như sau:
+<jsontable name="bang_33"> </jsontable>
+4.18. Chi tiêu của khách quốc tế
+đến Việt Nam 
+Chi tiêu của khách quốc tế đến Việt
+  Nam năm báo cáo so với năm gốc 2010 được tính theo Công thức (18) như sau:
+<jsontable name="bang_34"> </jsontable>
+4.19. Giá trị hàng hóa xuất,
+nhập khẩu 
+Giá trị hàng hóa xuất, nhập khẩu
+năm báo cáo so với năm gốc 2010 được tính theo Công thức (19) như sau:
+<jsontable name="bang_35"> </jsontable>
+4.20. Thu nhập bình quân đầu
+người 1 tháng 
+Thu nhập bình quân đầu người 1
+tháng năm báo cáo so với năm gốc 2010 được tính theo Công thức (20) như sau:
+<jsontable name="bang_36"> </jsontable>
+4.21. Chi tiêu bình quân đầu
+người 1 tháng 
+Chi tiêu bình quân đầu người 1
+tháng năm báo cáo so với năm gốc 2010 được tính theo Công thức (21) như sau:
+<jsontable name="bang_37"> </jsontable>
+Điều 3. Quy
+định chuyển đổi về năm gốc 2010
+Tính chuyển giá trị của chỉ tiêu kỳ
+báo cáo theo giá năm gốc 1994 về giá năm gốc 2010 theo Công thức (22) như sau:
+<jsontable name="bang_38"> </jsontable>
+Trong đó:
+<jsontable name="bang_39"> </jsontable>
+Điều 4. Đối
+tượng thực hiện 
+1. Các tổ chức được phân công biên
+soạn các chỉ tiêu thống kê theo giá so sánh trong Hệ thống chỉ tiêu thống kê
+quốc gia, Hệ thống chỉ tiêu thống kê cấp tỉnh, huyện, xã và Hệ thống chỉ tiêu
+thống kê Bộ, ngành bao gồm:
+a) Tổng cục Thống kê;
+b) Các tổ chức thống kê thuộc Bộ,
+cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở Trung ương, Ủy ban
+nhân dân các cấp.
+2. Các Tổ chức, cá nhân sử dụng các
+chỉ tiêu thống kê theo giá so sánh.
+Điều 5. Trách
+nhiệm tổ chức thực hiện 
+1. Các tổ chức, cá nhân thuộc Điều
+4 có trách nhiệm thực hiện theo đúng quy định của Thông tư này.
+2. Tổng cục Thống kê chịu trách
+nhiệm kiểm tra, giám sát việc thực hiện Thông tư này.
+Điều 6. Hiệu
+lực thi hành
+1. Thông tư này có hiệu lực thi
+hành kể từ ngày 01 tháng 6 năm 2012 và thay thế Quyết định số 192 TCTK/TH ngày
+07/8/1995 của Tổng cục trưởng Tổng cục Thống kê về việc ban hành Bảng giá cố
+định năm 1994.
+2. Trong quá trình thực hiện, nếu
+có vướng mắc, các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở
+Trung ương, Ủy ban nhân dân các cấp gửi ý kiến về Bộ Kế hoạch và Đầu tư (Tổng
+cục Thống kê) để kịp thời xem xét, chỉnh lý.
+ 
+<jsontable name="bang_40"> </jsontable>
+ 
+
+
+
+
+PHỤ LỤC I
+BẢNG GIÁ BÁN SẢN PHẨM CỦA NGƯỜI SẢN XUẤT NÔNG, LÂM
+NGHIỆP VÀ THỦY SẢN NĂM 2010
+(Ban hành kèm theo Thông tư số 02/2012/TT-BKHĐT ngày 04 tháng 4 năm 2012
+của Bộ trưởng Bộ Kế hoạch và Đầu tư)
+A. Bảng
+giá bán sản phẩm của người sản xuất nông, lâm nghiệp và thủy sản năm 2010
+<jsontable name="bang_41"> </jsontable>
+ 
+
+
+
+
+B. Hướng
+dẫn sử dụng Bảng giá bán sản phẩm của người sản xuất nông, lâm nghiệp và thủy
+sản năm 2010
+I. Nguyên tắc xây dựng 
+1. Bảng giá bán sản phẩm của người
+sản xuất nông, lâm nghiệp và thủy sản năm 2010 (Bảng giá năm 2010) được sắp xếp
+theo thứ tự của Hệ thống ngành sản phẩm của Việt Nam.
+2. Bảng giá năm 2010 xây dựng trên
+cơ sở giá bán sản phẩm của người sản xuất hàng nông, lâm nghiệp và thủy sản.
+Giá mà người sản xuất trực tiếp bán sản phẩm của mình ra thị trường, kể cả bán
+tại nơi sản xuất hoặc nơi khác, không bao gồm các loại thuế và các khoản phụ
+thu khác.
+3. Mức giá bán theo từng vùng và cả
+nước của từng sản phẩm hàng hóa, dịch vụ là giá bình quân năm 2010, được tính
+theo phương pháp bình quân gia quyền từ mức giá của các tỉnh, thành phố trực
+thuộc Trung ương.
+II. Nội dung Bảng giá năm 2010
+Bảng giá năm 2010 gồm 482 danh điểm
+sản phẩm hàng hóa, dịch vụ của ngành nông, lâm nghiệp và thủy sản.
+Mỗi danh điểm trong Bảng giá năm
+2010 có bốn tiêu thức:
+- Mã sản phẩm 
+- Tên sản phẩm 
+- Đơn vị tính
+- Mức giá bán sản phẩm 
+III. Sử dụng Bảng giá năm 2010
+Bảng giá năm 2010 không phản ánh
+đầy đủ mức giá của từng sản phẩm theo các hình thái, phẩm cấp khác nhau mà chỉ
+phản ánh những sản phẩm đại diện, phổ biến có thể áp dụng cho từng nhóm hàng
+hóa, dịch vụ.
+1. Đối với những sản phẩm của đơn
+vị sản xuất có tên gọi phù hợp với tên danh điểm sản phẩm trong Bảng giá năm
+2010 thì sử dụng mức giá trong Bảng giá này. Tỉnh, thành phố thuộc vùng nào thì
+sử dụng mức giá của vùng đó để tính. Mức giá cả nước sử dụng để tính chung cho
+cả nước.
+2. Đối với những sản phẩm không có
+trong Bảng giá năm 2010 thì sử dụng chỉ số giá vùng của nhóm sản phẩm tương ứng
+năm báo cáo so với năm 2010 (do Tổng cục Thống kê cung cấp) và đơn giá hiện
+hành năm báo cáo của địa phương để tính đơn giá năm 2010 cho sản phẩm đó theo
+công thức:
+<jsontable name="bang_42"> </jsontable>
+3. Đối với những sản phẩm mới sản
+xuất sau khi ban hành Bảng giá năm 2010 thì phương pháp tính cũng áp dụng giống
+như đối với những sản phẩm không có giá bình quân.
+IV. Phương pháp tính các chỉ
+tiêu giá trị theo giá năm 2010
+Các chỉ tiêu theo giá cố định 2010
+tính theo công thức chung sau:
+<jsontable name="bang_43"> </jsontable>
+Trong đó:
+(1) Giá trị sản phẩm được tính theo
+công thức:
+åGTSXcđi  = åQiPi 
+GTSXcđi: Giá trị sản
+xuất của nhóm sản phẩm thứ i theo giá cố định 2010
+Qi: Khối lượng của sản
+phẩm thứ i
+Pi: Đơn giá cố định 2010
+của từng sản phẩm thuộc nhóm sản phẩm thứ i
+(2) Giá trị hoạt động dịch vụ được
+tính theo công thức:
+<jsontable name="bang_44"> </jsontable>
+V. Phương pháp tính đổi tốc độ
+tăng trưởng của các chỉ tiêu giá trị giữa 02 kỳ áp dụng mức giá cố định khác
+nhau
+1. Hệ thống ngành kinh tế Việt Nam
+mới (Ban hành theo Quyết định số 10/2007/QĐ-TTg ngày 23/1/2007) khác với Hệ
+thống ngành kinh tế quốc dân cũ (Ban hành theo Nghị định số 75/CP ngày 27/10/1993)
+nên việc tính toán phân bổ theo 02 Bảng giá cố định 1994, 2010 và theo hai Bảng
+phân ngành kinh tế cũng khác nhau.
+Để so sánh các chỉ tiêu giá trị của
+2 thời kỳ có mức giá cố định khác nhau và theo hai bảng phân ngành kinh tế khác
+nhau, sử dụng hệ số thu được trên cơ sở tính các chỉ tiêu năm 2011 theo 2 mức
+giá cố định 1994 và 2010 để làm hệ số tính đổi chung cho các năm.
+2. Phương pháp dùng hệ số để tính
+đổi số liệu từ năm 2010 trở về trước như sau:
+a) Trước hết chuyển đổi số tuyệt
+đối của chỉ tiêu theo giá cố định 1994 từ bảng phân ngành kinh tế cũ sang bảng
+phân ngành kinh tế mới (theo Hướng dẫn áp dụng Hệ thống ngành kinh tế Việt Nam
+2007 của Tổng cục Thống kê).
+b) Lấy chỉ tiêu giá trị của năm
+2011 tính theo 2 mức giá cố định cũ và mới để tính hệ số; rồi nhân với số liệu
+cũ (theo giá cố định 1994 nhưng đã chuyển đổi sang hệ thống ngành kinh tế mới).
+<jsontable name="bang_45"> </jsontable>
+Thí dụ: Giá trị sản xuất
+ngành thủy sản năm 2009 theo giá cố định 1994 là 100 tỷ đồng (số liệu này theo
+Bảng phân ngành kinh tế quốc dân). Giá trị sản lượng ngành thủy sản năm 2011
+theo giá cố định năm 1994 là 120 tỷ đồng và theo giá cố định 2010 là 150 tỷ
+đồng. Việc tính giá trị sản xuất ngành thủy sản năm 2009 theo Hệ thống ngành
+kinh tế Việt Nam và theo giá cố định 2010 được tiến hành như sau:
+Trước hết, chuyển số liệu giá trị
+sản xuất ngành thủy sản năm 2009 theo giá cố định 1994 sang hệ thống ngành kinh
+tế mới. Giá sử sau khi chuyển ta được giá trị sản xuất ngành thủy sản năm 2009
+theo giá cố định 1994 (theo Hệ thống ngành kinh tế Việt Nam) là 110 tỷ đồng. Như vậy, giá trị sản lượng ngành thủy sản năm 2009 theo giá cố định 2010 (theo
+Hệ thống ngành kinh tế Việt Nam) sẽ là:
+110
+tỷ đồng x  tỷ đồng
+3. Khi tính chỉ số phát triển định
+gốc của 1 năm đã dùng giá cố định 2010 so với năm dùng giá cố định 1994 thì có
+thể áp dụng 1 trong 2 phương pháp sau đây:
+a) Dùng chỉ số liên hoàn để tính ra
+chỉ số định gốc:
+Ví dụ: Số liệu giá trị sản
+xuất ngành chăn nuôi của tỉnh X như sau:
+Tính theo giá cố định năm 1994:
+<jsontable name="bang_46"> </jsontable>
+Tính theo giá cố định 2010:
+<jsontable name="bang_47"> </jsontable>
+Khi đó chỉ số phát triển định
+gốc năm 2013 so với năm 2005 sẽ là:
+
+         = 1,15 x 1,1043 x 1,0709 x
+1,0662 x 1,1034 x 1,066 x 1,031
+         = 1,9014 hay 190,14%
+b) Tính đổi số tuyệt đối theo giá
+cố định 1994 sang giá cố định 2010, sau đó tính chỉ số giữa 2 năm:
+Theo thí dụ ở mục a, hệ số H được
+tính trên cơ sở năm 2011 tính theo 2 mức giá cố định 2010 và 1994:
+<jsontable name="bang_48"> </jsontable>
+Năm 2005, tổng giá trị ngành chăn
+nuôi của tỉnh X tính theo giá trị cố định 2010 là:
+10
+tỷ x 1,2254 = 12,254 tỷ đồng
+Giá trị sản xuất ngành chăn nuôi
+năm 2013 so với năm 2005 (theo giá cố định 2010) là:
+
+<jsontable name="bang_49"> </jsontable>
+
+Cả hai phương pháp tính cho kết quả
+giống nhau.
+Trên đây là một số hướng dẫn, quy
+định chung trong việc sử dụng Bảng giá bán sản phẩm của người sản xuất nông,
+lâm nghiệp và thủy sản năm 2010.

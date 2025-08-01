@@ -1,0 +1,753 @@
+Index: 168359
+Tiêu đề: Thông tư 02/2021/TT-BTTTT về "Quy chuẩn kỹ thuật quốc gia về cấu trúc, định dạng dữ liệu phục vụ kết nối, tích hợp, chia sẻ dữ liệu giữa các hệ thống thông tin báo cáo trong Hệ thống thông tin báo cáo quốc gia" do Bộ Thông tin và Truyền thông ban hành
+Loại văn bản: Thông tư
+Số hiệu: 02/2021/TT-BTTTT
+Ngày ban hành: 21/06/2021
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Mạnh Hùng
+Nơi ban hành: Bộ Thông tin và Truyền thông
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG
+TƯ
+BAN
+HÀNH “QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ CẤU TRÚC, ĐỊNH DẠNG DỮ LIỆU PHỤC VỤ KẾT NỐI,
+TÍCH HỢP, CHIA SẺ DỮ LIỆU GIỮA CÁC HỆ THỐNG THÔNG TIN BÁO CÁO TRONG HỆ THỐNG
+THÔNG TIN BÁO CÁO QUỐC GIA”
+Căn cứ Luật Tiêu chuẩn và Quy chuẩn kỹ
+thuật ngày 29 tháng 6 năm 2006;
+Căn cứ Luật Công nghệ thông tin ngày
+29 tháng 6 năm 2006;
+Căn cứ Nghị định số 127/2007/NĐ-CP 
+ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết và
+hướng dẫn thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật:
+Căn cứ Nghị định số 78/2018/NĐ-CP  ngày
+16 tháng 5 năm 2018 của Chính phủ sửa đổi bổ sung một số điều của Nghị định số
+127/2007/NĐ-CP  ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết
+thi hành một số điều của Luật tiêu chuẩn và quy chuẩn kỹ thuật;
+Căn cứ Nghị định số 09/2019/NĐ-CP  ngày
+24 tháng 01 năm 2019 của Chính phủ quy định về chế độ báo cáo của cơ quan hành
+chính nhà nước;
+Căn cứ Nghị định số 17/2017/NĐ-CP  ngày
+17 tháng 02 năm 2017
+của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức
+của Bộ Thông tin và Truyền thông;
+Theo đề nghị của Vụ trưởng Vụ Khoa học
+và Công nghệ,
+Bộ trưởng Bộ Thông tin và Truyền thông
+ban hành Thông tư quy định Quy chuẩn kỹ thuật quốc gia về
+cấu trúc, định dạng dữ liệu phục vụ kết nối, tích hợp, chia sẻ dữ liệu giữa các
+hệ thống thông tin báo cáo trong Hệ thống thông tin báo cáo quốc gia.
+Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về
+cấu trúc, định dạng dữ liệu phục vụ kết nối, tích hợp, chia sẻ dữ liệu giữa các
+hệ thống thông tin báo cáo trong Hệ thống thông tin báo cáo quốc gia (QCVN
+125:2021/BTTTT).
+Điều 2. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm
+2022.
+Điều 3. Chánh Văn phòng, Vụ trưởng Vụ Khoa học và Công nghệ, Cục trưởng
+Cục Tin học hóa, Thủ trưởng các cư quan, đơn vị thuộc Bộ Thông tin và Truyền
+thông, Giám đốc Sở Thông tin và Truyền thông các tỉnh, thành phố trực thuộc
+Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông
+tư này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QCVN
+125:2021/BTTTT
+QUY
+CHUẨN KỸ THUẬT QUỐC GIA VỀ CẤU TRÚC, ĐỊNH DẠNG DỮ LIỆU PHỤC VỤ KẾT NỐI, TÍCH HỢP,
+CHIA SẺ DỮ LIỆU TRONG HỆ THỐNG THÔNG TIN BÁO CÁO QUỐC GIA
+National
+technical regulation on message structure
+and data format for connecting, integrating, exchanging data in National
+Reporting Information Systems.
+Lời nói đầu
+QCVN 125:2021/BTTTT do Cục Tin học
+hóa biên soạn, Vụ Khoa học và Công nghệ trình duyệt, Bộ Khoa học và Công
+nghệ thẩm định, Bộ Thông tin và Truyền thông ban hành kèm theo Thông tư số
+02/2021/TT-BTTTT ngày
+02
+tháng 6 năm 2021.
+ 
+QUY CHUẨN KỸ
+THUẬT QUỐC GIA VỀ CẤU TRÚC, ĐỊNH DẠNG DỮ LIỆU PHỤC VỤ KẾT NỐI, TÍCH HỢP, CHIA SẺ
+DỮ LIỆU TRONG HỆ THỐNG THÔNG TIN BÁO CÁO QUỐC GIA
+National
+technical regulation on message structure
+and data format for connecting, integrating, exchanging data in National
+Reporting Information Systems.
+1. QUY ĐỊNH
+CHUNG
+1.1. Phạm vi điều
+chỉnh
+Quy chuẩn kỹ thuật quốc gia này quy định các
+yêu cầu kỹ thuật về cấu
+trúc gói tin và định dạng dữ liệu phục vụ kết nối, tích hợp, chia sẻ dữ
+liệu giữa các hệ thống thông tin báo cáo trang Hệ thống thông tin báo cáo quốc
+gia, bao gồm: Hệ thống thông tin báo cáo của bộ, Cơ quan ngang bộ, cơ quan thuộc
+Chính phủ, Ủy ban nhân dân cấp tỉnh, Hệ thống thông tin báo cáo của Chính
+phủ, Thủ tướng Chính phủ.
+Các gói tin được quy định
+trong Quy chuẩn kỹ thuật quốc gia này gồm:
+- Gói tin chế độ báo cáo;
+- Gói tin biểu mẫu báo cáo,
+- Gói tin biểu mẫu báo cáo đề
+cương;
+- Gỏi tin số liệu báo
+cáo;
+- Gói tin số liệu báo cáo
+danh sách;
+- Gói tin gửi đề cương báo cáo;
+- Gói tin trạng thái báo cáo;
+- Gói tin danh mục ký báo cáo;
+- Gói tin danh mục chỉ tiêu báo
+cáo;
+- Gói tin bộ chỉ số (KPI);
+- Gỏi tin danh mục nhóm chỉ số;
+- Gói tin danh mục phân tổ chỉ số;
+- Gói tin dữ liệu chỉ số (KPI).
+Quy chuẩn này không hướng dẫn về mô hình kết nối,
+tích hợp, chia sẻ
+dữ liệu giữa các Hệ
+thống thông tin báo cáo.
+1.2. Đối tượng áp dụng
+Quy chuẩn kỹ thuật quốc gia này áp dụng đối với
+các cơ quan nhà nước, tổ chức,
+doanh nghiệp, cá nhân có hoạt động
+sản xuất, cung cấp, khai thác và sử dụng sản phẩm là Hệ thống thông tin
+báo cáo của bộ, Cơ quan ngang bộ, Cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh, Hệ thống thông
+tin báo cáo của Chính phủ, Thủ tướng Chính phủ.
+1.3. Tài liệu
+viện dẫn
+Quyết định số 20/2020/QĐ-TTg  ngày 22
+tháng 7 năm 2020 của Thủ tướng Chính phủ QCVN
+125:2021/BTTTT về mã định danh điện tử của các cơ quan, tổ chức phục vụ kết nối,
+chia sẻ dữ liệu với
+các bộ, ngành, địa phương.
+1.4. Giải
+thích từ ngữ
+1.4.1. Hệ thống thông tin báo cáo quốc
+gia, Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ quan thuộc Chính
+phủ, Ủy ban nhân dân cấp tỉnh, Hệ thống
+thông tin báo cáo của Chính phủ, Thủ tướng Chính phủ
+Hệ thống thông tin báo cáo quốc
+gia, Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ quan thuộc Chính
+phủ, Ủy ban nhân dân cấp tỉnh, Hệ thống thông tin báo cáo của Chính phủ, Thủ tướng
+Chính phủ theo quy định tại Điều 3 Nghị định số 09/2019/NĐ-CP
+ngày 24 tháng 01 năm 2019 của Chính phủ quy định về chế độ báo cáo của cơ quan hành
+chính nhà nước.
+1.4.2. Mã định danh điện tử Cơ quan
+Mã định danh điện tử của các cơ quan theo Quyết
+định số 20/2020/QĐ-TTg ngày 22 tháng 7
+năm 2020 của Thủ tướng Chính phủ về mã định danh điện tử của các cơ quan, tổ chức
+phục vụ kết nối, chia sẻ
+dữ liệu với các bộ, ngành, địa phương.
+1.4.3. Kiểu dữ liệu
+Thể hiện đặc tính của một thuộc tính dữ
+liệu. Có hai loại kiểu dữ liệu là kiểu dữ liệu cơ bản và kiểu dữ liệu có
+chứa hai hoặc nhiều hơn hai thuộc tính dữ liệu khác.
+1.4.4. Trạng thái
+Trạng thái của thuộc tính trong các quy định
+về đinh dạng gói tin, có hai trạng thái là:
+- Bắt buộc: Thuộc tính bắt buộc phải
+có dữ liệu (không được để trống).
+- Lặp lại: Các giá trị thuộc tính
+được phép lặp lại.
+2. QUY ĐỊNH KỸ
+THUẬT
+2.1. Quy định
+về các gói tin
+2.1.1. Cấu
+trúc, định dạng dữ liệu gói tin chế độ báo cáo
+2.1.1.1. Mô tả
+Gói tin mô tả chế độ báo
+cáo (do người hoặc Cơ quan
+có thẩm quyền ban hành chế độ báo
+cáo của các Cơ quan hành chính nhà nước ban hành) ở dạng dữ liệu số.
+2.1.1.2. Cấu trúc gói tin chế độ báo
+cáo
+Cấu trúc gói tin chế độ báo cáo gồm 04 phần
+(được minh họa tại Hình 1):
+- Phần chứa toàn bộ gói tin chế độ
+báo cáo;
+- Phần chứa thông tin chính (Header);
+- Phần chứa tệp tin đính kèm chế
+độ báo cáo
+(Attachments);
+- Phần chứa thông tin danh sách biểu mẫu
+báo cáo thuộc chế độ báo cáo (ReportList).
+
+Hình 1 - Cấu
+trúc gói tin chế độ
+báo cáo
+2.1.1.3. Định dạng dữ liệu gói tin chế
+độ báo cáo
+Định dạng dữ liệu gói tin chế độ báo
+cáo được quy định tại Bảng 1.
+Bảng 1 - Định
+dạng dữ liệu gói tin chế độ báo
+cáo
+<jsontable name="bang_2"> </jsontable>
+2.1.1.4. Định dạng dữ liệu “File”
+trong Bảng 1
+Định dạng dữ liệu "File” (thuộc phần
+chứa tệp tín đính kèm chế độ báo cáo) trong Bảng 1 được quy định tại
+Bảng 2.
+Bảng 2 - Định
+dạng dữ liệu File
+trong Bảng 1
+<jsontable name="bang_3"> </jsontable>
+2.1.2. Cấu
+trúc, định dạng dữ liệu gói tin biểu mẫu báo cáo
+2.1.2.1. Mô tả
+Gói tin mô tả các chỉ tiêu (hàng) và các
+thuộc tính (cột) đã được
+quy định trong chế độ báo cáo ở dạng dữ liệu số.
+2.1.2.2. Cấu trúc gói tin biểu mẫu báo cáo
+Cấu trúc gói tin biểu mẫu báo cáo
+gồm 03 phần (được minh họa tại Hình 2):
+- Phần chứa toàn bộ gói tin biểu mẫu
+báo cáo;
+- Phần chứa thông tin chính (Header);
+- Phần chứa nội dung biểu mẫu báo cáo
+(Content).
+
+Hình 2 - Cấu trúc gói
+tin biểu mẫu báo cáo
+2.1.2.3. Định dạng dữ liệu gói tin biểu
+mẫu báo cáo
+Định dạng dữ liệu trong gói tin biểu mẫu
+báo cáo được quy định tại Bảng 3.
+Bảng 3 - Định dạng
+dữ liệu gói tín biểu mẫu báo cáo
+<jsontable name="bang_4"> </jsontable>
+2.1.2.4. Định dạng dữ
+liệu “Attribute” trong Bảng 3
+Định dạng dữ liệu “Attribute” (thuộc phần
+chứa thông tin cấu trúc biểu mẫu) trong Bảng 3 được quy định
+tại Bảng 4.
+Bảng 4 - Định
+dạng dữ liệu “Attribute” trong Bảng 3
+<jsontable name="bang_5"> </jsontable>
+2.1.2.5. Định dạng dữ liệu “Indicator” trong Bảng 3
+Định dạng dữ liệu “Indicator” (thuộc phần
+chứa nội dung biểu
+mẫu báo cáo) trong Bảng 3 được quy định
+tại Bảng 5.
+Bảng 5 - Định dạng
+dữ liệu “Indicator”
+trong Bảng 3
+<jsontable name="bang_6"> </jsontable>
+2.1.2.6. Định dạng dữ liệu “Rule”
+trong Bảng 3
+Định dạng dữ liệu “Rule” (thuộc phần chứa nội dung biểu
+mẫu báo cáo) trong Bảng 3 được quy định tại Bảng 6.
+Bảng 6 - Định dạng
+dữ liệu “Rule” trong Bảng 3
+<jsontable name="bang_7"> </jsontable>
+2.1.3. Cấu
+trúc, định dạng dữ liệu gói tin biểu mẫu báo cáo đề cương
+2.1.3.1. Mô tả
+Gói tin mô tả biểu mẫu báo cáo đề cương
+bao gồm các đề mục đã được quy định trong chế độ báo cáo ở dạng dữ liệu số.
+2.1.3.2. Cấu trúc gói tin
+biểu mẫu báo cáo đề cương
+Cấu trúc gói tin biểu mẫu báo cáo
+đề cương gồm 03 phần (được minh họa tại
+Hình 3):
+- Phần chứa toàn bộ gói tin biểu mẫu báo cáo
+đề cương;
+- Phần chứa thông tin chính (Header);
+- Phần chứa thông tin cấu trúc biểu mẫu báo cáo
+đề cương (Content),
+
+Hình 3 - Cấu trúc gói tin biểu mẫu
+báo cáo đề cương
+2.1.3.3. Định dạng dữ liệu gói tin biểu
+mẫu báo cáo đề cương
+Định dạng dữ liệu trong
+gói tin biểu mẫu báo cáo đề cương được
+quy định tại Bảng
+7.
+Bảng 7 - Định
+dạng dữ liệu gói tin biểu mẫu báo cáo đề cương
+<jsontable name="bang_8"> </jsontable>
+2.1.3.4. Định dạng dữ
+liệu “Title” trong Bảng 7
+Định dạng dữ liệu “Title”
+(thuộc phần chứa thông tin cấu trúc biểu mẫu báo cáo đề cương)
+trong Bảng 7 được quy định tại Bảng 8.
+Bảng 8 - Định dạng
+dữ liệu “Title” trong Bảng 7
+<jsontable name="bang_9"> </jsontable>
+2.1.4. Cấu
+trúc, định dạng dữ liệu gói tin số liệu báo cáo
+2.1.4.1. Mô tả
+Gói tin mô tả báo cáo (của cơ quan báo
+cáo) ở dạng dữ liệu
+số. Cơ quan báo cáo thực hiện theo biểu mẫu đã quy định sẵn về hàng, cột.
+2.1.4.2. Cấu trúc gói tin số liệu
+báo cáo
+Cấu trúc gói tin số liệu báo cáo gồm
+04 phần (được minh họa
+tại Hình 4):
+- Phần chứa toàn bộ gói tin số liệu báo
+cáo;
+- Phần chứa thông tin chính (Header);
+- Phần chứa dữ liệu báo cáo (Data);
+- Phần chứa tệp tin đính kèm báo cáo
+(Attachments).
+
+Hình 4 - Cấu
+trúc gói tin số liệu báo cáo
+2.1.4.3. Định dạng dữ liệu gói tin
+số liệu báo cáo
+Định dạng dữ liệu trong gói tin số liệu báo
+cáo được quy định tại Bảng 9.
+Bảng 9 - Định dạng dữ liệu
+gói tin số liệu báo cáo
+<jsontable name="bang_10"> </jsontable>
+2.1.4.4. Định dạng dữ liệu “File”
+trong Bảng 9
+Định dạng dữ liệu “File" (thuộc phần
+chứa tệp tin đính
+kèm báo cáo) trong Bảng 9 được quy định
+tại Bảng 10.
+Bảng 10 - Định dạng dữ liệu
+“File" tại Bảng 9
+<jsontable name="bang_11"> </jsontable>
+2.1.5. Cấu
+trúc, định dạng dữ liệu gói tin số liệu báo cáo danh sách
+2.1.5.1. Mô tả
+Gói tin mô tả báo cáo (của cơ quan báo
+cáo) ở dạng dữ liệu số. Cơ
+quan báo cáo thực hiện theo biểu mẫu đã quy định sẵn về cột, không quy định cố
+định về hàng (cơ quan báo
+cáo có thể thêm các
+hàng tùy theo nhu cầu).
+2.1.5.2. Cấu trúc gói tin số liệu
+báo cáo danh sách
+Cấu trúc gói tin số liệu báo cáo
+danh sách gồm 05 phần (được minh họa tại Hình 5);
+- Phần chứa toàn bộ gói tin số liệu báo cáo
+danh sách;
+- Phần chứa thông tin chính (Header);
+- Phần chứa dữ liệu chỉ tiêu báo cáo
+(Indicator);
+- Phần chứa dữ liệu báo cáo
+(Data);
+- Phần chứa tệp tin đính kèm báo cáo
+(Attachments).
+
+Hình 5 - Cấu trúc
+gói tin số liệu báo cáo
+danh sách
+2.1.5.3. Định dạng dữ liệu gói tin số
+liệu báo cáo danh sách
+Định dạng dữ liệu trong gói tin số liệu
+báo cáo danh sách được
+quy định tại Bảng 11. 
+Bảng 11 - Định dạng
+dữ liệu gói tin số liệu
+báo cáo danh sách
+<jsontable name="bang_12"> </jsontable>
+2.1.5.4. Định dạng dữ liệu
+“Indicator” trong Bảng 11
+Định dạng dữ liệu “Indicator” (thuộc phần chứa dữ liệu chỉ tiêu báo
+cáo) trong Bảng 11 được quy định
+tại Bảng 12.
+Bảng 12 - Định dạng
+dữ liệu “Indicator” trong Bảng 11
+<jsontable name="bang_13"> </jsontable>
+2.1.5.5. Định dạng dữ liệu “File”
+trong Bảng 11
+Định dạng dữ liệu "File” (thuộc phần
+chứa tệp tin đính kèm báo cáo) trong Bảng 11 được quy định tại Bảng 13.
+Bảng 13 - Định dạng
+dữ liệu “File” trong Bảng 11
+<jsontable name="bang_14"> </jsontable>
+2.1.6. Cấu
+trúc, định dạng dữ liệu gói tin gửi đề cương báo cáo
+2.1.6.1. Mô tả
+Gói tin mô tả gửi đề cương
+báo cáo (của cơ quan báo cáo) ở dạng dữ liệu số.
+2.1.6.2. Cấu trúc gói tin gửi đề cương
+báo cáo
+Cấu trúc gói tin gửi đề cương báo cáo gồm
+04 phần (được minh họa tại Hình 6):
+- Phần chứa toàn bộ gói tin gửi đề
+cương báo cáo;
+- Phần chứa thông tin chính
+(Header);
+- Phần chứa dữ liệu báo cáo (Data);
+- Phần chứa tệp tin đính kèm báo cáo
+(Attachments).
+
+Hình 6 - Cấu trúc
+gói tin gửi đề cương báo
+cáo
+2.1.6.3. Định dạng
+dữ liệu gói tin
+gửi đề cương báo
+cáo
+Định dạng dữ liệu trong gói tin gửi đề
+cương báo cáo được quy định
+tại Bảng 14. 
+Bảng 14 - Định
+dạng dữ liệu gói tin gửi đề cương báo cáo
+<jsontable name="bang_15"> </jsontable>
+2.1.6.4. Định dạng dữ liệu “File”
+trong Bảng 14
+Định dạng dữ liệu “File” (thuộc phần chứa tệp tin đính
+kèm báo cáo) trong Bảng 14 được quy định tại Bảng 15.
+Bảng 15 - Định dạng
+dữ liệu “File” trong Bảng 14
+<jsontable name="bang_16"> </jsontable>
+2.1.7. Cấu
+trúc, định dạng dữ liệu gói tin trạng thái báo cáo
+2.1.7.1. Mô tả
+Gói tin mô tả thông tin về tình trạng xử lý
+của báo cáo.
+2.1.7.2. Cấu trúc gói tin trạng thái
+báo cáo
+Cấu trúc gói tin trạng thái báo cáo gồm
+03 phần (được minh họa tại Hình 7):
+- Phần chứa toàn bộ gói tin trạng thái báo cáo;
+- Phần chứa thông tin chính;
+- Phần chứa thông tin trạng thái báo
+cáo.
+
+Hình 7 - Cấu
+trúc gói tin trạng thái báo cáo
+2.1.7.3. Định dạng dữ liệu gói tin trạng
+thái báo cáo
+Định dạng dữ liệu trong gói tin trạng thái
+báo cáo được quy định tại Bảng 16.
+Bảng 16 - Định dạng
+dữ liệu gói tin trạng thái báo cáo
+<jsontable name="bang_17"> </jsontable>
+2.1.8. Cấu
+trúc, định dạng dữ liệu gói tin danh mục kỳ báo cáo
+2.1.8.1. Mô tả
+Gói tin mô tả thông tin về kỳ
+báo cáo.
+2.1.8.2. Cấu trúc gói tin danh mục kỳ
+báo cáo
+Cấu trúc gói tin danh mục kỳ báo cáo gồm
+02 phần (được minh họa tại Hình 8)
+- Phần chứa toàn bộ gói tin danh
+mục kỳ báo cáo;
+- Phần chứa thông tin chính (Header)
+
+Hình 8 - Cấu
+trúc gói tin danh mục kỳ báo cáo
+2.1.8.3. Định dạng dữ liệu gói tin
+danh mục kỳ báo cáo
+Định dạng dữ liệu trong gói tin danh mục
+kỳ báo cáo được quy định tại Bảng 17. 
+Bảng 17 - Định dạng
+dữ liệu gói tin danh mục
+kỳ báo cáo
+<jsontable name="bang_18"> </jsontable>
+2.1.9. Cấu
+trúc, định dạng dữ liệu gói tin danh mục chỉ tiêu báo cáo
+2.1.9.1. Mô tả
+Gói tin mô tả danh mục chỉ tiêu (hàng)
+cho gói tin số liệu báo cáo.
+2.1.9.2. Cấu trúc gói tin danh mục chỉ
+tiêu báo cáo
+Cấu trúc gói tin danh mục chỉ tiêu báo
+cáo gồm 02 phần (được minh họa tại Hình 9):
+- Phần chứa toàn bộ gói tin danh mục chỉ tiêu báo
+cáo;
+- Phần chứa thông tin chính.
+
+Hình 9 - Cấu trúc
+gói tin danh mục chỉ tiêu báo cáo
+2.1.9.3. Định dạng dữ liệu gói tin
+danh mục chỉ tiêu báo cáo
+Định dạng dữ liệu trong gói tin danh mục
+chỉ tiêu báo cáo được quy định
+tại Bảng 18. 
+Bảng 18 - Định dạng
+dữ liệu gói tin danh mục chỉ tiêu báo cáo
+<jsontable name="bang_19"> </jsontable>
+2.1.10. Cấu
+trúc, định dạng dữ liệu gói tin bộ chỉ số (KPI)
+2.1.10.1. Mô tả
+Gói tin mô tả bộ chỉ số phục
+vụ chỉ đạo, điều hành (KPI) ở dạng dữ liệu số.
+2.1.10.2. Cấu trúc gói tin bộ chỉ số (KPI)
+Cấu trúc gói tin bộ chỉ số gồm 02 phần
+(được minh họa tại Hình 10):
+- Phần chứa toàn bộ gói tin bộ chỉ số
+(KPI);
+- Phần chứa thông tin chính.
+
+Hình 10 - Cấu
+trúc gói tin bộ chỉ
+số
+(KPI)
+2.1.10.3. Định dạng dữ liệu gói tin bộ chỉ số (KPI)
+Định dạng dữ liệu trong gói tin bộ chỉ
+số (KPI) được quy định tại Bảng 19 
+Bảng 19 - Định dạng
+dữ liệu gói tin bộ chỉ số (KPI)
+<jsontable name="bang_20"> </jsontable>
+2.1.11. Cấu
+trúc, định dạng dữ liệu gói tin danh mục nhóm chỉ số
+2.1.11.1. Mô tả
+Gói tin danh mục nhóm chỉ số mô tả
+nhóm các chỉ số ở dạng dữ
+liệu số.
+2.1.11.2. Cấu trúc gói tin danh mục
+nhóm chỉ số
+Cấu trúc gói tin danh mục nhóm chỉ số
+gồm 02 phần (được minh họa tại Hình 11)
+- Phần chứa toàn bộ gói tin danh mục
+nhóm chỉ số:
+- Phần chứa thông tin chính.
+
+Hình 11 - Cấu
+trúc gói tin
+danh mục nhóm chỉ số
+2.1.11.3. Định dạng dữ liệu gói tin danh mục nhóm chỉ số
+Định dạng dữ liệu trong gói tin danh mục
+nhóm chỉ số được quy định tại
+Bảng 20. 
+Bảng 20 - Định dạng
+dữ liệu gói tin danh mục
+nhóm chỉ số
+<jsontable name="bang_21"> </jsontable>
+2.1.12. Cấu
+trúc, định dạng dữ liệu gói tin danh mục phân tổ chỉ số
+2.1.12.1. Mô tả
+Gói tin mô tả các phân tổ chỉ số dưới
+dạng dữ liệu số. Một chỉ tiêu có nhiều phân tố.
+2.1.12.2. Cấu trúc gói tin danh mục phân tổ chỉ số
+Cấu trúc gói tin danh mục phân tổ chỉ số gồm 02 phần
+(được minh họa tại Hình 12):
+- Phần chứa toàn bộ gói tin danh mục
+phân tổ chỉ số;
+- Phần chứa thông tin chính.
+
+Hình 12 - Cấu trúc gói
+tin danh mục phân
+tổ
+chỉ số
+2.1.12.3. Định dạng dữ liệu gói tin
+danh mục phân tổ chỉ số
+Định dạng dữ liệu trong gói tin danh mục
+phân tổ chỉ số được quy định tại Bảng
+21.
+Bảng 21 - Định dạng
+dữ liệu gói tin
+danh mục phân tổ chỉ số
+<jsontable name="bang_22"> </jsontable>
+2.1.12.4. Định dạng dữ liệu “Item”
+trong Bảng 21
+Định dạng dữ liệu "Item” (thuộc phần
+chứa thông tin chính) trong Bảng 21 được quy định
+tại Bảng 22.
+Bảng 22 - Định
+dạng dữ liệu “Item” trong Bảng 21
+<jsontable name="bang_23"> </jsontable>
+2.1.13. Cấu
+trúc, định dạng dữ liệu gói tin dữ liệu chỉ số (KPI)
+2.1.13.1. Mô tả
+Gói tin mô tả dữ liệu của một
+chỉ số (KPI) trong
+một kỳ báo cáo ở dạng dữ liệu
+số.
+2.1.13.2. Cấu trúc gói tin
+dữ liệu chỉ số (KPI)
+Cấu trúc gói tin dữ liệu chỉ số (KPl) gồm 03 phần (được
+minh họa tại Hình 13):
+- Phần chứa toàn bộ gói tin dữ
+liệu chỉ số (KPI);
+- Phần chứa thông tin chính;
+- Phần chứa dữ liệu chỉ số.
+
+Hình 13 - Cấu trúc gói tín
+dữ liệu chỉ số (KPl)
+2.1.13.3. Định dạng dữ liệu gói tin dữ liệu chỉ số (KPI)
+Định dạng dữ liệu trong gói tin dữ liệu
+chỉ số (KPI) được quy định
+tại Bảng 23.
+Bảng 23 - Định
+dạng dữ liệu gói tin dữ liệu chỉ số (KPI)
+<jsontable name="bang_24"> </jsontable>
+2.2. Quy định
+về ký số
+a) Tiêu chuẩn ký số thực hiện
+theo tiêu chuẩn JSON Web Signature (JWS) RFC 7515. Trình tự ký số theo quy định
+của Ban Cơ yếu Chính phủ quy định. Mô tả gói tin ký số như tại Bảng 24.
+Bảng 24 - Mô
+tả gói tin ký số
+<jsontable name="bang_25"> </jsontable>
+b) Các gói tin bắt buộc ký số:
+Các gói tin bắt buộc ký số như tại Bảng 25.
+Bảng 25 - Các
+gói tin bắt buộc ký số
+<jsontable name="bang_26"> </jsontable>
+3. PHƯƠNG
+PHÁP ĐO VÀ ĐÁNH GIÁ KẾT QUẢ
+3.1. Đo gửi
+gói tin
+a) Trích xuất tất cả các gói
+tin (nêu tại Điều 2 của Quy chuẩn này) được gửi từ hệ thống thông tin báo cáo
+(hệ thống cần đo).
+b) Kiểm tra nội dung từng gói tin đã trích xuất,
+đối chiếu với quy định của gói tin tương ứng quy định tại Điều 2
+của Quy chuẩn này.
+c) Nếu tất cả các trường thông tin trong gói tin
+phù hợp với quy định tương ứng tại Điều 2 của Quy chuẩn này thì kết luận gói
+tin đó là đạt.
+d) Nếu có bất kỳ trường thông tin nào
+trong gói tin không phù hợp với quy định tương ứng tại Điều 2 của Quy chuẩn này
+thì kết luận gói
+tin đó là không đạt.
+3.2. Đo nhận
+gói tin
+a) Chuẩn bị gói tin mẫu đúng theo
+các quy định kỹ thuật của Quy chuẩn.
+b) Gửi gói tin mẫu tới hệ thống thông tin
+báo cáo nhận (hệ thống cần đo).
+c) Nếu tất cả thông tin trong gói tin gửi mã hệ thống
+thông tin báo cáo nhận đều xử lý được (đọc và hiển thị các nội dung) thì kết luận gói tin
+đó là đạt
+d) Nếu có bất kỳ thông tin
+trong gói tin gửi mà hệ thống thông tin báo cáo nhận không xử lý được (đọc
+và hiển thị đúng các nội dung)
+thì kết luận gói tin đó
+là
+không đạt.
+3.3. Đánh giá
+kết quả
+a) Nếu tất cả các gói tin đo tại 3.1 và 3.2 của Quy chuẩn này đều đạt thì kết luận hệ thống là
+phù hợp quy chuẩn.
+b) Nếu có bất kỳ một (01) gói tin đo tại 3.1 và 3.2 của Quy chuẩn này không đạt thì kết
+luận hệ thống là không phù
+hợp quy chuẩn.
+4. QUY ĐỊNH VỀ QUẢN
+LÝ
+4.1. Cấu trúc gói tin và định
+dạng dữ liệu của Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ quan
+thuộc Chính phủ. Ủy ban nhân dân cấp tỉnh, Hệ thống thông tin báo cáo của Chính
+phủ, Thủ tướng Chính phủ thuộc phạm vi điều chỉnh nêu tại 1.1 của
+Quy chuẩn này phải tuân thủ
+các yêu cầu kỹ
+thuật quy định trong Điều 2 của Quy chuẩn này.
+4.2. Sản phẩm phải được
+công bố hợp quy là
+các Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ quan thuộc
+Chính phủ, Ủy ban nhân
+dân cấp tỉnh, Hệ thống thông tin báo cáo
+của Chính phủ, Thủ tướng Chính phủ. Việc công bố hợp quy dựa trên kết quả tự đánh
+giá sự phù hợp của tổ chức, cá nhân công bố hợp quy, Kết quả đo kiểm/thử nghiệm
+phục vụ công bố hợp quy
+phải thực hiện tại phòng thử nghiệm được
+chỉ định theo quy định hiện hành.
+4.3. Việc công bố hợp quy thực hiện
+theo Thông tư số
+28/2012/TT-BKHCN  ngày 12 tháng 12 năm 2012 và Thông tư số
+02/2017/TT-BKHCN  ngày 31 tháng 3 năm 2017 của Bộ Khoa học và Công nghệ và các
+văn bản điều chỉnh sau này (nếu có).
+5. TRÁCH NHIỆM CỦA TỔ
+CHỨC, CÁ NHÂN
+5.1. Cơ quan nhà nước, tổ
+chức, cá nhân có hoạt động sản
+xuất, cung cấp, khai thác
+và sử dụng Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ quan thuộc
+Chính phủ, Ủy ban nhân dân cấp tỉnh, Hệ thống thông tin báo cáo của Chính phủ.
+Thủ tướng Chính
+phủ
+có trách nhiệm đảm bảo tuân
+thủ Quy chuẩn này và chịu sự kiểm tra của Cơ quan quản lý nhà nước
+theo quy định.
+5.2. Trách nhiệm công bố hợp quy phù hợp với Quy
+chuẩn này: Các tổ chức, doanh nghiệp, cá nhân sản xuất có trách nhiệm công bố hợp quy đối với
+sản phẩm là Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ quan thuộc
+Chính phủ, Ủy ban nhân dân cấp tỉnh. Hệ thống thông tin báo cáo của Chính phủ,
+Thủ tướng Chính phủ
+5.3. Cục Tin học hóa có
+trách nhiệm tiếp nhận đăng ký công bố hợp quy, thực hiện quản lý, hướng dẫn
+và kiểm tra việc
+công bố hợp quy
+6. TỔ CHỨC THỰC HIỆN
+6.1. Cục Tin học hoá có trách nhiệm
+chủ trì tổ chức, phối hợp với Cục
+Kiểm soát thủ tục hành chính - Văn phòng Chính phủ hướng dẫn, kiểm tra việc thực
+hiện các quy định tại Quy chuẩn kỹ thuật quốc gia này.
+6.2. Trong trường hợp các quy
+định tại Quy chuẩn kỹ thuật quốc gia này có sự thay đổi, bổ sung hoặc được thay thế thì thực hiện
+theo quy định tại văn bản mới.
+6.3. Trong quá trình triển khai
+thực hiện Quy chuẩn này, nếu có vấn đề phát sinh, vướng mắc, các tổ chức và cá
+nhân có liên quan phản ánh bằng văn bản về Bộ Thông tin và Truyền thông
+(Vụ Khoa học và Công nghệ) để được hướng dẫn, giải quyết./.
+ 
+MỤC LỤC
+1. QUY ĐỊNH CHUNG 
+1.1. Phạm vi điều chỉnh 
+1.2. Đối tượng áp dụng 
+1.3. Tài liệu viện dẫn 
+1.4. Giải thích từ ngữ
+1.4.1 Hệ thống thông tin báo cáo quốc
+gia, Hệ thống thông tin báo cáo của bộ, cơ quan ngang bộ, cơ
+quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh, Hệ thống thông tin báo cáo của Chính phủ,
+Thủ tướng Chính phủ
+1.4.2. Mã định danh điện tử cơ quan,
+đơn vị 
+1.4.3. Kiểu dữ liệu 
+1.4.4. Trạng thái
+2. QUY ĐỊNH KỸ THUẬT 
+2.1. Quy định về các gói tin 
+2.1.1. Cấu trúc, định dạng dữ liệu gói
+tin chế độ báo cáo 
+2.1.2. Cấu trúc, định dạng dữ liệu gói
+tin biểu mẫu báo cáo 
+2.1.3. Cấu trúc, định dạng dữ liệu gói tin biểu mẫu báo cáo
+đề cương 
+2.1 4 Cấu trúc, định dạng dữ liệu gỏi
+tín số liệu báo cáo 
+2.1.5. Cấu trúc, định dạng dữ liệu gói
+tin số liệu báo cáo danh
+sách 
+2.1.6. Cấu trúc, định dạng dữ liệu gói tin gửi đề
+cương báo cáo 
+2.1.7. Cấu trúc, định dạng dữ liệu gói
+tin trạng thái
+báo
+cáo 
+2.1.8. Cấu trúc, định dang dữ liệu gói tin danh mục
+kỳ báo cáo 
+2.1.9. Cấu trúc, định dạng dữ liệu gói
+tin danh mục chỉ tiêu báo cáo
+2.1.10. Cấu trúc, định dạng dữ liệu gói tin
+bộ chỉ số (KPl) 
+2.1.11. Cấu trúc, định dạng dữ liệu
+gói tin danh mục nhóm chỉ số
+
+2.1.12. Cấu trúc, định dạng dữ liệu
+gói tin danh mục phân tổ chỉ số
+
+2.1.13. Cấu trúc, định dạng dữ liệu gói tin dữ liệu
+chỉ số (KPI) 
+2.2. Quy định về ký số
+3. PHƯƠNG PHÁP ĐO VÀ ĐÁNH GIÁ KẾT QUẢ 
+3.1. Đo gửi gói tin 
+3.2. Đo nhận gói tin 
+3.3. Đánh giá kết quả 
+4. QUY ĐỊNH VỀ QUẢN LÝ
+5. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN 
+6. TỔ CHỨC THỰC HIỆN 
+Phụ lục A (Tham khảo) Ví dụ về cấu
+trúc các gói tin và định dạng dữ liệu 
+Phụ lục B (Tham khảo) Ví dụ về ký số 
+THƯ MỤC TÀI LIỆU THAM KHẢO
+ 
+
+<jsontable name="bang_27"> </jsontable>

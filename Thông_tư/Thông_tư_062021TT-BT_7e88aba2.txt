@@ -1,0 +1,2927 @@
+Index: 163293
+Tiêu đề: Thông tư 06/2021/TT-BTTTT "Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối mạng thông tin di động 5G độc lập - Phần truy nhập vô tuyến" do Bộ trưởng Bộ Thông tin và Truyền thông ban hành
+Loại văn bản: Thông tư
+Số hiệu: 06/2021/TT-BTTTT
+Ngày ban hành: 31/08/2021
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Mạnh Hùng
+Nơi ban hành: Bộ Thông tin và Truyền thông
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG
+TƯ
+BAN
+HÀNH “QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ THIẾT BỊ ĐẦU CUỐI MẠNG THÔNG TIN DI ĐỘNG
+5G ĐỘC LẬP - PHẦN TRUY NHẬP VÔ TUYẾN”
+Căn cứ Luật
+Tiêu chuẩn và Quy chuẩn kỹ thuật ngày 29 tháng 6 năm 2006;
+Căn cứ Luật
+Viễn thông ngày 23 tháng 11 năm 2009;
+Căn cứ Luật
+Tần số vô tuyến điện ngày 23 tháng 11 năm 2009;
+Căn cứ Nghị định số 127/2007/NĐ-CP ngày 01 tháng 8 năm 2007 của
+Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Tiêu chuẩn
+và Quy chuẩn kỹ thuật;
+Căn cứ Nghị định số 78/2018/NĐ-CP ngày 16 tháng 5 năm 2018 của Chính
+phủ sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP ngày 01 tháng 8 năm 2007 của
+Chính phủ quy định chi tiết thi hành một số điều Luật Tiêu chuẩn và Quy chuẩn kỹ
+thuật;
+Căn cứ Nghị định số 17/2017/NĐ-CP ngày 17 tháng 02 năm 2017 của Chính
+phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin
+và Truyền thông;
+Theo đề nghị của Vụ trưởng Vụ Khoa học
+và Công nghệ,
+Bộ trưởng Bộ Thông tin và Truyền thông
+ban hành Thông tư quy định Quy chuẩn kỹ thuật, quốc gia về thiết bị đầu cuối mạng
+thông tin di động 5G độc lập - Phần truy nhập vô tuyến.
+Điều 1. Ban
+hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối mạng
+thông tin di động 5G độc lập - Phần truy nhập vô tuyến (QCVN 127:2021/BTTTT).
+Điều 2. Thông
+tư này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm 2022.
+Điều 3. Lộ
+trình áp dụng
+1. Kể từ ngày 01 tháng 7 năm 2022, thiết
+bị đầu cuối mạng thông tin di động 5G độc lập nhập khẩu và sản xuất trong nước
+phải đáp ứng các yêu cầu quy định tại QCVN
+127:2021/BTTTT trước khi lưu thông trên thị trường.
+2. Khuyến khích các doanh nghiệp, tổ
+chức, cá nhân sản xuất, nhập khẩu thiết bị đầu cuối mạng thông tin di động 5G độc
+lập áp dụng các quy định của QCVN
+127:2021/BTTTT kể từ ngày Thông tư này có hiệu lực thi hành.
+Điều 4. Chánh
+Văn phòng, Vụ trưởng Vụ Khoa học và Công nghệ, Thủ trưởng các cơ quan, đơn vị
+thuộc Bộ Thông tin và Truyền thông, Giám đốc Sở Thông tin và Truyền thông các tỉnh,
+thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách
+nhiệm thi hành Thông tư này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QCVN
+127:2021/BTTTT
+QUY
+CHUẨN KỸ THUẬT QUỐC GIA VỀ THIẾT BỊ ĐẦU CUỐI MẠNG THÔNG TIN DI ĐỘNG 5G ĐỘC LẬP-PHẦN
+TRUY NHẬP VÔ TUYẾN
+National
+technical regulation on Standalone 5G User Equipment - Radio Access
+ 
+Mục lục
+1. QUY ĐỊNH CHUNG
+1.1. Phạm vi điều chỉnh
+1.2. Đối tượng áp dụng
+1.3. Tài liệu viện dẫn
+1.4. Giải thích từ ngữ
+1.5. Ký hiệu
+1.6. Chữ viết tắt
+2. QUY ĐỊNH KỸ THUẬT
+2.1. Yêu cầu đối với UE hoạt động trên
+dải tần FR1
+2.1.1. Yêu cầu đối với máy phát
+2.1.1.1. Công suất đầu ra cực đại
+2.1.1.2. Công suất đầu ra cực tiểu
+2.1.1.3. Phát xạ phổ đầu ra
+2.1.2. Yêu cầu đối với máy thu
+2.1.2.1. Độ nhạy tham chiếu
+2.1.2.2. Độ chọn lọc kênh lân cận
+2.1.2.3. Đặc tính chặn
+2.1.2.4. Đáp ứng giả
+2.1.2.5. Đặc tính xuyên điều
+chế
+2.1.2.6. Phát xạ giả
+2.2. Yêu cầu đối với UE hoạt động trên
+dải tần FR2
+2.2.1. Yêu cầu đối với máy phát
+2.2.1.1. Công suất đầu ra cực đại
+2.2.1.2. Công suất đầu ra cực tiểu
+2.2.1.3. Phát xạ phổ đầu ra
+2.2.2. Yêu cầu đối với máy thu
+2.2.2.1. Độ nhạy tham chiếu
+2.2.2.2. Độ chọn lọc kênh lân cận
+2.2.2.3. Đặc tính chặn
+2.2.2.4. Phát xạ giả
+3. PHƯƠNG PHÁP ĐO
+3.1. Điều kiện môi trường
+3.2. Giải thích kết quả đo
+3.2.1. Độ không đảm bảo đo của hệ thống
+đối với UE hoạt động ở dải tần FR1
+3.2.2. Độ không đảm bảo đo của hệ thống
+đối với UE hoạt động ở dải tần FR2
+3.3. Phương pháp đo đối với UE hoạt động
+trên dải tần FR1
+3.3.1. Yêu cầu đối với máy phát
+3.3.1.1. Công suất đầu ra cực đại
+3.3.1.2. Công suất đầu ra cực tiểu
+3.3.1.3. Phát xạ phổ đầu ra
+3.3.2. Yêu cầu đối với máy thu
+3.3.2.1. Độ nhạy tham chiếu
+3.3.2.2. Độ chọn lọc kênh lân cận
+3.3.2.3. Đặc tính chặn
+3.3.2.4. Đáp ứng giả
+3 3.2.5. Đặc tính xuyên điều
+chế
+3.3.2.6. Phát xạ giả
+3.4. Phương pháp đo đối với UE hoạt động
+trên dải tần FR2
+3.4.1. Yêu cầu đối với máy phát
+3.4.1.1. Công suất đầu ra cực đại
+3.4.1.2. Công suất đầu ra cực tiểu
+3.4.1.3. Phát xạ phổ đầu ra
+3.4.2. Yêu cầu đối với máy thu
+3.4.2.1. Độ nhạy tham chiếu
+3.4.2.2. Độ chọn lọc kênh lân cận
+3.4.2.3. Đặc tính chặn
+3.4.2.4. Phát xạ giả
+4. QUY ĐỊNH VỀ QUẢN LÝ
+5. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
+6. TỔ CHỨC THỰC HIỆN
+Phụ lục A (Quy định) Quy định về mã HS
+của thiết bị đầu cuối mạng thông tin di động 5G độc lập
+Thư mục tài liệu tham khảo
+ 
+Lời nói đầu
+QCVN
+127:2021/BTTTT do Cục Viễn thông biên soạn, Vụ Khoa học và Công nghệ
+trình duyệt, Bộ Khoa học và Công nghệ thẩm định, Bộ Thông tin và Truyền thông
+ban hành kèm theo Thông tư số 06/TT-BTTTT ngày 31 tháng 8 năm 2021.
+ 
+QUY CHUẨN KỸ
+THUẬT QUỐC GIA VỀ THIẾT BỊ ĐẦU CUỐI MẠNG THÔNG TIN DI ĐỘNG 5G ĐỘC LẬP-PHẦN TRUY
+NHẬP VÔ TUYẾN
+National
+technical regulation on Standalone 5G User Equipment - Radio Access
+1. QUY ĐỊNH
+CHUNG
+1.1. Phạm vi điều
+chỉnh
+Quy chuẩn này quy định các yêu cầu kỹ
+thuật phần truy nhập vô tuyến đối với các thiết bị đầu cuối mạng thông tin di động
+5G độc lập hoạt động trên toàn bộ hoặc một trong các băng tần quy định tại Bảng
+1 và tuân thủ quy định về quản lý, sử dụng tần số vô tuyến điện tại Việt Nam.
+Bảng 1 - Băng
+tần hoạt động
+<jsontable name="bang_2"> </jsontable>
+Các thiết bị điện thoại di động mạng
+thông tin di động 5G độc lập phải đảm bảo hoạt động tối thiểu trong tất cả các
+băng tần n1, n3, n28, n41, n77, n78.
+CHÚ THÍCH: Các băng tần n77, n78 phải
+sẵn sàng và chỉ được kích hoạt, sử dụng sau khi băng tần này được quy hoạch tại
+Việt Nam.
+Quy chuẩn này áp dụng đối với sản phẩm,
+hàng hóa là thiết bị đầu cuối mạng thông tin di động 5G độc lập có mã số HS quy
+định tại Phụ lục A.
+1.2. Đối tượng
+áp dụng
+Quy chuẩn này áp dụng đối với các tổ
+chức, cá nhân Việt Nam và nước ngoài có hoạt động sản xuất, kinh doanh các thiết
+bị thuộc phạm vi điều chỉnh của quy chuẩn này trên lãnh thổ Việt Nam.
+1.3. Tài liệu
+viện dẫn
+3GPP TS 38.508-1: "5G; User
+Equipment (UE) conformance specification; Part 1: Common test environment".
+3GPP TS 38.133: "NR;
+Requirements for support of radio resource management".
+3GPP TS 38.321: "NR; Medium
+Access Control (MAC) protocol specification".
+1.4. Giải
+thích từ ngữ
+1.4.1. Băng thông kênh UE
+Băng thông kênh UE hỗ trợ sóng mang
+đơn tần số vô tuyến 5G ở đường lên hoặc đường xuống của UE. Từ phía trạm gốc,
+các băng thông kênh UE khác nhau có thể được hỗ trợ trong cùng phổ tần cho phát/thu
+từ các UE kết nối tới trạm gốc. Việc truyền tải đa sóng mang trên cùng một UE
+hay trên các UE khác nhau có thể được hỗ trợ trong cùng một băng thông kênh trạm
+gốc.
+Từ phía đầu cuối, UE được cấu hình với
+1 hoặc nhiều sóng mang/sóng mang thành phần, mỗi sóng mang này là băng thông
+kênh của UE đó, và UE không cần biết băng thông kênh BS hay việc ấn định băng
+thông cho UE như thế nào.
+Cấu trúc băng thông kênh, cấu hình
+băng thông truyền dẫn và bảo vệ như trong Hình 1.
+
+Hình 1 - Băng
+thông kênh và cấu hình
+băng thông truyền dẫn đối với một sóng mang
+a) Quy định đối với UE hoạt động trên
+dải tần FR1
+Cấu hình băng thông truyền dẫn tối đa
+NRB đối với mỗi băng thông kênh UE và khoảng cách giữa các sóng mang con (SCS)
+được quy định tại Bảng 2.
+Bảng 2 - Cấu hình
+băng thông truyền dẫn tối đa NRB
+<jsontable name="bang_3"> </jsontable>
+Cấu hình băng bảo vệ tối thiểu đối với
+mỗi băng thông kênh UE và SCS được quy định tại Bảng 3.
+Bảng 3 - Cấu hình
+băng bảo vệ tối thiểu đối với mỗi băng thông kênh UE và SCS (kHz)
+<jsontable name="bang_4"> </jsontable>
+CHÚ THÍCH: Băng bảo vệ tối thiểu được
+tính là: (BWChannel x 1 000 (KHz) - NRB x SCS x 12)/2 -
+SCS/2. Trong đó NRB được quy định trong Bảng 2.
+b) Quy định đối với UE hoạt động trên
+dải tần FR2
+Cấu hình băng thông truyền dẫn tối đa
+NRB đối với mỗi băng thông kênh UE và khoảng cách giữa các sóng mang
+con (SCS) được quy định tại Bảng 4.
+Bảng 4 - Cấu hình
+băng thông truyền dẫn tối đa NRB
+<jsontable name="bang_5"> </jsontable>
+Cấu hình băng bảo vệ tối thiểu đối với
+mỗi băng thông kênh UE và SCS được quy định tại Bảng 5.
+Bảng 5 - Cấu hình
+băng bảo vệ tối thiểu đối với mỗi băng thông kênh UE và SCS (kHz)
+<jsontable name="bang_6"> </jsontable>
+CHÚ THÍCH: Băng bảo vệ tối thiểu được
+tính là: (BWChannel x 1 000 (KHz) - NRB x SCS x 12)/2 -
+SCS/2, trong đó giá trị NRB trong Bảng 5.
+Băng thông bảo vệ tối thiểu của khối
+thu BS SCS 240 kHz SS/PBCH đối với mỗi băng thông kênh UE quy định trong Bảng 6.
+Bảng 6 - Băng
+thông bảo vệ tối thiểu (kHz) của SCS 240 kHz SS/PBCH block
+<jsontable name="bang_7"> </jsontable>
+CHÚ THÍCH: Băng thông bảo vệ tối thiểu
+trong Bảng 6 chỉ áp dụng khi SCS 240 kHz SS/PBCH block thu tại cận biên của
+băng thông kênh UE.
+1.4.2. Ấn định kênh (Channel
+arrangement)
+1.4.2.1. Khoảng cách kênh
+Khoảng cách kênh danh định giữa 2 sóng
+mang 5G lân cận được định nghĩa:
+- Trường hợp băng tần hoạt động 5G với
+kênh raster 100 kHz (Channel Raster)
+o Khoảng cách kênh danh định = (BWChannel(1) + BWChannel(2))/2
+- Trường hợp băng tần hoạt động 5G với
+kênh raster 15 kHz (Channel Raster)
+o Khoảng cách kênh danh định = (BWChannel(1)
++ BWChannel(2))/2+{-5 kHz, 0 kHz, 5 kHz} khi ∆FRaster =
+15 kHz
+o Khoảng cách kênh danh định = (BWChannel(1)
++ BWChannel(2))/2+{-10 kHz, 0 kHz, 10 kHz } khi ∆FRaster
+= 30 kHz
+Trong đó: BWChannel(1) và BWChannel(2)
+là băng thông kênh của các sóng mang.
+1.4.2.2. Phân tách tần số phát - thu
+Khoảng cách mặc định từ kênh Tx (tần số
+trung tâm sóng mang) và kênh Rx (tần số trung tâm sóng mang) trong băng tần hoạt
+động tuân thủ theo Bảng 7.
+Bảng 7 - Phân
+tách tần số Thu - Phát
+<jsontable name="bang_8"> </jsontable>
+1.4.3. Biên của kênh (channel
+edge)
+Tần số thấp nhất và cao nhất của sóng
+mang, cách nhau bởi băng thông kênh.
+1.4.4. Sóng mang liền kề (contiguous
+carriers)
+Tập hợp của hai hay nhiều sóng mang được
+cấu hình trong một khối phổ tần mà không có yêu cầu RF dựa trên sự cùng tồn tại
+cho các hoạt động không phối hợp trong cùng khối phổ.
+1.4.5. Công suất đầu ra cực đại (maximum
+output power)
+Mức công suất đầu ra cực đại đối với bất
+kỳ băng thông truyền dẫn trong băng thông kênh của sóng mang 5G, trừ khi có yêu
+cầu khác
+1.4.6. Công suất trung bình (mean power)
+Khi áp dụng cho truyền sóng 5G, công suất
+trung bình là công suất đo được trong băng thông hệ thống hoạt động của sóng
+mang
+CHÚ THÍCH: Thời gian đo được giả định
+là ít nhất một khung phụ (1 ms), trừ khi có quy định khác.
+1.4.7. Tham số báo hiệu mạng (network
+signalled value)
+Được gửi từ các BS đến UE để chỉ ra
+thêm các yêu cầu phát xạ không mong muốn tới UE.
+1.4.8. Băng thông chiếm
+dụng
+(occupied bandwidth)
+Độ rộng của băng tần số mà công suất
+trung bình được phát xạ tại các tần số thấp hơn cận dưới và cao hơn cận trên của
+băng tần đó bằng số phần trăm cho trước β/2 của tổng công suất trung bình của
+phát xạ đó.
+1.4.9. Băng tần hoạt động (operating
+band)
+Dải tần được định nghĩa với một tập
+các yêu cầu kỹ thuật mà 5G hoạt động.
+CHÚ THÍCH: Băng tần cho 5G được chỉ định
+bằng chữ n đứng trước, các băng tần hoạt động tương ứng được thể hiện bằng số tự
+nhiên tương ứng
+1.4.10. Công suất đầu ra (output
+power)
+Công suất trung bình của một sóng mang
+của UE phát tới tải có điện trở bằng trở kháng danh định của máy phát.
+1.4.11. Băng thông tham chiếu (reference
+bandwidth)
+Băng thông ở đó mức phát xạ được xác định.
+1.4.12. Khối tài nguyên (resource
+block)
+Tài nguyên vật lý bao gồm một số ký hiệu
+trong miền thời gian và một số sóng mang con liên tiếp kéo dài 180 kHz trong miền
+tần số.
+1.4.13. Khối con (sub-block)
+Khối phân bổ liền kề của dải tần truyền
+và nhận bởi cùng một UE, trong đó có thể có nhiều thể hiện của khối con trong một
+băng thông vô tuyến.
+1.4.14. Băng thông truyền dẫn
+(transmission bandwidth)
+Băng thông truyền dẫn tức thời từ UE
+hoặc BS, được đo bằng đơn vị khối tài nguyên.
+1.4.15. Cấu hình băng thông truyền dẫn
+(transmission bandwidth configuration)
+Băng thông truyền dẫn cao nhất cho
+phép đối với đường lên hoặc đường xuống trong một băng thông kênh nhất định, được
+đo bằng đơn vị khối tài nguyên.
+1.4.16. Phân tập phát (transmit
+diversity)
+Phân tập phát dựa trên kỹ thuật mã hóa
+khối không gian - tần số cùng với phân tập thời gian dịch - tần số khi bốn ăng
+ten phát được sử dụng.
+1.5. Ký hiệu
+<jsontable name="bang_9"> </jsontable>
+1.6. Chữ viết
+tắt
+<jsontable name="bang_10"> </jsontable>
+2. QUY ĐỊNH KỸ
+THUẬT
+2.1. Yêu cầu
+đối với UE hoạt động trên dải tần FR1
+2.1.1. Yêu cầu
+đối với máy phát
+2.1.1.1. Công suất đầu ra cực đại
+Các loại công suất của UE sau đây xác
+định công suất ra cực đại đối với băng thông truyền dẫn bất kỳ thuộc băng thông
+kênh của sóng mang 5G. Thời gian đo ít nhất phải là 1 khung con (1
+ms).
+Công suất ra cực đại của UE không được
+vượt các giá trị tại Bảng 8.
+Bảng 8 - Phân
+loại công suất UE
+<jsontable name="bang_11"> </jsontable>
+2.1.1.2. Công suất đầu ra cực tiểu
+Công suất đầu ra cực tiểu là công suất
+đầu ra tối thiểu điều khiển được của một UE là công suất trong băng thông kênh
+của tất cả các cấu hình băng thông phát (các khối tài nguyên) khi được thiết lập
+phát công suất tối thiểu.
+Công suất đầu ra tối thiểu được định
+nghĩa là công suất trung bình tại ít nhất một khung con 1 ms và không được vượt
+quá giá trị trong Bảng 9.
+Bảng 9 - Công
+suất đầu ra cực tiểu
+<jsontable name="bang_12"> </jsontable>
+2.1.1.3. Phát xạ phổ đầu ra
+2.1.1.3.1. Băng thông chiếm dụng
+Băng thông chiếm dụng là băng thông
+bao hàm 99% tổng công suất trung bình của phổ phát xạ trên kênh được gán.
+Băng thông chiếm dụng đối với tất cả
+các cấu hình băng thông truyền tải (cán khối tài nguyên) phải nhỏ hơn băng
+thông kênh trong Bảng 10.
+Bảng 10 -
+Băng thông chiếm dụng
+<jsontable name="bang_13"> </jsontable>
+2.1.1.3.2. Phát xạ ngoài băng
+Phát xạ ngoài băng gồm các phát xạ
+không mong muốn nằm ngay ngoài băng thông kênh được gán do quá trình điều chế
+và đặc tính phi tuyến của máy phát nhưng không bao gồm phát xạ giả.
+Giới hạn phát xạ ngoài băng này được
+quy định theo mặt nạ phổ phát xạ và tỉ số công suất rò kênh lân cận.
+2.1.1.3.2.1. Mặt nạ phát xạ phổ
+Mặt nạ phát xạ phổ của UE áp dụng đối
+với các tần số (∆fOOB) bắt đầu từ ± biên băng thông kênh 5G được cấp
+phát.
+Đối với độ lệch tần số lớn hơn ∆fOOB,
+các phát xạ giả phải tuân thủ quy định tại 2.3.3.
+Công suất phát xạ của UE không được vượt
+quá giá trị quy định tại Bảng 11.
+Bảng 11 - Mặt
+nạ phát xạ phổ 5G
+<jsontable name="bang_14"> </jsontable>
+2.1.1.3.2.2. Tỷ số công suất
+dò kênh lân cận
+Tỉ số công suất rò kênh lân cận (ACLR)
+là tỉ số giữa công suất trung bình đã lọc có tâm trên tần số kênh được
+cấp phát và công suất trung bình đã lọc có tâm trên tần số kênh lân cận.
+a) 5G ACLR
+Tỉ số công suất rò kênh lân cận
+5G (5GACLR) là tỷ số giữa công suất trung bình đã lọc có tâm trên tần
+số kênh 5G được cấp phát và công suất trung bình đã lọc có tâm trên tần số kênh
+5G lân cận.
+Công suất kênh 5G được cấp phát và
+công suất kênh 5G lân cận được đo với bộ lọc chữ nhật có băng thông đo quy định
+tại Bảng 12.
+Bảng 12 -
+Băng thông đo kiểm 5GACLR
+<jsontable name="bang_15"> </jsontable>
+Nếu công suất kênh lân cận đo được lớn
+hơn -50 dBm thì 5GACLR phải lớn hơn giá trị tại Bảng 13.
+Bảng 13 - Yêu cầu
+5GACLR
+<jsontable name="bang_16"> </jsontable>
+b) Tỷ số công suất rò kênh lân cận đối
+với UTRA
+Tỉ số công suất rò kênh lân cận đối với
+UTRA (UTRAACLR) là tỷ số giữa công suất trung bình đã lọc có tâm
+trên tần số kênh 5G được cấp phát và công suất trung bình đã lọc có tâm trên tần
+số kênh UTRA
+lân cận.
+UTRAACLR được quy định cho
+kênh lân cận đầu tiên (UTRAACLR1) có tần số
+trung tâm ± 2,5 MHz so với biên kênh 5G và cho kênh lân cận UTRA thứ 2 (UTRAACLR2) có tần số
+trung tâm lệch ± 7,5 MHz so với biên kênh 5G.
+Công suất kênh UTRA được đo kiểm với bộ
+lọc RRC với hệ số Roll-off α = 0, 22 và băng thông bằng 3,84 MHz. Công suất
+kênh 5G được cấp phát và công suất kênh 5G lân cận được đo với một bộ lọc chữ
+nhật có băng thông đo quy định tại Bảng 12 - Băng thông đo kiểm 5GACLR
+Nếu công suất kênh lân cận đo được lớn
+hơn -50 dBm thì UTRAACLR1 và UTRAACLR2 phải lớn hơn
+giá trị tại Bảng 14.
+Bảng 14 - Yêu cầu UTRAACLR
+<jsontable name="bang_17"> </jsontable>
+2.1.1.3.3. Phát xạ giả máy phát
+Phát xạ giả của máy phát là các phát xạ
+được tạo ra bởi các hiệu ứng
+không mong muốn của máy phát như: các phát xạ hài, phát xạ ký sinh, các thành
+phần xuyên điều chế và các thành phần đổi tần nhưng không bao gồm các phát xạ
+ngoài băng.
+Các giới hạn phát xạ giả được quy định
+tại các điều khoản yêu cầu chung phù hợp với khuyến nghị ITU-R SM.329-12
+và yêu cầu băng tần hoạt động NR của UE co-existence.
+Để nâng cao độ chính xác thử nghiệm, độ
+nhạy và hiệu quả của phép đo, băng thông phân giải có thể nhỏ hơn băng thông đo.
+Khi băng thông phân giải nhỏ hơn băng thông đo, kết quả đo phải được lấy tích
+phân trên băng thông đo để thu được băng thông tạp âm tương đương của băng
+thông đo.
+2.1.1.3.3.1. Các yêu cầu chung đối với
+phát xạ giả
+Trừ khi có quy định khác, các giới hạn
+phát xạ giả áp dụng đối với các dải tần lớn hơn FOOB (MHz) trong Bảng
+15 tính từ biên của băng thông kênh.
+Bảng 15 -
+Ranh giới giữa ngoài băng 5G và miền phát xạ giả
+<jsontable name="bang_18"> </jsontable>
+Các giới hạn phát xạ giả trong Bảng 16
+áp dụng đối với tất cả các cấu hình băng tần của máy phát (NRB) và tất
+cả các băng thông kênh.
+Bảng 16 - Yêu
+cầu đối với phát xạ giả
+<jsontable name="bang_19"> </jsontable>
+2.1.1.3.3.2. Phát Xạ giả đối với UE đồng kết hợp
+Yêu cầu này áp dụng đối với các băng
+5G để cùng tồn tại
+với các băng bảo vệ.
+Bảng 17 - Các
+yêu cầu về phát xạ giả đối với UE đồng kết hợp
+<jsontable name="bang_20"> </jsontable>
+2.1.2. Yêu cầu
+đối với máy thu 
+2.1.2.1. Độ nhạy tham chiếu
+Mức công suất độ nhạy tham chiếu là
+công suất trung bình tối thiểu áp dụng cho mỗi cổng ăng ten UE mà khi đó
+thông lượng sẽ bằng hoặc lớn
+hơn các yêu cầu của kênh đo
+tham chiếu.
+Thông lượng phải ≥ 95% thông lượng tối đa của
+các kênh đo kiểm chuẩn được quy định tại A.2.2.2, A.2.3.2, A3.2 và A.3.3 của
+ETSI TS 138 101-1 (với một mặt động OCNG Pattern OP.1 FDD/TDD đối với tín hiệu
+DL như mô tả tại A.5.1.1/A.5.2.1 của ETSI TS 138 101-1) với các tham số xác định
+trong Bảng 18 và Bảng 19.
+
+
+
+
+Bảng 18 - Độ nhạy
+tham chiếu 2 cổng ăng ten QPSK
+PREFSENS
+<jsontable name="bang_21"> </jsontable>
+ 
+
+
+
+
+Đối với thiết bị UE có 4 cổng ăng ten Rx,
+giá trị tại Bảng 18 đối với trường hợp 2 cổng ăng ten Rx, sẽ phải điều chỉnh một lượng ∆RIB,4R quy định tại
+Bảng 19
+Bảng 19 - Độ
+nhạy tham chiếu 4 cổng ăng ten với phụ trợ ARIB,4R
+<jsontable name="bang_22"> </jsontable>
+Yêu cầu độ nhạy tham chiếu trong Bảng
+18 và Bảng 19 phải đảm bảo đối với băng thông truyền dẫn hướng lên nhỏ hơn hoặc bằng giá trị
+quy định tại Bảng
+20.
+Bảng 20 - cấu
+hình hướng lên đối với độ nhạy tham chiếu
+<jsontable name="bang_23"> </jsontable>
+2.1.2.2. Độ chọn lọc kênh lân cận
+Độ chọn lọc kênh lân cận của máy thu
+là tham số đánh giá khả năng nhận tín hiệu 5G tại kênh tần số được cấp phát của
+nó khi có sự hiện diện của tín hiệu kênh lân cận tại tần số lệch cho trước so với
+tần số trung tâm của kênh được cấp phát. ACS là tỉ số giữa mức suy hao của bộ lọc
+máy thu trên tần số kênh được cấp phát với mức suy hao của bộ lọc máy thu trên
+(các) kênh lân cận.
+UE phải tuân thủ đầy đủ các
+yêu cầu tối thiểu tại Bảng 21
+và Bảng 22 tại các băng 5G tương ứng. Các yêu cầu này áp dụng cho tất cả các giá
+trị của nhiễu kênh liền kề lên đến -25
+dBm và bất kỳ khoảng cách kênh đối với băng thông kênh của tín hiệu mong muốn.
+Trường hợp không đo được trực tiếp
+ACS, thì thực hiện đo
+thay thế các tham số ở dải trên và
+dưới tại Bảng 23 và Bảng 24 cho tham số tại Bảng 21, và Bảng 25 và Bảng 26 cho tham số
+tại Bảng 22.
+Đối với các tham số đo kiểm này, thông
+lượng phải ≥ 95% thông lượng tối đa của các kênh đo kiểm tham chiếu theo xác định
+tại A.2.2, A.2.3, A.3.2, và A.3.3 của ETSI TS 138 101-1 (với một mặt động OCNG
+Pattern OP.1 FDD/TDD đối với tín hiệu DL như mô tả tại A.5.1.1/A.5.2.1 của
+ETSITS 138 101-1).
+Bảng 21 - ACS
+băng 5G với FDL_high < 2 700 MHz và FUL_high < 2
+700 MHz
+<jsontable name="bang_24"> </jsontable>
+Bảng 22 - ACS
+băng 5G với FDL_low ≥ 3 300 MHz
+và FUL_low ≥ 3 300 MHz
+<jsontable name="bang_25"> </jsontable>
+Bảng 23 - Tham số đo băng 5G với
+FDL_high < 2 700 MHz and FUL_high
+< 2 700 MHz, trường hợp 1
+<jsontable name="bang_26"> </jsontable>
+Bảng 24 -
+Tham số đo băng 5G với FDL_high < 2 700 MHz và FUL_high < 2 700
+MHz,
+trường
+hợp 2
+<jsontable name="bang_27"> </jsontable>
+Bảng 25 -
+Tham số đo băng 5G với FDL_low ≥ 3 300 MHz
+và FUL_low ≥ 3 300 MHz, trường hợp 1
+<jsontable name="bang_28"> </jsontable>
+Bảng 26 -
+Tham số đo băng 5G với FDL_low ≥ 3 300 MHz
+và FUL_low ≥ 3 300 MHz, trường hợp 2
+<jsontable name="bang_29"> </jsontable>
+2.1.2.3. Đặc tính chặn
+Đặc tính chặn là một tham số đánh giá
+khả năng của máy thu thu được tín hiệu mong muốn tại tần số kênh được cấp phát
+khi có sự hiện diện của nhiễu không mong muốn trên các tần số khác với các tần
+số đáp ứng giả này hoặc các tần số kênh lân cận, mà không có tín hiệu vào không
+mong muốn này
+gây ra sự suy giảm chỉ tiêu của máy thu vượt quá giới hạn quy định.
+Chỉ tiêu chặn áp dụng đối với tất cả các tần số ngoại trừ các tần số
+xảy ra đáp ứng giả.
+2.1.2.3.1. Chặn trong băng
+Đối với băng tần FDL_high < 2 700
+MHz và FUL_high < 2 700
+MHz, chặn trong băng được xác định chặn tín hiệu nhiễu không mong muốn ở băng thu của
+UE hoặc nằm trên/dưới 15 MHz băng thu của UE.
+Thông lượng của tín hiệu mong muốn phải
+≥ 95% thông lượng tối đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.2,
+A.2.3, A.3.2 và A.3.3 của ETSI TS 138 101-1 (với một mặt động OCNG Pattern OP.1
+FDD/TDD đối với tín hiệu DL như mô tả tại A.5.1.1/A.5.2.1 của ETSI TS 138
+101-1) của mỗi thành sóng mang thành phần với các tham số được quy định tại Bảng
+27 và Bảng 28.
+Bảng 27 -
+Tham số chặn trong băng đối với các băng tần 5G ứng với FDL_high < 2 700 MHz và FUL_high < 2 700
+MHz
+<jsontable name="bang_30"> </jsontable>
+Bảng 28 - Chặn
+trong băng đối với các băng tần 5G ứng với FDL_high < 2 700
+MHz và FUL_high < 2 700
+MHz
+<jsontable name="bang_31"> </jsontable>
+Đối với băng tần FDL_low ≥ 3 300 MHz
+và FUL_low ≥ 3 300 MHz,
+chặn trong băng được xác định chặn tín hiệu nhiễu không mong muốn ở băng thu của
+UE
+hoặc
+dải tần liền kề
+trên/dưới 3CBW băng thu của UE, với CBW là băng thông tín hiệu mong muốn.
+Thông lượng của tín hiệu mong muốn phải ≥ 95% thông
+lượng tối đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.2, A.2.3, A.3.2
+và A.3.3 của ETSI TS 138 101-1 (với một mặt động OCNG Pattern OP.1 FDD/TDD đối
+với tín hiệu DL như mô tả tại A.5.1.1/A.5.2.1 của ETSI TS 138 101-1) với mỗi
+các tham số quy định trong Bảng 29 và Bảng 30. Yêu cầu thông lượng tương ứng
+sẽ phải phù hợp với bất kỳ SCS ứng với
+băng thông kênh của tín hiệu mong muốn.
+Bảng 29 -
+Tham số chặn trong băng đối với các băng tần 5G ứng với FDL_low ≥ 3 300 MHz
+va FUL_low ≥ 3 300 MHz
+<jsontable name="bang_32"> </jsontable>
+Bảng 30 - Chặn
+trong băng đối với các băng tần 5G ứng với
+FDL low ≥ 3 300 MHz và
+FUL_low ≥ 3 300 MHz
+<jsontable name="bang_33"> </jsontable>
+2.1.2.3.2. Chặn ngoài băng
+Đối với băng tần FDL_high < 2 700
+MHz và FUL_high < 2 700
+MHz, chặn ngoài băng được xác định chặn tín hiệu nhiễu không mong muốn CW ở nằm
+ngoài dải tần trên/dưới 15 MHz băng thu của UE.
+Thông lượng của tín hiệu mong muốn phải ≥ 95% thông lượng
+tối đa của các kênh đo kiểm tham chiếu
+theo xác định tại A.2.2, A.2.3, A.3.2 và A.3.3 của ETSI TS 138 101-1 (với một mặt
+động OCNG Pattern OP.1 FDD/TDD đối với tín hiệu DL như mô tả tại A.5.1.1/A.5.2.1
+của ETSI TS 138 101-1) với mỗi các tham số quy định trong Bảng 31 và Bảng 32.
+Yêu cầu thông lượng tương ứng sẽ phải phù hợp với bất kỳ SCS ứng với băng thông
+kênh của tín hiệu mong muốn.
+Bảng 31 -
+Tham số chặn ngoài
+băng đối với các băng tần 5G ứng với
+FDL_high < 2 700
+MHz and FUL_high < 2 700
+MHz
+<jsontable name="bang_34"> </jsontable>
+Bảng 32 - Chặn ngoài băng
+đối với các băng tần 5G ứng với FDL_high < 2 700
+MHz và FUL_high < 2 700
+MHz
+<jsontable name="bang_35"> </jsontable>
+Đối với các tần số nhiễu trong các dải
+1.2 và 3 tại Bảng 32 tới [max{24,6.[n - NRB/6]}/min / {[n - NRB/10],5}] áp dụng phép
+ngoại trừ đối với các tần số đáp ứng giả trong mỗi kênh tần số được cấp phát khi phép
+đo sử dụng kích thước bước min([ BWchannel / 2],5) MHz với NRB là số lượng
+khối tài nguyên trong cấu hình băng thông truyền dẫn đường xuống, BWchannel là băng
+thông của kênh tần số (MHz) và n = 1,2,3 tương ứng với SCS =15,30, 60 kHz. Đối với
+các ngoại trừ này áp dụng yêu cầu của 2.1.2.4.
+Đối với băng tần FDL_low ≥ 3 300 MHz
+và FUL_low ≥ 3 300 MHz,
+chặn ngoài băng được
+xác định chặn tín hiệu nhiễu không mong muốn CW ở nằm ngoài dải tần trên/dưới 3* BWchannel băng thu của
+UE, trong đó BWchannel là băng
+thông của tín hiệu mong muốn.
+Thông lượng của tín hiệu mong muốn phải
+≥ 95% thông lượng tối đa của các
+kênh đo kiểm tham chiếu
+theo xác định tại A.2.2, A.2.3, A.3.2 và A.3.3 của ETSI TS 138 101-1 (với một mặt
+động OCNG Pattern OP.1 FDD/TDD đối với tín hiệu DL như mô tả tại A.5.1.1/A.5.2.1
+của ETSI TS 138 101-1) với mỗi các tham số quy định trong Bảng 33.
+Bảng 33 -
+Tham số chặn ngoài
+băng đối với các băng tần 5G ứng với FDL_low ≥ 3 300 MHz và FUL_low ≥ 3 300 MHz
+<jsontable name="bang_36"> </jsontable>
+Bảng 34 - Chặn
+ngoài băng đối với các băng tần 5G ứng
+với FDL_low ≥ 3 300 MHz và
+FUL_low ≥ 3 300 MHz
+<jsontable name="bang_37"> </jsontable>
+Đối với các tần số nhiễu trong
+các dải 1,2 và 3 tại Bảng 34 tới tới [max{24,6-[n - NRB]/ min {n - NRB
+/10],5}] áp dụng
+phép ngoại trừ đối với các tần số đáp ứng giả trong mỗi kênh tần số
+được cấp phát khi phép đo sử dụng kích thước bước min([BWchannel / 2],5) MHz
+với NRB là số lượng khối
+tài nguyên trong cấu hình băng thông truyền dẫn đường xuống, BWchannel là băng
+thông của kênh tần số (MHz) và n =1,2,3 tương ứng với SCS =15,30, 60
+kHz. Đối với các ngoại trừ này áp dụng yêu cầu của 2.1.2.4.
+2.1.2.3.3. Chặn băng hẹp
+Yêu cầu này đánh giá khả năng của máy
+thu thu được tín hiệu 5G mong muốn tại tần số kênh được cấp phát khi có sự hiện
+diện của nhiễu CW băng hẹp không mong muốn tại một tần số khác với các tần số
+mà nhỏ hơn khoảng cách kênh danh định. Chặn băng hẹp tuân thủ quy định
+trong Bảng 35.
+Bảng 35 - Chặn
+băng hẹp
+<jsontable name="bang_38"> </jsontable>
+2.1.2.4. Đáp ứng giả
+Đáp ứng giả là tham số đánh giá khả
+năng máy thu thu tín hiệu mong muốn tại tần số kênh được cấp phát của
+nỏ mà không vượt quá độ suy giảm cho trước do sự hiện diện của một tín hiệu gây
+nhiễu CW không mong muốn tại bất cứ tần số não khác, mà tại đó có tồn
+tại đáp ứng.
+Thông lượng của tín hiệu mong muốn phải
+≥ 95% thông lượng tối đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.2,
+A.2.3, A 3.2 và A.3.3 của ETSI TS 138 101-1 (với một mặt động OCNG Pattern OP.1
+FDD/TDD đối với tín hiệu DL như mô tả tại A.5.1.1/A.5.2.1 của ETSI TS 138
+101-1) với các tham số tương ứng quy định trong các bảng dưới đây.
+Yêu cầu đáp ứng giả của máy thu tuân
+thủ theo các bảng
+dưới sau:
+Bảng 36 -
+Tham số đáp ứng giả đối với bảng 5G FDL_high < 2 700
+MHz và FUL_high < 2 700
+MHz
+<jsontable name="bang_39"> </jsontable>
+Bảng 37 -
+Tham số đáp ứng giả đối với bảng 5G FDL_low ≥ 3 300 MHz
+và FUL_low ≥ 3 300 MHz
+<jsontable name="bang_40"> </jsontable>
+Bảng 38 - Đáp
+ứng giả máy thu
+<jsontable name="bang_41"> </jsontable>
+Bảng 39 -
+Tham số đáp ứng giả đối với kết hợp sóng mang
+liền kề trong băng
+<jsontable name="bang_42"> </jsontable>
+Bảng 40 - Đáp
+ứng giả đối với kết
+hợp sóng mang
+<jsontable name="bang_43"> </jsontable>
+2.1.2.5. Đặc tính xuyên điều chế
+Loại bỏ đáp ứng xuyên điều
+chế là tham số đánh giá khả năng của máy thu thu một tín hiệu mong muốn tại tần số kênh được cấp
+phát khi có hai hoặc nhiều tín hiệu gây nhiễu có mối liên quan tần số đặc thù
+với tín hiệu mong muốn.
+2.1.2.5.1. Xuyên điều chế băng rộng
+Xuyên điều chế băng rộng sử dụng tín
+hiệu sóng mang liên tục và tín hiệu điều chế 5G
+tương ứng như tín hiệu nhiễu 1 và nhiễu 2.
+Thông lượng của tín hiệu mong muốn phải
+≥ 95% thông lượng tối đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.2,
+A.2.3, A.3.2 và A.3.3 của ETSI TS 138 101-1 (với một mặt động OCNG
+Pattern OP.1 FDD/TDD đối với tín hiệu DL như mô tả tại A.5 1.1/A.5.2.1 của ETSI
+TS 138 101-1) với các tham số tương ứng quy định tại Bảng 41 và Bảng 42.
+Bảng 41 -
+Tham số xuyên điều chế băng rộng 5G FDL_high < 2 700
+MHz và
+FUL_high < 2 700 MHz
+<jsontable name="bang_44"> </jsontable>
+Bảng 42 -
+Tham số xuyên điều chế băng rộng 5G FDL_low ≥ 3 300 MHz và FUL_low ≥ 3 300 MHz
+<jsontable name="bang_45"> </jsontable>
+2.1.2.6. Phát xạ giả
+Công suất phát xạ giả là công suất của
+các phát xạ được tạo rạ hoặc được khuếch đại trong máy thu xuất hiện tại đầu nối
+ăng ten của UE. Công suất của bất kỳ phát xạ giả tín hiệu liên tục
+băng hẹp không được vượt quá mức cực đại tại Bảng 43.
+Bảng 43 - Yêu
+cầu phát xạ giả máy thu
+<jsontable name="bang_46"> </jsontable>
+2.2. Yêu cầu
+đối với UE hoạt động trên dải tần FR2
+2.2.1. Yêu cầu
+đối với máy phát
+2.2.1.1. Công suất đầu ra cực đại
+UE được chia theo 4 loại công suất quy
+định trong Bảng 44, trong đó công suất loại 3 là mặc định.
+Bảng 44 - Các
+loại UE
+<jsontable name="bang_47"> </jsontable>
+2.2.1.1.1.1. Công suất ra cực đại
+của máy phát đối với công suất loại 1
+Công suất đầu ra phát xạ bởi UE cấu
+hình không kết hợp băng thông đối với bất kỳ băng thông truyền dẫn
+trong băng thông kênh quy định trong Bảng 45. Thời gian đo ít nhất phải là 1
+khung con (1 ms). Yêu cầu này xác định qua phép đo bức xạ đẳng hướng
+tương đương (EIRP).
+Bảng 45 - Giới
+hạn EIRP cực tiểu UE đối với công suất loại 1
+<jsontable name="bang_48"> </jsontable>
+Công suất đầu ra cực đại
+đối với công suất
+phát xạ tổng (Total
+Radiated Power - TRP) và EIRP được quy định tại Bảng 46.
+Bảng 46 - Giới
+hạn công suất cực đại UE đối với
+công suất loại 1
+<jsontable name="bang_49"> </jsontable>
+Mức EIRP cực tiểu tại phân vị 85th của mật độ
+công suất phát xạ đo trên toàn bộ mặt cầu xung quanh UE được quy định tại Bảng
+47.
+Bảng 47 -
+Vùng mặt cầu đối với công suất loại 1
+<jsontable name="bang_50"> </jsontable>
+2.2.1.1.1.2. Công suất ra cực đại của
+máy phát đối với công suất loại 2
+Công suất đầu ra phát xạ
+bởi UE cấu hình không kết hợp băng thông đối với bất kỳ băng
+thông truyền dẫn trong băng thông kênh quy định trong Bảng 48. Thời gian đo ít
+nhất phải là 1 khung con (1 ms). Yêu cầu này xác định qua phép đo bức xạ đẳng hướng
+tương đương (EIRP).
+Bảng 48 - Giới
+hạn EIRP cực tiểu UE đối với công suất
+loại 2
+<jsontable name="bang_51"> </jsontable>
+Công suất đầu ra cực đại đối với công
+suất phát xạ tổng (Total
+Radiated Power TRP) và EIRP được quy định tại Bảng 49.
+Bảng 49 - Giới
+hạn công suất cực đại UE đối với công suất loại 2
+<jsontable name="bang_52"> </jsontable>
+Mức EIRP cực tiểu tại phân vị 60th của mật độ
+công suất phát xạ đo trên toàn bộ mặt cầu xung quanh UE được quy định tại Bảng
+50.
+Bảng 50 -
+Vùng mặt cầu đối với công suất loại 2
+<jsontable name="bang_53"> </jsontable>
+2.2.1.1.1.3. Công suất ra cực đại của
+máy phát đối với công suất loại 3
+Công suất đầu ra phát xạ bởi UE cấu
+hình không kết hợp băng thông đối với bất kỳ băng thông truyền dẫn trong băng
+thông kênh quy định trong Bảng 51. Thời gian đo ít nhất phải là 1
+khung con (1 ms). Yêu cầu này xác định qua phép đo bức xạ đẳng hưởng tương
+đương (EIRP).
+Bảng 51 - Giới
+hạn EIRP cực tiểu UE đối với
+công suất loại 3
+<jsontable name="bang_54"> </jsontable>
+Công suất đầu ra cực đại đối với công
+suất phát xạ tổng (Total Radiated Power - TRP) và EIRP được quy định tại Bảng
+52.
+Bảng 52 - Giới
+hạn công suất cực dại UE
+đối với công suất loại 3
+<jsontable name="bang_55"> </jsontable>
+Mức EIRP tối thiểu tại phân vị 50th của mật độ
+công suất phát xạ đo trên toàn bộ mặt cầu xung quanh UE được quy định tại Bảng
+53. Yêu cầu này áp dụng với UE hỗ trợ
+đơn băng FR2. Đối với UE hỗ trợ nhiều băng FR2 thì phải tuân thủ quy định
+trong Bảng 53 và Bảng 54.
+Bảng 53 -
+Vùng mặt cầu đối với
+công suất loại 3
+<jsontable name="bang_56"> </jsontable>
+Đối với UE hỗ trợ nhiều bảng FR2, yêu
+cầu tối thiểu đối với mức đỉnh EIRP và vùng phủ cầu EIRP trong Bảng 51 và Bảng 53 được
+giảm 1 lượng tương ứng lần lượt là ΔMBP,n và ΔMBS,n trên mỗi
+băng. Tổng ΣMBP và ΣMBS tại tất cả các băng tần không được
+vượt quá giá
+trị
+trong Bảng 54.
+Bảng 54 - Hệ
+số giãn đa bảng UE đối với công suất loại 3
+<jsontable name="bang_57"> </jsontable>
+2.2.1.1.1.4. Công suất ra cực đại của
+máy phát đối với công suất loại 4
+Công suất đầu ra phát xạ bởi UE cấu
+hình không kết hợp băng thông đối với bất kỳ băng thông truyền dẫn trong băng
+thông kênh quy định trong Bảng 55. Thời gian đo ít nhất phải là 1 khung con (1 ms). Yêu cầu
+này xác định qua
+phép đo bức xạ đẳng hướng tương
+đương (EIRP).
+Bảng 55 - Giới
+hạn EIRP cực tiểu UE đối với công suất loại 4
+<jsontable name="bang_58"> </jsontable>
+Công suất đầu ra cực đại đối với công
+suất phát xạ tổng (Total Radiated Power TRP) và EIRP được quy định tại Bảng 56.
+Bảng 56 - Giới hạn công suất
+cực đại UE đối với công suất loại 4
+<jsontable name="bang_59"> </jsontable>
+Mức EIRP tối thiểu tại
+phân vị 20th của mật độ
+công suất phát xạ đo trên toàn bộ mặt cầu xung quanh UE được quy định tại Bảng
+57.
+Bảng 57 -
+Vùng mặt cầu đối với công suất loại 4
+<jsontable name="bang_60"> </jsontable>
+2.2.1.2. Công suất đầu ra cực tiểu
+Công suất đầu ra cực tiểu là công suất
+đầu ra tối thiểu điều
+khiển được của một
+UE được xác định là công suất bức xạ đẳng hướng tương đương trong băng thông kênh của tất cả
+các cấu hình băng thông phát
+(các khối tài nguyên) khi được thiết lập tại giá trị tối thiểu.
+Công suất phát tối thiểu được định
+nghĩa là công suất trung bình tại ít nhất một khung con 1 ms.
+2.2.1.2.1. Công suất phát cực tiểu đối
+với UE công suất loại 1
+Đối với UE công suất loại 1, công suất
+phát cực tiểu không được vượt quá giá trị trong Bảng 53 tại mỗi băng tần hoạt động.
+Bảng 58 -
+Công suất phát cực tiểu đối với UE công suất loại 1
+<jsontable name="bang_61"> </jsontable>
+2.2.1.2.2. Công suất phát cực tiểu đối với UE
+công suất loại 2,3,4
+Đối với UE công suất loại 2,3.4,
+công suất phát cực tiểu không được vượt quá giá trị trong Bảng 59 tại mỗi băng tần hoạt
+động.
+Bảng 59 - Công suất phát
+cực tiểu đối với UE
+công suất loại 2,3,4
+<jsontable name="bang_62"> </jsontable>
+2.2.1.3. Phát xạ phổ đầu ra
+2.2.1.3.1. Băng thông chiếm dụng
+Băng thông chiếm dụng là băng thông
+bao hàm 99% tổng công suất trung bình của phổ phát xạ trên kênh được gán.
+Băng thông chiếm dụng đối với tất cả
+các cấu hình băng thống truyền tải (Các khối tài nguyên) phải nhỏ
+hơn băng thông kênh trong Bảng 60.
+Bảng 60 -
+Băng thông kênh chiếm dụng
+<jsontable name="bang_63"> </jsontable>
+2.2.1.3.2. Phát xạ ngoài băng
+Phát xạ ngoài băng là các
+phát xạ không mong muốn nằm ngay ngoài băng thông kênh được gán do quá
+trình điều chế và đặc tính phi tuyến của máy phát nhưng không bao gồm phát xạ
+giả.
+Giới hạn phát xạ ngoài băng được quy định
+theo mặt nạ phổ phát xạ và tỉ số công suất rò kênh lân cận.
+2.2.1.3.2.1. Mặt nạ phát xạ phổ
+Mặt nạ phát xạ phổ của UE áp dụng đối với
+các tần số (ΔfOOB) bắt đầu từ
+± biên băng thông kênh 5G được ấn định. Đối với độ lệch tần số lớn hơn ΔfOOB
+thì các phát xạ
+giả phải tuân thủ theo quy định
+về phát xạ giả.
+Công suất của bất kỳ phát xạ của
+UE không được vượt quá giá trị trong Bảng
+61.
+Bảng 61 - Mặt
+nạ phát xạ phổ
+<jsontable name="bang_64"> </jsontable>
+2.2.1.3.2.2. Tỷ số công suất dò kênh
+lân cận
+Tỉ số công suất rò kênh lân cận (ACLR)
+là tỉ số giữa công suất trung bình đã lọc có tâm trên tần số kênh được cấp phát
+và công suất trung bình đã lọc có tâm trên tần số kênh lân cận tại khoảng cách kênh
+danh định.
+Tỉ số công suất rò kênh lân cận 5G
+(5GACLR) là tỷ
+số
+giữa công suất trung
+bình đã lọc có tâm trên tần số kênh 5G được cấp phát và công suất
+trung bình đã lọc có tâm
+trên tần số kênh 5G lân cận tại khoảng cách kênh danh định.
+Công suất kênh 5G được cấp phát và
+công suất kênh 5G lân cận được xác định thông qua bộ lọc cửa sổ chữ nhật với
+băng thông đo quy định trong Bảng 62.
+Nếu công suất kênh lân cận đo được lớn hơn -35 dBm thì 5GACLR phải
+lớn hơn giá trị trong Bảng 62.
+Bảng 62 - Yêu
+cầu chung đối với 5GACLR
+<jsontable name="bang_65"> </jsontable>
+2.2.1.3.3. Phát xạ giả
+2.2.1.3.3.1. Phát xạ giả máy phát
+Phát xạ giả của máy phát là
+các phát xạ được tạo ra bởi các hiệu ứng không mong muốn của máy phát
+như: các phát xạ hải, phát xạ ký sinh, các thành phần xuyên điều chế và các thành phần đối tần
+nhưng không bao gồm các phát xạ ngoài băng.
+Các giới hạn phát xạ giả
+được quy định tại các điều khoản yêu cầu chung phù hợp với khuyến nghị ITU-R
+SM.329-12 và yêu cầu băng tần
+hoạt động 5G của UE.
+Để nâng cao độ chính xác thử nghiệm, độ nhạy và
+hiệu quả của phép đo, băng thông phân giải có thể nhỏ hơn băng thông đo. Khi băng
+thông phân giải nhỏ hơn băng thông đo, kết quả đo phải được lấy tích phân
+trên băng thông đo để
+thu
+được băng
+thông tạp âm tương đương của băng thông đo.
+Các giới hạn phát xạ giả trong giải tần
+số lớn hơn FOOB
+(MHz) được quy định trong Bảng 63 bắt đầu từ biên của băng thông kênh 5G được cấp phát.
+Bảng 63 -
+Ranh giới giữa miền phát xạ
+ngoài băng 5G và phát xạ giả
+<jsontable name="bang_66"> </jsontable>
+Các giới hạn phát xạ giả trong Bảng 64 áp dụng
+đối với tất cả các cấu hình băng tần của
+máy phát (NRB) và tất cả các băng thông kênh.
+Bảng 64 - Giới
+hạn phát xạ giả
+<jsontable name="bang_67"> </jsontable>
+2.2.1.3.3.2 Phát xạ giả máy phát đối với UE đồng
+kết hợp
+Yêu cầu này áp dụng đối với các băng
+5G để cùng tồn tại với
+các bảng bảo vệ.
+Bảng 65 - Các
+yêu cầu về phát
+xạ giả đối với UE đồng kết hợp
+<jsontable name="bang_68"> </jsontable>
+2.2.2. Yêu cầu
+đối với máy thu
+2.2.2.1. Độ nhạy tham chiếu
+Mức công suất độ nhạy tham
+chiếu là công suất
+trung bình tối thiểu áp dụng cho mỗi cổng ăng ten UE mà khi đó thông lượng sẽ không được
+bằng hoặc vượt quá các yêu cầu của kênh đo tham chiếu.
+2.2.2.1.1. Mức công suất độ nhạy tham
+chiếu đối với công suất loại 1
+Thông lượng phải ≥ 95% thông lượng tối
+đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.3.2 và A.3.3.2 của ETSI TS 138
+101-2 (với một mặt động OCNG Pattern OP.1 FDD/TDD đối với tín hiệu DL như mô tả
+tại A.5.2.1, ETSI TS 138 101 - 2) với các tham số xác định tại Bảng 66.
+Bảng 66 - Độ
+nhạy tham chiếu đối với công suất loại 1
+<jsontable name="bang_69"> </jsontable>
+REFSENS phải phù hợp với
+truyền tải hướng lên sử dụng dạng sóng QPSK DFT-s-OFDM và băng thông
+truyền dẫn hướng lên nhỏ hơn hoặc
+bằng quy định Bảng 67.
+Bảng 67 - Cấu hình Uplink
+cho độ nhạy tham chiếu
+<jsontable name="bang_70"> </jsontable>
+2.2.2.1.2. Mức công suất độ nhạy tham
+chiếu đối với công suất loại 2
+Thông lượng phải ≥ 95% thông lượng tối
+đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.3.2 và A.3.3.2,
+ETSI TS 138 101 -2 (với một mặt động
+OCNG Pattern OP.1 FDD/TDD đối với tín hiệu DL như mô tả tại A.5.2.1, ETSI TS 138 101-2) với
+các tham số xác định tại Bảng 68.
+Bảng 68 - Độ
+nhạy tham chiếu đối với công suất loại 2
+<jsontable name="bang_71"> </jsontable>
+REFSENS phải phù hợp với truyền tải hướng lên sử
+dụng dạng sóng QPSK DFT-s-OFDM và băng thông truyền dẫn hướng lên nhỏ hơn hoặc
+bằng quy định trong bảng 7.3.2.1-2, ETSI TS 138 101-2.
+2.2.2.1.3. Mức công suất độ nhạy tham
+chiếu đối với công suất
+loại 3
+Thông lượng phải ≥ 95% thông lượng tối đa của
+các kênh đo kiểm tham chiếu theo xác định tại A.2.3.2 và A.3.3.2 của ETSI TS
+138 101-2 (với một mặt động OCNG Pattern OP.1 FDD/TDD đối với tín hiệu DL như
+mô tả tại A.5.2.1, ETSI TS 138
+101-2) với các tham số xác định tại Bảng
+69.
+Đối với UE chỉ hỗ trợ đơn
+băng FR2 thì tuân thủ
+theo Bảng 69
+Đối với UE hỗ trợ nhiều băng FR2, yêu
+cầu tối thiểu đối với độ
+nhạy tham chiếu trong Bảng
+69 sẽ tăng một lượng
+tương ứng lần lượt là ΔMBP,n trên mỗi
+băng, phải tuân thủ theo Bảng 69 và Bảng 54.
+Bảng 69 - Độ nhạy
+tham chiếu đối với công suất
+loại 3
+<jsontable name="bang_72"> </jsontable>
+REFSENS phải phù hợp với truyền tải hướng
+lên sử dụng dạng
+sóng QPSK DPT-s-OFDM và băng thông
+truyền dẫn hướng lên nhỏ hơn hoặc bằng các giá trị quy định tại Bảng 67.
+2.2.2.1.4. Mức công suất độ nhạy tham
+chiếu đối với công suất loại 4
+Thông lượng phải ≥ 95% thông lượng tối
+đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.3.2 và A.3.3.2 của
+ETSI TS 138 101-2 (với một mặt động OCNG Pattern OP.1 FDD/TDD
+đối với tín hiệu DL như mô tả tại A.5.2.1, ETSI TS 138 101 - 2) với các tham số xác định tại Bảng
+70.
+Bảng 70 - Độ
+nhạy tham chiếu đối với công suất loại 4
+<jsontable name="bang_73"> </jsontable>
+REFSENS phải phù hợp với truyền tải hướng
+lên sử dụng dạng
+sóng QPSK DFT-s-OFDM
+và băng thông truyền dẫn hướng lên nhỏ hơn hoặc bằng các giá trị quy định tại
+Bảng 67.
+2.2.2.2. Độ chọn lọc kênh lân cận
+Độ chọn lọc kênh lân cận của máy thu
+là tham số đánh giá khả năng nhận tín hiệu 5G tại kênh tần số được cấp phát của
+nó khi có sự hiện diện của
+tín hiệu kênh lân cận tại tần số lệch cho trước so với tần số trung tâm của
+kênh được cấp phát.
+ACS là tỉ số giữa mức suy hao của bộ lọc
+máy thu trên tần số kênh được cấp phát với mức suy hao
+của bộ lọc máy thu trên (các) kênh lân cận.
+UE phải tuân thủ đầy đủ các yêu cầu
+tối thiểu tại Bảng 71 với các băng 5G tương ứng.
+Các yêu cầu này áp dụng cho tất cả
+các giá trị của nhiễu kênh liền kề lên đến -5 dBm.
+Trường hợp không đo được trực tiếp ACS, thì thực hiện đo
+thay thế bằng các tham số ở dải trên và dưới tại
+Bảng 72 và Bảng 73, thông
+lượng phải ≥ 95% thông lượng tối đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.3.2
+và A.3.3.2 của ETSI TS 138 101-2 (với một mặt động OCNG Pattern OP.1 FDD/TDD đối
+với tín hiệu DL như mô tả tại A.5.2.1. ETSI TS 138 101-2).
+Bảng 71 - Độ
+chọn lọc kênh lân cận
+<jsontable name="bang_74"> </jsontable>
+Bảng 72 -
+Tham số đo với độ chọn lọc kênh lân cận, trường hợp 1
+<jsontable name="bang_75"> </jsontable>
+Bảng 73 - Tham
+số đo với độ chọn lọc kênh lân cận, trường hợp 2
+<jsontable name="bang_76"> </jsontable>
+2.2.2.3. Đặc tính chặn
+Đặc tính chặn là một tham số đánh giá khả
+năng của máy thu thu được tín hiệu mong muốn tại tần số kênh được cấp
+phát khi có sự hiện diện của nhiễu không mong muốn trên các tần số khác với các tần số
+đáp ứng giả này hoặc
+các
+tần
+số kênh lân cận, mà không có tín hiệu vào không mong muốn này gây ra sự suy giảm
+chỉ tiêu của máy thu vượt quá giới hạn quy định. Chỉ
+tiêu chặn áp dụng đối với tất cả các tần số ngoại trừ các tần số xảy ra
+đáp ứng giả.
+Chặn trong băng là phép đo khả năng thu của
+máy thu thu được tín hiệu 5G tại tần số kênh được cấp phát khi có sự hiện diện
+của nhiễu tại độ lệch tần số từ tần số trung tâm của kênh được cấp phát.
+Thông lượng phải ≥ 95% thông lượng tối
+đa của các kênh đo kiểm tham chiếu theo xác định tại A.2.3.2 và A.3.3.2
+của ETSI TS 138 101-2 (với một mặt động OCNG Pattern OP.1 FDD/TDD đối với tín hiệu
+DL như tại A.5.2.1, ETSI TS 138 101-2)
+Bảng 74 -
+Tham số chặn trong băng đối với các băng tần 5G
+<jsontable name="bang_77"> </jsontable>
+2.2.2.4. Phát xạ giả
+Công suất phát xạ giả là công suất của các phát xạ được
+tạo ra hoặc được khuếch đại trong máy thu xuất hiện tại đầu nối ăng ten của UE.
+Công suất của bất kỳ phát xạ
+giả CW băng hẹp không được vượt quá mức tối đa tại Bảng 75.
+Bảng 75 - Yêu cầu đối với
+phát xạ giả
+<jsontable name="bang_78"> </jsontable>
+3. PHƯƠNG
+PHÁP ĐO
+3.1. Điều kiện
+môi trường
+Việc đo kiểm các yêu cầu kỹ
+thuật quy định tại điều 2 của Quy chuẩn này được thực hiện tại các điểm giới hạn,
+đại diện trong môi trường hoạt động công bố trong hồ sơ.
+Các bài đo phải được thực hiện trong đầy
+đủ các điều kiện môi trường khác nhau (trong giới hạn công bố về môi trường hoạt động của
+thiết bị) để xác định sự
+tuân thủ các yêu cầu về kỹ thuật.
+Độ chính xác phép đo của môi trường đo kiểm được
+xác định ETSI TS 38.508-1, mục 4.1. Điều kiện môi trường đo kiểm đáp ứng các yêu cầu
+sau:
+- Áp suất: ±5 kPa.
+- Nhiệt độ: ±2 °C.
+- Độ ẩm: ±5 %.
+Các giá trị nêu trên được áp dụng trừ
+khi điều kiện môi trường được áp dụng theo cách khác và tham số kỹ thuật cho việc kiểm
+soát điều kiện đo kiểm được xác định
+rõ đối với các tham số không xác định.
+3.2. Giải
+thích kết quả đo
+Các kết quả được ghi trong báo cáo đo
+kiểm đối với các phép đo được mô tả trong Quy chuẩn này như sau:
+- Giá trị đo được liên quan đến giới hạn tương ứng
+dùng để quyết định việc thiết bị có thỏa mãn các yêu cầu của Quy
+chuẩn hay không;
+- Giá trị độ không đảm bảo đo đối với mỗi
+phép đo của mỗi tham số phải được
+đưa vào báo cáo đo kiểm;
+- Đối với mỗi phép đo, giá trị ghi được của Độ
+không đảm bảo đo phải nhỏ hơn hoặc bằng
+giá trị cho trong bảng 76 và bảng 77.
+Theo Quy chuẩn này, trong các phương pháp
+đo, các giá trị của độ
+không đảm bảo đo phải được tính toán và phải
+tương đương với hệ số mở rộng (hệ số
+phủ) k = 1,96
+(cho độ tin cậy là 95% trong
+trường hợp các phân bố đặc trưng cho độ không đảm bảo đo thực tế là chuẩn (Gaussian)).
+Các nguyên tắc tính độ không đảm bảo đo được trình bày trong TR 100 028, trường hợp đặc
+biệt trong phụ lục C của ETSI TR 100-028-2. Đối với các điều kiện đo kiểm khác
+tham khảo ETSI TS 138 521-1
+và ETSI TS 138
+521-2.
+3.2.1. Độ
+không đảm bảo đo của hệ thống đối với UE hoạt động ở dải tần FR1
+Đối với UE hoạt động ở dải tần FR1,
+độ không đảm bảo đo của hệ thống đối với các chỉ tiêu kỹ thuật đáp ứng
+các yêu cầu ở bảng dưới
+đây:
+Bảng 76 - Độ
+không đảm bảo đo tối đa của hệ thống đo kiểm
+<jsontable name="bang_79"> </jsontable>
+3.2.2. Độ
+không đảm bảo đo của hệ thống đối với UE hoạt động ở dải tần FR2
+Đối với UE hoạt động ở dải tần FR2, độ
+không đảm bảo đo của hệ thống đối với các chỉ tiêu kỹ thuật đáp ứng các yêu cầu ở bảng dưới
+đây:
+Bảng 77 - Độ
+không đảm bảo đo tối đa của
+hệ thống đo kiểm
+<jsontable name="bang_80"> </jsontable>
+3.3. Phương
+pháp đo đối với UE hoạt động trên dải tần FR1
+3.3.1. Yêu cầu
+đối với máy phát
+3.3.1.1. Công suất đầu ra cực đại
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng
+thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải được áp dụng
+cho đo kiểm các tham số đối với mỗi tổ hợp của băng
+thông kênh đo kiểm và khoảng
+cách sóng mang con, chi tiết tại Bảng 78 . Các kênh đo tham chiếu hướng lên (Reference
+Measurement Channels - RMCs) được quy định tại phụ lục A.2, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và
+PDCCH tham khảo phụ lục C.2,
+ETSI TS 138 521-1.
+Bảng 78 - Cấu
+hình đo
+<jsontable name="bang_81"> </jsontable>
+1) Kết nối Hệ thống mô phỏng
+(SS - System Simulator) tới đầu nối ăng
+ten của UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.1.1 đối với TE và A.3.2
+đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2 và
+các tín hiệu đường lên theo G.0, G.1, G.2, G.3.0 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.2.1.4.1-1, ETSI
+TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test
+Mode On và Test Loop Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho mỗi quá
+trình UL HARQ
+thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC theo bảng 6.2.1.4.1-1,
+ETSI TS 138 521-1. Do UE không có tải và không có dữ liệu vòng lặp để gửi nên UE gửi
+các bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường
+lên các lệnh điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến UE; cho
+phép ít nhất 200 ms bắt đầu từ lệnh TPC đầu tiên để UE đạt được mức PUMAX
+tương ứng với công suất
+loại 3.
+3) Đo công suất trung bình của UE
+trong băng thông kênh của chế độ truy cập vô tuyến. Thời gian đo ít nhất phải
+là khoảng thời gian liên tục của một khung con (1 ms) và trong các ký tự uplink.
+Không thực hiện đo đối với các ký tự TDD trong các chu kỳ tạm thời.
+4) Đối với các UE hỗ trợ công suất loại 2, lặp lại
+các bước 1 đến 3 trên các băng trừ PUMAX trong bước 2 ứng với công
+suất loại 2.
+3.3.1.2. Công suất đầu ra cực tiểu
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các
+tần số đo kiểm, các băng thông
+đo kiểm và khoảng cách sóng mang con trên băng tần hoạt động NR. Tất cả các cấu
+hình này phải được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng
+thông kênh đo kiểm và khoảng cách sóng mang con, chi tiết tại Bảng 79.
+Các kênh đo tham chiếu uplink
+(Reference Measurement Channels - RMCs) được quy định tại phụ lục A.2, ETSI TS
+138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 79 - Cấu
+hình đo đối với công suất đầu ra cực tiểu
+<jsontable name="bang_82"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ
+lục A, TS 38.508-1, hình A.3.1.1.1 đối với
+TE và A.3.2 đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1. C.2 và các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.0
+của ETSI TS 138
+521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.3.1.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung
+như sau: Connectivity NR. Connected không giải phóng On, Test Mode Cn và Test
+Loop Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 6.3.1.4.1-1 của ETSI TS 138 521-1. Do UE không có tải và không có dữ
+liệu vòng lặp để gửi nên UE gửi các bit đệm
+MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh điều khiển
+công suất "giảm" trong tất cả thông tin lịch đường lên đến UE, cho
+phép ít nhất 200 ms bắt đầu từ lệnh TPC đầu tiên để đảm bảo rằng UE
+phát tại công suất cực tiểu.
+3) Đo công suất trung bình của UE
+trong băng thông kênh đo kết hợp
+quy định tại bảng 6.3.1.5-1,
+ETSI TS 138 521-1 đối với băng
+thông kênh đo được đo kiểm. Thời gian đo ít nhất phải là khoảng thời
+gian liên tục của một khung con (1 ms) và trong các ký tự uplink. Không thực hiện
+đo đối với các ký tự TDD trong các chu kỳ tạm thời.
+3.3.1.3. Phát xạ phổ đầu ra
+3.3.1.3.1. Băng thông chiếm dụng
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm các điều kiện
+môi trường, các tần số
+đo kiểm, các băng
+thông đo kiểm và khoảng cách sóng mang con trên băng tần hoạt động 5G. Tất cả
+các cấu hình này phải
+được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng
+thông kênh đo kiểm và khoảng cách sóng mang con, chi tiết tại Bảng 80. Các kênh
+đo tham chiếu uplink
+(Reference Measurement Channels - RMCs) được quy định tại phụ lục A.2, ETSI TS
+138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 80 - Cấu
+hình đo đối với băng thông chiếm dụng
+<jsontable name="bang_83"> </jsontable>
+Bảng 81 - Tần
+số đo bổ sung đối với băng thông chiếm dụng
+<jsontable name="bang_84"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ
+lục A, TS 38.508-1, hình A.3.1.1.1 đối với TE và A.3.2 đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2 và
+các tín hiệu đường lên theo G.0, G.1. G.2, G.3.0 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu
+UL được thiết lập theo bảng 6.5.1.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected không giải
+phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ
+thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC
+theo bảng 6.5.1.4.1-1 của ETSI TS 138 521-1. Do UE không có tải và không có dữ
+liệu vòng lặp để gửi nên UE gửi
+các bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" tới UE cho tới khi UE phát tại mức PUMAX. Cho phép ít
+nhất 200 ms để UE đạt mức PUMAX.
+3) Đo phân bố phổ công suất trong 2 lần hoặc nhiều
+hơn so với yêu cầu đối với thông số
+kỹ thuật Băng thông chiếm dụng trên tần số sóng mang hiện tại. Đặc tính của bộ lọc phải xấp
+xỉ hàm Gaussian (bộ lọc máy phân tích phổ). Có thể sử dụng các phương thức
+khác đo phân bố phổ công suất. Thời gian đo ít nhất 1 ms trên các khe uplink.
+4) Tính tổng công suất
+trong tất cả các dải
+tần đo được trong bước 3 và lưu giá trị là “tổng công suất”.
+5) Xác định cửa sổ đo với tâm
+được điều chỉnh trên tâm của
+kênh mà tổng công suất
+đo được là 99% của là “tổng công suất”.
+6) Băng thông chiếm dụng là độ rộng của
+cửa sổ trong bước 5.
+3.3.1.3.2. Phát xạ ngoài băng
+3.3.1.3.2.1. Mặt nạ phát xạ phổ
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao
+gồm các điều kiện
+môi trường, các tần số đo kiểm,
+các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải
+được áp dụng cho đo kiểm các tham số
+đối với mỗi tổ
+hợp của băng thông kênh đo kiểm và khoảng cách sóng mang con, chi tiết tại Bảng 82. Các
+kênh đo tham chiếu uplink (Reference Measurement Channels - RMCs) được quy định
+tại phụ lục A.2, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH
+tham khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 82 - Cấu
+hình đo đối với dải công suất đầu
+ra
+<jsontable name="bang_85"> </jsontable>
+1) Kết nối SS tới đầu nối
+ăng ten của UE như chỉ dẫn tại Phụ
+lục A, TS 38.508-1, hình A.3.1.1.1 đối với TE và A.3.2 đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2 và
+các tín hiệu đường lên theo G.0, G.1, G.2, G.3.0 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.2.2.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test
+Mode On và Test Loop Function On tuân thủ như tại 4.5, TS 38.508-1. 
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 6.5.2.2.1.4.1-1 của
+ETSI TS 138 521-1. Do UE không có tải và không có dữ liệu vòng lặp để gửi nên UE gửi các
+bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" tới UE cho tới khi UE phát tại mức PUMAX. Cho phép ít
+nhất 200 ms để UE đạt mức PUMAX.
+3) Đo công suất trung bình của UE
+trong băng thông kênh
+của chế độ truy cập vô tuyến tuân theo cấu hình đo kiểm mà phù hợp với các yêu cầu mô
+tả tại bảng 6.2.1.5-1 và 6.2.2.5-1, ETSI
+TS 138 521-1. Thời gian đo ít nhất phải là khoảng thời gian liên tục 1 ms trên
+slot uplink hoạt động. Đối với TDD, chỉ những slot bao hàm riêng ký tự UL mới thực hiện
+đo kiểm.
+4) Đo công suất của tín hiệu phát sử dụng
+bộ lọc có băng thông tuân thủ theo bảng 6.5.2.2.5-1, ETSI TS 138 521-1.
+Các tần số trung tâm của bộ lọc phải chuyển qua các bước liên tục trong cùng một
+bảng. Công suất đo được phải được ghi cho mỗi bước. Trong quá trình đo phải thu được
+được các TS tích cực.
+CHÚ THÍCH: Khi chuyển sang dạng sóng DFT-s-OFDM, như quy định tại bảng 6.5.2.2.4.1-1, ETSI TS 138 521-1
+thì gửi bản tin NR RRCReconfiguration
+(theo mục TS 38.508-1 mục 4.6.3 bảng 4.6.3-118 PUSCH-Config với điều kiện
+TRANSFORM_PRECODER_ENABLED).
+3.3.1.3.2.2. Tỷ số công suất dò
+kênh lân cận
+3.3.1.3.2.2.1. Tỷ số công suất rò kênh
+lân cận đối với 5G
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải
+được áp dụng cho đo kiểm các tham số đối với mỗi
+tổ hợp của băng thông kênh đo kiểm và khoảng cách sóng mang con, chi tiết trong
+bảng dưới. Các kênh đo tham chiếu uplink (Reference Measurement Channels - RMCs) được quy
+định tại phụ lục A.2, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và
+PDCCH tham khảo phụ lục C.2, ETSI TS 138 521-1. 
+Bảng 83 - Cấu hình đo đối
+với công suất loại 3
+<jsontable name="bang_86"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.1.1 đối với TE và A.3.2 đối
+với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2 và
+các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.0
+của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.2.4.1.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho mỗi
+quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo Bảng 6.5.2.2.1.4.1-1 của ETSI TS 138 521-1. Do UE không có tải và
+không có dữ liệu vòng lặp
+để gửi nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+1) Gửi liên tục tại đường lên
+các lệnh điều khiển công suất “tăng” tới UE cho tới khi UE phát tại mức PUMAX.
+Cho phép ít nhất 200 ms để UE đạt mức PUMAX.
+2) Đo công suất trung bình của UE
+trong băng thông kênh của chế độ truy cập vô tuyến tuân theo cấu hình đo kiểm mà
+phù hợp với các yêu cầu mô tả tại bảng 6.2.2.5-1 và 6.2.2.5-5
+của ETSI TS 138 521-1.
+Thời gian đo ít nhất phải là khoảng thời gian liên tục 1 ms trên khe uplink hoạt
+động. Đối với TDD, chỉ những slot bao hàm riêng ký tự UL mới thực hiện đo kiểm.
+3) Đo công suất trung bình dùng bộ lọc
+chữ nhật đối với kênh 5G được gán;
+4) Đo công suất trung bình dùng bộ lọc
+chữ nhật của kênh lân cận đầu tiên trên cả 2 biên trên và biên dưới của kênh 5G
+được gán.
+5) Tính tỷ số công suất giữa giá trị bước 4
+và 2 giá trị bước 5.
+CHÚ THÍCH 1: Khi chuyển sang
+dạng sóng DFT-s-OFDM, như
+quy định tại bảng 6.5.2.4.1.4.1-1, ETSI TS 138 521-1 thì gửi bản tin
+NR RRCReconfiguration (theo TS 33.508-1 mục 4.6.3 bảng 4.6.3-113 PUSCH- Config với điều
+kiện TRANSFORM_PRECODER_ENABLEDA).
+3.3.1.3.2.2.2. Tỷ số
+công suất rò kênh lân cận đối với UTRA 
+a) Điều kiện ban đầu
+Thiết lập tương tự như đối với
+5G ACLR
+Đối với băng n8 nếu báo hiệu là
+NS_08U thì sử dụng băng
+thông đo là 15 MHz thay thế cho Dải cao nhất
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ
+thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC theo Bảng 6.5.2.2.1.4.1-1
+của ETSI TS 138 521-1. Do UE không có tải và không có dữ liệu vòng lặp để gửi
+nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" tới
+UE cho tới khi UE phát
+tại mức PUMAX. Cho phép ít nhất 200 ms để UE đạt mức PUMAX.
+3) Đo công suất trung bình của UE
+trong băng thông kênh
+của chế độ truy cập vô tuyến tuân theo cấu hình đo kiểm mà phù hợp với các yêu cầu
+mô tả tại bảng
+6.2.2.5-1
+và 6.2.2.5-5 của ETSI TS 138 521-1. Thời gian đo ít nhất phải là khoảng
+thời gian liên tục 1 ms trên slot uplink hoạt động. Đối với TDD, chỉ những slot bao hàm
+riêng ký tự UL mới thực hiện đo kiểm.
+4) Đo công suất trung bình dùng bộ lọc
+chữ nhật đối
+với kênh 5G được gán;
+5) Đo công suất trung bình dùng bộ lọc
+chữ nhật của kênh lân cận thứ nhất và thứ hai UTRA trên cả 2 biên trên và biên dưới của
+kênh 5G được gán.
+6) Tính tỷ số công suất giữa
+giá trị bước 4 và 2 giá trị bước
+5.
+CHÚ THÍCH 1: Khi chuyển sang
+dạng sóng DFT-s-OFDM, như quy định tại
+bảng 6.5.2.4.1.4.1-1, ETSI TS 138 521-1 thì gửi bản tin NR RRCReconfiguration (theo mục
+TS 38.508-1 mục 4.6.3 bảng 4.6.3-118 PUSCH- Config với điều kiện
+TRANSFORM_PRECODER_ENABLED).
+3.3.1.3.3. Phát xạ giả máy phát
+3.3.1.3.3.1. Các yêu cầu chung đối
+với phát xạ giả 
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao
+gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải
+được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng thông kênh đo kiểm và khoảng
+cách sóng mang con,
+chi tiết tại Bảng 84. Các kênh đo tham chiếu uplink (Reference Measurement
+Channels - RMCs) được quy định tại phụ lục A.2, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 84 - Cấu
+hình đo phát xạ giả
+<jsontable name="bang_87"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ
+lục A, TS 38.508-1,
+hình A.3.1.1.1 đối với TE và A.3.2 đối với UE.
+2) Thiết lập các tham số cho tế bào theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2 và
+các tín hiệu đường lên theo G.0, G.1, G.2, G.3.0 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.3.1.4.1-1,
+ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục
+chung như sau: Connectivity NR, Connected không giải phóng On, Test Mode On và
+Test Loop Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC
+theo Bảng 6.5.2.2.1.4.1-1 của ETSI
+TS 138 521-1. Do UE không có tải và không có dữ liệu vòng lặp để gửi
+nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất “tăng” tới UE
+cho tới khi UE phát tại mức PUMAX. Cho phép ít nhất 200 ms để UE đạt mức PUMAX.
+3) Đo công suất của tín hiệu phát sử dụng
+bộ lọc có băng thông tuân thủ theo bảng 6.5.3.1.5-1,
+ETSI TS 138 521-1. Các tần số trung tâm của bộ lọc phải chuyển qua các bước liên tục tuân
+theo bảng 6.5.3.1.5-1, ETSI TS 138 521-1.
+Công suất đo được
+phải được ghi cho mỗi khe thời gian hoạt động.
+3.3.1.3.3.2. Phát xạ giả đối với UE đồng
+kết hợp 
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm các
+điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải
+được áp dụng cho đo kiểm các tham số đối với mỗi
+tổ hợp của băng
+thông kênh đo kiểm và khoảng cách sóng mang con, chi tiết tại Bảng 85. Các
+kênh đo tham chiếu uplink (Reference Measurement Channels - RMCs) được quy định
+tại phụ lục A.2, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 85 - Cấu hình đo
+phát xạ giả đối với UE đồng kết hợp
+<jsontable name="bang_88"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của UE
+như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.1.1 đối với TE và A.3.2 đối với
+UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2 và
+các tín hiệu đường lên theo G.0, G.1, G.2, G.3.0 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết lập
+theo bảng 6.5.3.1.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số
+thủ tục chung như sau: Connectivity
+NR, Connected không giải phóng On, Test Mode On và Test Loop Function
+On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL
+RMC theo bảng 6.5.3.2.4.1-1, ETSI TS
+138 521-1. Do UE không có tải để
+gửi nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường
+lên các lệnh điều khiển công suất
+"tăng" tới
+UE cho tới khi UE phát
+tại mức PUMAX.
+3) Đo công suất của tín hiệu phát sử dụng
+bộ lọc có băng thông tuân thủ theo bảng 6.5.3.2.3-1, ETSI TS 138 521-1. Các tần số
+trung tâm của bộ lọc phải chuyển qua các bước liên tục tuân theo bảng 6.5.3.2.3-1, ETSI
+TS 138 521-1. Công suất đo được phải
+được ghi cho mỗi khe thời gian hoạt động.
+3.3.2. Yêu cầu
+đối với máy thu
+3.3.2.1. Độ nhạy tham chiếu 
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm các
+điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần 5G. Tất cả các cấu hình này phải được áp dụng cho đo
+kiểm các tham số đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết tại Bảng 86. Các kênh đo
+tham chiếu uplink (Reference Measurement Channels - RMCs) được quy định tại các
+phụ lục A.2.2, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 86 - Cấu hình đo kiểm đối với độ
+nhạy tham chiếu
+<jsontable name="bang_89"> </jsontable>
+Bảng 87 - Cấu hình đường
+xuống của mỗi vị trí RB
+<jsontable name="bang_90"> </jsontable>
+Bảng 88 - Cấu hình đường
+lên cho độ nhạy thu tham chiếu LCRB @ Restart format
+<jsontable name="bang_91"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.1.1 đối với TE và A.3.2 đối với
+UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2.
+C3.1 và các tín hiệu đường lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo các bảng 7.3.2.4.1-1, 7.3.2.4.1-2, 7.3.2 4.1-3,
+ETSI
+TS
+138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) SS phát PDSCH qua PDCCH DCI định dạng
+1_1 đối với
+C_RNTI để phát DL RMC quy định tại bảng 7.3.2.4.1-1, ETSI TS 138 521-1. SS gửi
+các bit đệm MAC đường xuống trên DL RMC.
+2) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH
+DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC theo Bảng 7.3.2.4.1-1 ETSI TS
+138 521-1. Do UE không có dữ liệu tải để gửi nên UE phát các bit đệm MAC đường lên trên
+UL RMC.
+3) Thiết lập mức tín hiệu đường xuống
+phù hợp với giá trị REFSENS quy định trong bảng 7.3.2.5-1, ETSI TS 138 521-1.
+Gửi liên tục tại đường lên các lệnh điều
+khiển công suất "tăng" trong thông tin lịch đường lên tới UE để đảm bảo UE
+phát mức công suất cực đại PUMAX trong ít nhất khoảng thời
+gian đo thông lượng.
+4) Đo thông lượng trung bình với
+thời gian đảm bảo tính thống
+kê theo phụ lục H.2, ETSI TS 138 521-1.
+3.3.2.2. Độ chọn lọc kênh lân cận
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao
+gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng cách sóng
+mang con trên băng tần 5G. Tất cả các cấu hình này phải được áp dụng cho đo
+kiểm các tham số đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết tại Bảng 89. Các kênh đo tham chiếu
+uplink (Reference Measurement Channels - RMCs) được quy định tại các phụ lục A.2
+và A.3 của ETSI
+TS 138 521-1. Chi tiết OCNG patterns quy định tại phụ lục A.5, ETSI TS
+138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 89 - Cấu hình đo kiểm
+đối với độ chọn lọc kênh lân cận
+<jsontable name="bang_92"> </jsontable>
+1) Kết nối SS tới đấu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.503-1, hình A.3.1.4.1 đối với TE và A.3.2 đối với
+UE.
+2) Thiết lập các tham số cho tế bào theo 4.4.3
+TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được thiết
+lập theo C.0, C.1, C.2,
+C3.1 và các tín hiệu đường lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138
+521-1.
+4) Các kênh đo tham chiếu DL và UL được
+thiết lập theo bảng 7.5.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại
+4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS phát PDSCH qua PDCCH DCI định dạng
+1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.5.4.1-1, ETSI TS 138
+521-1. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+2) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 7.5.4.1-1, ETSI TS 138 521-1. Do UE không có dữ liệu tải và không có
+dữ liệu vòng lặp để gửi nên UE
+phát các bit đệm MAC đường lên trên UL RMC.
+3) Đặt giá trị tín hiệu đường
+xuống theo bảng 7.5.5-2 hoặc 7.5.5-5 của ETSI TS 138 521-1 (Trường hợp 1). Gửi
+các lệnh điều khiển công suất đường lên tới UE (nên sử dụng bước nhỏ hơn hoặc bằng
+1 dB) để đảm bảo công
+suất ra của UE trong khoảng - PW ± PW dB ở mức ngưỡng theo bảng 7.5.5-2 hoặc
+bảng 7.5.5-5 (Trường hợp 1), ít nhất là trong khoảng thời gian đo thông lượng. PW là cửa sổ công suất
+quy định tại bảng 7.5.5-7,
+ETSI TS 138 521-1, đối với tần số
+sóng mang f và băng thông
+kênh BW
+4) Thiết lập giá trị tín hiệu
+nhiễu theo bảng 7.5.5-2 hoặc
+7.5.5-5 của ETSI TS 138 521-1 (Trường hợp 1) và tần số thấp hơn tín hiệu mong
+muốn, sử dụng nhiễu điều chế
+theo Phụ lục D, ETSI TS 138 521-1.
+5) Đo thông lượng trung bình trong một khoảng
+thời gian đủ để đạt được
+tính toán thống kê theo phụ lục H, ETSI TS 138 521-1.
+6) Lặp lại bước 3 tới 5, sử
+dụng tần số tín hiệu nhiễu cao hơn tín hiệu mong muốn trong trường họp 1 tại
+bước 4.
+7) Đặt giá trị tín hiệu đường xuống
+theo bảng 7.5.5-3 hoặc bảng 7.5.5-6 của ETSI TS 138 521-1 (Trường hợp 2). Gửi
+các lệnh điều khiển công suất đường lên tới UE (nên sử dụng bước nhỏ hơn hoặc bằng 1 dB) để đảm bảo công suất ra của
+UE trong khoảng - PW ± PW dB ở mức ngưỡng theo bảng 7.5.5-3 hoặc bảng 7.5.5-6 (Trường
+hợp 2), ít nhất là trong khoảng thời gian đo thông lượng. PW là cửa sổ công suất
+quy định tại bảng 7.5.5-7, ETSI TS 138 521-1, đối với tần số sóng mang f và băng thông
+kênh BW.
+8) Thiết lập mức tín hiệu nhiễu tới giá trị theo bảng
+7.5.5-3 hoặc bảng
+7.5.5-6 (Trường hợp 2) và tần số thấp hơn tín hiệu mong muốn, sử dụng băng thông nhiễu
+điều chế theo Phụ lục D, ETSI TS 138 521-1.
+9) Đo thông lượng
+trung bình trong một khoảng thời gian đủ để đạt
+được tính toán thống kê theo
+Phụ lục H, ETSI TS 138 521-1.
+10) Lặp lại bước 7 tới 9, sử dụng tần
+số tín hiệu nhiễu cao hơn tín hiệu mong muốn trong trường hợp 2 tại bước 8.
+11) Lặp lại đối với các băng thông
+kênh áp dụng cho cả trường hợp 1 và 2.
+3.3.2.3. Đặc tính chặn
+3.3.2.3.1. Chặn trong băng
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm các điều kiện
+môi trường, các tần số
+đo kiểm, các băng thông đo kiểm và khoảng cách sóng mang con trên băng tần hoạt
+động 5G. Tất cả các cấu hình này phải được áp dụng cho đo kiểm các tham số đối
+với mỗi tổ hợp băng thông kênh và khoảng cách sóng mang con, chi
+tiết trong bảng dưới.
+Các kênh đo tham chiếu đường lên và đường
+xuống (Reference Measurement Channels - RMCs) được quy định tại các phụ lục A.2
+và A.3 của ETSI TS 138 521-1. Chi tiết OCNG patterns quy định tại phụ lục A.5,
+ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 90 - Cấu hình đo kiểm đối với chặn
+trong băng
+<jsontable name="bang_93"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.4.1 đối với TE và A.3.2 đối với
+UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2, C3.1 và
+các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.1
+của ETSI
+TS
+138 521-1.
+4) Các kênh đo tham chiếu DL và UL được
+thiết lập theo bảng 7.6.2.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS 138
+521-1.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) SS phát PDSCH qua PDCCH DCI định dạng
+1_1 đối với C_RNTI để phát DL RMC
+quy định tại bảng 7.6.2.4.1-1, ETSI TS 138 521-1. SS gửi các bit đệm MAC đường
+xuống trên DL RMC.
+2) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC
+theo bảng 7.6.2.4.1-1
+ETSI TS 138 521-1. Do UE không có dữ liệu tải và không có dữ liệu
+vòng lặp để gửi nên UE phát các bit đệm MAC đường lên trên UL RMC.
+3) Đặt các tham số của bộ phát tín hiệu
+đối với tín hiệu
+nhiễu dưới tín hiệu mong muốn (Trường hợp 1) theo bảng các 7.6.2.5-1, 7.6.2.5-2
+hoặc bảng 7.6.2.5-3 và
+7.6.2.5-4,
+ETSI TS 138 521-1 (tương ứng với từng băng 5G).
+4) Đặt giá trị tín hiệu đường xuống
+theo bảng 7.6.2.5-1 hoặc 7.6.2.5-3 của ETSI TS 138 521-1. Gửi các lệnh
+điều khiển công suất đường lên tới
+UE (nên sử dụng bước nhỏ hơn hoặc bằng 1 dB) để đảm bảo công suất ra của UE
+trong khoảng - PW ± PW dB ở mức ngưỡng theo bảng 7.6.2.5-1 hoặc 7.6.2.5-3, ít
+nhất là trong khoảng
+thời gian đo thông lượng. PW là cửa sổ công suất quy định tại bảng 7.6.2.5-5,
+ETSI TS 138 521-1, đối với tần số sóng mang f và băng thông kênh BW
+5) Đo thông lượng trung bình trong một khoảng
+thời gian đủ để đạt được tính toán thống kê theo phụ lục H, ETSI TS 138 521-1.
+6) Lặp lại bước 3 tới 5, sử dụng tần
+số tín hiệu nhiễu
+cao hơn tín hiệu mong
+muốn trong trường hợp 1 tại bước 3.
+7) Lặp lại bước 3 tới 6, sử dụng tần số
+tín hiệu nhiễu trong trường hợp 2 tại bước 3 và 6.
+Các dải của trường hợp 2 phải bao trùm các bước của băng thông nhiễu.
+3.3.2.3.2. Chặn ngoài băng
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao
+gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt
+động 5G. Tất cả các cấu hình này phải
+được áp dụng cho đo
+kiểm các tham số
+đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết trong bảng dưới. Các
+kênh đo tham chiếu uplink và downlink (Reference Measurement Channels - RMCs)
+được quy định tại các phụ lục A.2 và A.3 của ETSI TS 138 521-1. Chi tiết OCNG
+patterns quy định tại phụ lục A.5, ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138
+521-1.
+Bảng 91 - Cấu hình đo kiểm
+đối với chặn ngoài băng
+<jsontable name="bang_94"> </jsontable>
+1) Kết nối SS tới
+đầu nối ăng ten của UE như chỉ dẫn tại Phụ lục A, tài liệu TS 38.508-1, hình A.3.1.4.1
+đối với TE và mục A.3.2 đối với UE.
+2) Thiết lập các
+tham số cho tế bào theo 4.4.3 tài liệu TS 38.508-1.
+3) Các tín hiệu
+đường xuống ban đầu được thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.1 của tài liệu ETSI TS 138 521-1.
+4) Các kênh đo
+tham chiếu DL và UL được thiết lập theo bảng 7.6.3.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện
+truyền sóng được thiết lập theo B.0 của ETSI TS 138 521-1.
+6) Đảm bảo UE ở
+trạng thái RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity
+NR, Connected không giải phóng On, Test Mode On và Test Loop Function On tuân
+thủ như tại 4.5, TS 38.508-1. 
+b. Thủ tục đo
+1) SS phát PDSCH
+qua PDCCH DCI định dạng 1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.6.3.4.1-1,
+ETSI TS 138 521-1. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+2) SS gửi thông
+tin lịch đường lên cho mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1
+cho C_RNTI để sắp xếp cho UL RMC theo bảng 7.6.3.4.1-1 ETSI TS 138 521-1. Do UE
+không có dữ liệu tải và không có dữ liệu vòng lặp để gửi nên UE phát các bit đệm
+MAC đường lên trên UL RMC.
+3) Đặt các tham
+số của bộ phát tín hiệu CW đối với tín hiệu nhiễu dưới tín hiệu mong muốn theo
+các bảng 7.6.3.5-2 hoặc 7.6.3.5-4, ETSI TS 138 521-1. Cỡ bước nhảy tần là min
+([CBW / 2],5) MHz.
+4) Đặt giá trị
+tín hiệu đường xuống theo bảng 7.6.3.5-1 hoặc 7.6.3.5-3 của ETSI TS 138 521-1.
+Gửi các lệnh điều khiển công suất đường lên tới UE (nên sử dụng bước nhỏ hơn hoặc
+bằng 1 dB) để đảm bảo công suất ra của UE trong khoảng - PW ± PW dB ở mức ngưỡng
+theo bảng 7.6.3.5-1, đối với băng 5G mà FDL-high < 2 700 MHz and FUL-high < 2 700 MHz hoặc
+- PW ± PW dB ở mức ngưỡng theo bảng 7.6.2.5-3 đối với băng 5G mà FDL-low ≥ 3300 MHz
+and FUL-low ≥ 3 300 MHz, ít nhất là trong khoảng thời gian đo
+thông lượng. PW là cửa sổ công suất quy định tại bảng 7.6.3.5-5, ETSI TS 138
+521-1, đối với tần số sóng mang f và băng thông kênh BW.
+5) Đo thông lượng
+trung bình trong một khoảng thời gian đủ để đạt được tính toán thống kê theo phụ
+lục H, ETSI TS 138 521-1.
+6) Ghi nhận tần
+số mà thông lượng không đảm bảo yêu cầu.
+7) Lặp lại bước
+3 tới 6, sử dụng tần số tín hiệu nhiễu cao hơn tín hiệu mong muốn trong bước 3.
+3.3.2.3.3. Chặn
+băng hẹp
+a. Điều kiện ban đầu
+Các cấu hình đo kiểm
+ban đầu bao gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo
+kiểm và khoảng cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu
+hình này phải được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết tại Bảng 92. Các kênh đo tham
+chiếu đường lên và đường xuống (Reference Measurement Channels - RMCs) được quy
+định tại các phụ lục A.2 và A.3 của ETSI TS 138 521-1. Chi tiết OCNG patterns
+quy định tại phụ lục A.5, ETSI TS 138 521-1.
+Các cấu hình của
+PDSCH và PDCCH tham khảo phụ lục C.2, tài liệu ETSI TS 138 521-1.
+Bản
+92 - Cấu hình đo kiểm đối với chặn băng hẹp
+<jsontable name="bang_95"> </jsontable>
+1) Kết nối SS tới
+đầu nối ăng ten của UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.4.1 đối
+với TE và mục A.3.2 đối với UE.
+2) Thiết lập các
+tham số cho tế bào theo 4.4.3 tài liệu TS 38.508-1.
+3) Các tín hiệu
+đường xuống ban đầu được thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo
+tham chiếu DL và UL được thiết lập theo bảng 7.6.4.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện
+truyền sóng được thiết lập theo B.0 của ETSI TS 138 521-1.
+6) Đảm bảo UE ở
+trạng thái RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity
+NR, Connected không giải phóng On, Test Mode On và Test Loop Function On tuân
+thủ như tại 4.5, TS 38.508-1. 
+b. Thủ tục đo
+1) SS phát PDSCH
+qua PDCCH DCI định dạng 1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.6.4.4.1-1,
+ETSI TS 138 521-1. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+2) SS gửi thông
+tin lịch đường lên cho mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1
+cho C_RNTI để sắp xếp cho UL RMC theo bảng 7.6.4.4.1-1, ETSI TS 138 521-1. Do
+UE không có dữ liệu tải và không có dữ liệu vòng lặp để gửi nên UE phát các bit
+đệm MAC đường lên trên UL RMC.
+3) Đặt các tham
+số của bộ phát tín hiệu CW đối với tín hiệu nhiễu dưới tín hiệu mong muốn theo
+bảng 7.6.4.5-1, ETSI TS 138 521-1.
+4) Đặt giá trị
+tín hiệu đường xuống theo bảng 7.6.4.5-1, ETSI TS 138 521-1. Gửi các lệnh điều
+khiển công suất đường lên tới UE (nên sử dụng bước nhỏ hơn hoặc bằng 1 dB) để đảm
+bảo công suất ra của UE trong khoảng - PW ± PW dB ở mức ngưỡng theo bảng 7.6.4.5-1,
+ít nhất là trong khoảng thời gian đo thông lượng. PW là cửa sổ công suất quy định
+tại bảng 7.6.4.5-2, ETSI TS 138 521-1, đối với tần số sóng mang f và băng thông
+kênh BW.
+5) Đo thông lượng
+trung bình trong một khoảng thời gian đủ để đạt được tính toán thống kê theo phụ
+lục H, ETSI TS 138 521-1.
+6) Lặp lại bước
+3 tới 5, sử dụng tần số tín hiệu nhiễu cao hơn tín hiệu mong muốn trong bước 3.
+3.3.2.4. Đáp ứng
+giả
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm
+ban đầu bao gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo
+kiểm và khoảng cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu
+hình này phải được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết trong bảng dưới. Các kênh đo
+tham chiếu uplink và downlink (Reference Measurement Channels - RMCs) được quy
+định tại các phụ lục A.2 và A.3 của ETSI TS 138 521-1. Chi tiết OCNG patterns
+quy định tại phụ lục A.5, ETSI TS 138 521-1.
+Các cấu hình của
+PDSCH và PDCCH tham khảo phụ lục C.2, ETSI TS 138 521-1.
+Bản
+93 - Cấu hình đo kiểm đối với đáp ứng giả
+<jsontable name="bang_96"> </jsontable>
+1) Kết nối SS tới
+đầu nối ăng ten của UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.4.1 đối
+với TE và mục A.3.2 đối với UE.
+2) Thiết lập các
+tham số cho tế bào theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu
+đường xuống ban đầu được thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo
+tham chiếu DL và UL được thiết lập theo bảng 7.6.2.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện
+truyền sóng được thiết lập theo B.0 của ETSI TS 138 521-1.
+6) Đảm bảo UE ở
+trạng thái RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity
+NR, Connected không giải phóng On, Test Mode On và Test Loop Function On tuân
+thủ như tại 4.5, TS 38.508-1. 
+b) Thủ tục đo
+1) SS phát PDSCH
+qua PDCCH DCI định dạng 1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.6.2.4.1-1,
+ETSI TS 138 521-1. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+2) SS gửi thông
+tin lịch đường lên cho mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1
+cho C_RNTI để sắp xếp cho UL RMC theo bảng 7.6.2.4.1-1, ETSI TS 138 521-1. Do
+UE không có dữ liệu tải và không có dữ liệu vòng lặp để gửi nên UE phát các bit
+đệm MAC đường lên trên UL RMC.
+3) Đặt các tham
+số của bộ phát tín hiệu đối với tín hiệu nhiễu dưới tín hiệu mong muốn theo bảng
+các 7.6.3.5-2 hoặc 7.6.3.5-4 hoặc của ETSI TS 138 521-1. Cỡ bước nhảy tần là
+min ([CBW/2],5) MHz.
+4) Đặt giá trị
+tín hiệu đường xuống theo bảng 7.6.3.5-1 hoặc 7.6.3.5-3 của ETSI TS 138 521-1.
+Gửi các lệnh điều khiển công suất đường lên tới UE (nên sử dụng bước nhỏ hơn hoặc
+bằng 1 dB) để đảm bảo công suất ra của UE trong khoảng - PW ± PW dB ở mức ngưỡng
+theo bảng 7.6.3.5-1, đối với băng 5G mà FDL_high < 2 700 MHz and
+FUL_high < 2700 MHz hoặc - PW ± PW dB ở mức ngưỡng theo bảng 7.6.2.5-3
+đối với băng 5G mà FDL_low ≥ 3 300 MHz and FUL_low
+≥ 3
+300
+MHz, ít nhất là trong khoảng thời
+gian đo thông lượng. PW là cửa sổ công suất quy định tại bảng 7.6.3.5-5, ETSI
+TS 138 521-1, đối với tần số sóng mang f và băng thông kênh BW.
+5) Đo thông lượng
+trung bình trong một khoảng thời gian đủ để đạt được tính toán thống kê theo phụ
+lục H, ETSI TS 138 521-1.
+6) Ghi nhận tần
+số mà thông lượng không đảm bảo yêu cầu.
+7) Lặp lại bước
+3 tới 6, sử dụng tần số tín hiệu nhiễu cao hơn tín hiệu mong muốn trong bước 3.
+3.3.2.5. Đặc
+tính xuyên điều chế
+a. Điều kiện ban đầu
+Các cấu hình đo kiểm
+ban đầu bao gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo
+kiểm và khoảng cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu
+hình này phải được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết trong bảng 94. Các kênh đo
+tham chiếu uplink và downlink (Reference Measurement Channels - RMCs) được quy
+định tại các phụ lục A.2 và A.3 của ETSI TS 138 521-1. Chi tiết OCNG patterns
+quy định tại phụ lục A.5, ETSI TS 138 521-1.
+Các cấu hình của PDSCH
+và PDCCH tham khảo phụ lục C.2, tài liệu ETSI TS 138 521-1.
+Bảng
+94 - Cấu hình đo kiểm đối với xuyên điều chế băng rộng
+<jsontable name="bang_97"> </jsontable>
+1) Kết nối SS tới
+đầu nối ăng ten của UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.4.1 đối
+với TE và mục A.3.2 đối với UE.
+2) Thiết lập các
+tham số cho tế bào theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu
+đường xuống ban đầu được thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo
+tham chiếu DL và UL được thiết lập theo bảng 7.5.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện
+truyền sóng được thiết lập theo B.0 của ETSI TS 138 521-1.
+6) Đảm bảo UE ở
+trạng thái RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity
+NR, Connected không giải phóng On, Test Mode On và Test Loop Function On tuân
+thủ như tại 4.5, TS 38.508-1.
+b. Thủ tục đo
+1) SS phát PDSCH
+qua PDCCH DCI định dạng 1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.8.2.4.1-1,
+ETSI TS 138 521-1. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+2) SS gửi thông
+tin lịch đường lên cho mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1
+cho C_RNTI để sắp xếp cho UL RMC theo bảng 7.8.2.4.1-1, ETSI TS 138 521-1. Do
+UE không có dữ liệu tải và không có dữ liệu vòng lặp để gửi nên UE phát các bit
+đệm MAC đường lên trên UL RMC.
+3) Đặt giá trị
+tín hiệu đường xuống theo bảng 7.8.2.5-1, ETSI TS 138 521-1. Gửi các lệnh điều
+khiển công suất đường lên tới UE (nên sử dụng bước nhỏ hơn hoặc bằng 1 dB) để đảm
+bảo công suất ra của UE trong khoảng - PW ± PW dB ở mức ngưỡng theo bảng 7.8.2.5-1.
+PW là cửa sổ công suất quy định tại bảng 7.8.2-3, ETSI TS 183 521-1, đối với tần
+số sóng mang f và băng thông kênh BW.
+4) Đặt giá trị mức
+tín hiệu nhiễu theo bảng 7.8.2.5-1, ETSI TS 138 521-1 và tần số dưới tín hiệu
+mong muốn.
+5) Đo thông lượng
+trung bình trong một khoảng thời gian đủ để đạt được tính toán thống kê theo phụ
+lục G.2, ETSI TS 138 521-1.
+6) Lặp lại bước
+3 tới 5, sử dụng tần số tín hiệu nhiễu cao hơn tín hiệu mong muốn trong bước 4.
+3.3.2.6. Phát
+xạ giả
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm
+ban đầu bao gồm các điều kiện môi trường, các tần số đo kiểm, các băng thông đo
+kiểm và khoảng cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu
+hình này phải được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp băng
+thông kênh và khoảng cách sóng mang con, chi tiết tại Bảng 95. Các kênh đo tham
+chiếu uplink và downlink (Reference Measurement Channels - RMCs) được quy định
+tại các phụ lục A.2 và A.3 của ETSI TS 138 521-1. Chi tiết OCNG patterns quy định
+tại phụ lục A.5, ETSI TS 138 521-1.
+Các cấu hình của
+PDSCH và PDCCH tham khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng
+95 - Cấu hình đo kiểm đối với phát xạ giả máy thu
+<jsontable name="bang_98"> </jsontable>
+1) Kết nối SS tới
+đầu nối ăng ten của UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.5 đối
+với TE và mục A.3.2 đối với UE.
+2) Thiết lập các
+tham số cho tế bào theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu
+đường xuống ban đầu được thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường
+lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo
+tham chiếu DL và UL được thiết lập theo bảng 7.9.4.1-1, ETSI TS 138 521-1.
+5) Các điều kiện
+truyền sóng được thiết lập theo B.0 của ETSI TS 138 521-1.
+6) Đảm bảo UE ở
+trạng thái RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity
+NR, Connected không giải phóng On, Test Mode On và Test Loop Function On tuân
+thủ như 4.5, TS 38.508-1. 
+b) Thủ tục đo
+1) Sử dụng máy phân tích phổ (hoặc thiết
+bị tương đương) quét toàn độ dải tần và đo công suất trung bình của phát xạ giả
+2) Lặp lại bước 1 đối
+với tất cả ăng ten Rx của UE.
+3.4. Phương
+pháp đo đối với UE hoạt động trên dải tần FR2
+3.4.1. Yêu cầu
+đối với máy phát
+3.4.1.1. Công
+suất đầu ra cực đại 
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải được
+áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng thông kênh đo kiểm
+và khoảng cách sóng mang con, chi tiết Bảng 96. Các kênh đo tham chiếu uplink
+(Reference Measurement Channels - RMCs) được quy định tại phụ lục A.2. ETSI TS
+138 521-2.
+Các cấu hình của
+PDSCH và PDCCH tham khảo phụ lục C.2, ETSI TS 138 521-2.
+Bảng 96 - Cấu hình đo
+công suất ra cực đại
+của máy phát
+
+<jsontable name="bang_99"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của UE
+như chỉ dẫn tại Phụ
+lục A, TS 38.508-1,
+hình A.3.3.1.1 đối với TE và A.3.4.1.1 đối với UE.
+2) Thiết lập các tham số cho tế bào theo 4.4.3,
+TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.2, ETSI TS 138 521-2 và 5.2.1.1.1 của TS 38.508-1;
+các tín hiệu đường lên theo G.0, G.1, G.3.0 của ETSITS 138 521-2.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.2.1.1.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho mỗi
+quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 6.2.1.1.1.4.1-1 của ETSI TS 138 521-2. Do UE không có tải và
+không có dữ liệu vòng lặp để gửi nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+Các bản tin cấu hình phù hợp điều chế uplink trong 6.2.1.1.4.3, ETSl TS 138
+521-2.
+2) Gửi liên tục tại đường
+lên các lệnh điều khiển công suất "tăng" trong tất cả thông
+tin lịch đường lên đến UE; cho phép ít nhất 200 ms bắt đầu từ lệnh TPC đầu tiên để UE đạt được
+mức PUMAX.
+3) Đặt UE ở hướng với đỉnh Tx beam với
+quét 3D EIRP như mô tả
+tại phụ lục K.1.1, ETSI TS 138
+521-2. Thời gian đo ít nhất
+BEAM_SELECT_WAIT_TIME (Chú thích 1) để quá trình lựa chọn búp sóng UE Tx
+hoàn tất.
+4) SS kích hoạt chức năng khóa búp sóng UE
+(UBF - UE Beamlock Function) thông qua thực hiện thủ tục như tại 4.9.2. TS 38.508-1,
+chỉ sử dụng điều kiện Tx.
+5) Đo công suất UE EIRP tại hướng đỉnh búp sóng
+trong băng thông kênh của chế độ truy cập vô tuyến phù hợp với cấu hình đo kiểm, mà phải thỏa
+mãn ít nhất các yêu cầu tại từ bảng 6.2 1.1.5-1 tới 6.2 1.1.5-4 của ETSI TS 138
+521-2. Đo kiểm EIRP theo phụ lục K.1.3, ETSI TS 138 521-2. Thời gian đo là một của một
+khung con uplink. Tính giá trị EIRP trong cả 2 loại phân cực Theta và Phi.
+6) Đo TRP của tín hiệu phát trên kênh
+5G được gán sử dụng bộ lọc chữ nhật với các băng thông tại bảng 6.5.2.3.5-1, ETSI TS
+138 521-2. Công suất bức xạ tổng
+cộng đo được tuân theo thủ tục đo TRP quy định tại phụ lục K.1.7, ETSI TS 138
+521-2 và lưới đo quy định
+tại phụ lục M.4, ETSI TS 138 521-2. Tính giá trị EIRP trong cả 2 loại phân cực
+Theta và Phi.
+7) SS tắt chức năng UBF theo hướng dẫn
+tại 4.9.3, TS 38.508-1.
+CHÚ THÍCH 1: Giá trị mặc định
+BEAM_SELECT_WAIT_TIME quy định tại mục K.1.1, ETSI TS 138 521-2.
+3.4.1.2. Công suất đầu ra cực tiểu
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G; Tất cả các cấu
+hình này phải được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng
+thông kênh đo kiểm và khoảng cách sóng mang con, chi tiết tại Bảng 97.
+Các kênh đo tham chiếu uplink (Reference Measurement Channels - RMCs) được quy
+định tại phụ lục A.2, ETSI TS 138 521-2.
+Các cấu hình của PDSCH
+và PDCCH tham khảo phụ lục C.2,
+ETSI TS 138 521-2. 
+Bảng 97 - Cấu hình đo
+công suất ra cực tiểu của máy phát
+<jsontable name="bang_100"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ
+lục A. TS 38.508-1, hình A.3.3.1.1 đối với TE và A.3.4.1.1 đối
+với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3. TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.0, ETSl TS
+138 521-2; các tín hiệu
+đường lên theo G.0, G.1, G.3.0
+của ETSI TS 138 521-2.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.3.1.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) Đặt UE ở hướng với đỉnh Tx beam với
+quét 3D EIRP như mô tả tại phụ lục K.1.1, ETSI TS 138 521-2.
+2) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 6.3.1.4.1-1 của ETSI TS 138 521-2. Do UE không có tải và không có dữ
+liệu vòng lặp để gửi nên UE gửi
+các bit đệm MAC đường lên trên UL RMC.
+3) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến
+UE; cho phép ít nhất 200 ms bắt
+đầu từ lệnh TPC đầu tiên để UE đạt được mức PUMAX.
+4) SS kích hoạt chức năng khóa búp sóng UE
+(UBF - UE Beamlock Function) thông qua thực hiện thủ tục như tại 4.9.2, TS 38.508-1,
+chỉ sử dụng điều kiện Tx.
+5) Đo công suất UE EIRP tại
+hướng đỉnh búp sóng
+trong băng thông kênh
+được quy định tại bảng 6.3.1.5-1 và 6.3.1.5-2 của ETSI TS 138 521-2. Đo kiểm
+EIRP theo phụ lục K, ETSI TS 138 521-2. Thời gian đo là một của một khung con uplink. Tính giá trị EIRP trong cả 2
+loại phân cực Theta và Phi. Không
+thực hiện đo kiểm đối với slot TDD có
+chu kỳ thời gian ngắn.
+6) SS tắt chức năng UBF theo hướng dẫn
+tại 4.9.3, TS 38.508-1.
+3.4.1.3. Phát xạ phổ đầu ra
+3.4.1.3.1. Băng thông chiếm dụng 
+a) Điều kiện ban đầu:
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải
+được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng thông kênh đo
+kiểm và khoảng cách sống mang con,
+chi tiết trong bảng dưới. Các kênh đo
+tham chiếu uplink (Reference Measurement Channels - RMCs) được quy định tại phụ
+lục A.2, ETSI TS 138 521-2.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2,
+ETSI TS 138 521-2.
+Bảng 98 - Cấu hình đo băng
+thông chiếm dụng
+<jsontable name="bang_101"> </jsontable>
+1) Kết nối SS tới đầu nối
+ăng ten của UE như chỉ dẫn tại Phụ
+lục A, TS 38.508-1, hình A.3.1.2.1 đối với TE và A.3.4.1.1 đối với UE.
+2) Thiết lập các tham số cho tế bào như tại 4.4.3
+TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.1, ETSI TS
+138 521-2; các tín hiệu đường lên theo
+G.0, G.1, G.3.1 của
+ETSI TS 138 521-2.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.1.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) Đặt UE ở hướng với đỉnh Tx beam với
+quét 3D EIRP như mô tả tại phụ lục K, ETSI TS 138 521-2.
+2) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ
+thông qua PDCCH DCI định
+dạng 0_1 cho C_RNTI để sắp xếp cho UL RMC theo bảng 6.5.1.4.1-1 của ETSI TS 138
+521-2. Do UE không có tải và không có dữ liệu vòng lặp để gửi nên UE gửi các bit đệm MAC đường lên
+trên UL RMC.
+3) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch
+đường lên đến UE; cho phép ít nhất 200 ms để UE đạt được mức PUMAX.
+4) Đo phân bố phổ công suất trong 2 lần hoặc nhiều
+hơn so với yêu cầu đối với thông số kỹ thuật Băng thông chiếm dụng trên tần số
+sóng mang hiện tại. Đặc tính của bộ lọc phải xấp xỉ hàm Gaussian (bộ
+lọc máy phân tích phổ). Thời gian
+đo ít nhất 1 ms trên các khe uplink. Tính giá trị EIRP trong cả 2 loại phân cực
+Theta và Phi.
+5) Tính tổng công suất EIRP trong cả 2
+loại phân cực Theta và Phi trong tất cả các dải tần đo được
+trong bước 4 và lưu
+giá trị là “tổng EIRP”. Đo
+kiểm EIRP theo phụ lục K,
+ETSI TS 138 521-2.
+6) Xác định cửa sổ đo với tâm được điều
+chỉnh trên tâm của kênh mà tổng công suất
+đo được là 99% của là “tổng EIRP".
+7) Băng thông chiếm dụng là độ rộng của
+cửa sổ trong bước 6.
+3.4.1.3.2. Phát xạ ngoài băng
+3.4.1.3.2.1. Mặt nạ phát xạ phổ
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm các
+điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng cách sóng mang
+con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải được áp dụng cho
+đo kiểm các tham số đối với mỗi tổ hợp của băng thông kênh đo kiểm và khoảng
+cách sóng mang con, chi tiết tại Bảng 99. Các kênh đo tham chiếu uplink
+(Reference Measurement Channels - RMCs) được quy định tại phụ lục A.2, ETSI TS
+138 521-2.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-2.
+Bảng 99 - Cấu hình đo mặt
+nạ phát xạ phổ
+<jsontable name="bang_102"> </jsontable>
+Kết nối SS tới đầu nối ăng ten của UE
+như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.2.1 đối với TE và A.3.4.1.1
+đối với UE.
+1) Thiết lập các tham số cho tế bào theo 4.4.3,
+TS 38.508-1.
+2) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.1, ETSI TS
+138 521-2; các tín hiệu đường lên theo G.0, G.1, G.3.1 của ETSI TS 138 521-2.
+3) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.2.1.4.1-1, ETSI TS 138 521-2.
+4) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS 138 521-2.
+5) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) Đặt UE ở hướng với đỉnh
+Tx beam với quét 3D EIRP như mô tả tại phụ lục K, ETSI TS 138 521-2.
+2) SS gửi thông tin lịch đường lên cho
+mỗi quá trình
+UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 6.5.2.1.4.2-1 của ETSI TS 138 521-2. Do UE không có tải và
+không có dữ liệu vòng lặp để gửi nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+3) Đo công suất UE EIRP tại hướng đỉnh búp sóng
+Tx trong băng thông kênh của chế độ truy cập vô tuyến tuân theo cấu hình đo kiểm
+mà phù hợp với các yêu cầu mô tả tại bảng
+6.2.1.1.5-3, ETSI TS 138 521-2, đối với yêu cầu giá trị đỉnh tối
+thiểu EIRP. Đo kiểm
+EIRP theo phụ lục K, ETSI TS 138 521-2. Thời gian đó là ít nhất là 1
+ms trên uplink slot hoạt động liên tục. Tính giá trị EIRP trong cả 2 loại
+phân cực Theta và Phi.
+4) Đo công suất của tín hiệu phát TRP
+sử dụng bộ lọc có băng thông
+tuân thủ theo bảng 6.5.2.1.1.5-1,
+ETSI TS 138 521-2. Các tần số trung tâm của bộ lọc
+phải chuyển qua các bước
+liên tục trong cùng một bảng. Công suất TRP đo được phải được ghi cho mỗi bước.
+Trong quá trình đo phải thu được được các TS tích cực. Công suất phát xạ tổng cộng đo được
+phù hợp với thủ tục đo TRP quy định tại phụ lục K, ETSI TS 138 521-2. Lưới đo
+sử dụng đo TRP quy định tại mục M, ETSl TS 138 521-2. TRP được tính trong cả 2
+loại phân cực Theta và Phi.
+CHÚ THÍCH: Khi chuyển sang dạng sóng DFT-s-OFDM, như quy định
+tại bảng 6.5.2.1.4 1-1, ETSI TS 138 521-2
+thì gửi bản tin
+NR RRCReconfiguration
+(theo TS 38.508-1 mục 4.6.3 bảng 4.6.3-118 PUSCH- Config với điều kiện
+TRANSFORM_PRECODER_ENABLED).
+3.4.1.3.2.2. Tỷ số công suất dò
+kênh lân cận 
+a) Điều kiện ban đầu:
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường,
+các tần số đo kiểm, các băng thông đo kiểm và khoảng cách sóng mang con trên băng tần hoạt động
+5G. Tất cả các cấu hình này phải
+được áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng thông kênh
+đo kiểm và khoảng
+cách sóng mang con, chi tiết tại
+Bảng 100. Các
+kênh đo tham chiếu uplink (Reference Measurement Channels - RMCs) được quy định
+tại phụ lục A.2, ETSI TS 138 521-2.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-2.
+Bảng 100 - Cấu hình đo tỷ
+số công suất dò kênh lân cận
+<jsontable name="bang_103"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.2.1 đối với TE và A.3.4.1.1 đối
+với UE.
+2) Thiết lập các tham số cho tế bào theo 4.4.3,
+TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.1, ETSl TS
+138 521-2; các tín hiệu đường lên theo G.0, G.1, G.3.1 của ETSI TS 138 521-2
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.2.3.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5.
+TS 38.508-1. 
+b) Thủ tục đo
+1) Đặt UE ở hướng với đỉnh
+Tx beam với quét 3D EIRP như mô tả tại phụ lục K, ETSI TS 138 521-2.
+2) SS gửi thông tin lịch đường lên cho mỗi quá
+trình UL HARQ thông
+qua PDCCH DCI định dạng
+0_1 cho C_RNTI để sắp xếp cho UL RMC
+theo bảng 6.5.2.3.1.4.1-1 của ETSI TS 138 521-2. Do UE không có tải và không có
+dữ liệu vòng lặp để gửi nên UE gửi các bit đệm
+MAC đường lên trên UL RMC.
+3) Gửi liên tục tại đường lên các lệnh điều
+khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến UE; cho
+phép ít nhất 200 ms để
+UE đạt được mức PUMAX.
+4) Đo công suất của tín hiệu phát TRP
+trên kênh 5G được cấp phát sử dụng bộ lọc chữ nhật có các băng thông tuân thủ theo bảng 6.5.2.3.5-1,
+ETSI TS 138 521-2. Công suất phát xạ tổng cộng đo được phù hợp với thủ tục đo
+TRP quy định tại phụ lục K,
+ETSI TS 138 521-2. Lưới đo sử dụng
+đo TRP quy định tại mục M,
+ETSI TS 138 521-2. TRP được tính trong cả 2 loại phân cực Theta và Phi.
+5) Đo công suất TRP trên kênh lân cận
+5G đầu tiên trên cả biên trên và
+biên dưới của kênh 5G được cấp phát, sử dụng bộ lọc chữ nhật có các băng
+thông tuân thủ theo bảng 6.5.2.3.5-1, ETSI TS 138 521-2. Công suất phát xạ tổng
+cộng đo được phù hợp với thủ tục đo TRP quy định tại phụ lục K, ETSI TS 138
+521-2. Lưới đo sử dụng đo TRP quy định tại mục M, ETSI TS 138 521-2. TRP được tính trong cả 2 loại phân cực Theta
+và Phi.
+6) Tính toán tỷ số công suất
+giữa các giá trị đo được tại bước 4 và 5 lần lượt với 5G ACLR biên thấp và cao.
+CHÚ THÍCH: Khi chuyển sang dạng sóng
+DFT-s-OFDM, như
+quy định tại bảng 6.5.2.3.4.1-1, ETSI TS 138 521-2 thì gửi bản tin NR RRCReconfiguration (theo TS
+38.508-1 mục 4.6.3 bảng 4.6.3-118 PUSCH- Config với điều kiện TRANSFORM_PRECODER_ENABLED).
+3.4.1.3.3. Phát xạ giả
+3.4.1.3.3.1. Phát xạ giả máy phát 
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm tập
+cấu hình cần thiết đo kiểm UE và các bước đối
+với trạm gốc (SS-Subscriber Station) để đảm bảo chính xác phép đo.
+Bảng 101 - Cấu
+hình đo phát xạ giả máy phát
+<jsontable name="bang_104"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.3.1.1 đối với TE và A.3.4.1.1
+đối với UE.
+2) Thiết lập các tham số cho tế bào theo 4.4.3,
+TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.1, ETSI TS
+138 521-2; các tín hiệu đường
+lên theo G.0, G.1, G.3.1
+của ETSI TS 138 521-2
+4) Các kênh đo tham chiếu UL được thiết lập
+theo bảng 6.5.3.1.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected không
+giải phóng On, Test
+Mode On và Test Loop
+Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp cho
+UL RMC theo bảng 6.5.1.4.1-1 của ETSl TS 138 521-2. Do UE không có tải và không
+có dữ liệu vòng
+lặp để gửi nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến
+UE; cho phép ít nhất 200 ms để UE đạt được
+mức PUMAX.
+3) Đặt UE ở hướng với đỉnh
+Tx beam Inband với quét 3D EIRP như mô tả tại phụ lục K.1.1, ETSI TS 138 521-2.
+Thời gian đo ít nhất BEAM_SELECT_WAIT_TIME (Chú thích 4) để
+quá trình lựa chọn búp sóng UE Tx hoàn tất.
+4) SS kích hoạt chức năng khóa búp sóng UE
+(UBF - UE Beamlock Function) thông qua thực hiện thủ tục như mục 4.9.2, TS 38.508-1,
+chỉ sử dụng điều
+kiện Tx.
+5) Đo phát xạ giả máy phát theo các bước
+dưới đây:
+a) Thực hiện phép đo khởi tạo (coarse)
+để xác định các
+tần số phát xạ giả và lức công suất tương ứng tuân thủ theo thủ tục trong phụ lục
+L, lưới đo TRP quy định theo bảng I-3 phụ lục I, ETSI TS 138 521-2.
+Thực hiện toàn bộ phép đo ở cả 2 phân cực ngang và phân cực dọc trên dải tần và băng thông đo
+quy định tại bảng 6.5.3.1.3-2,
+ETSI TS 138 521-2. Tùy chọn, khi SNR (tỷ số nhiễu nền của thiết bị) đảm bảo ở 10dB thì có thể sử dụng
+băng thông đo lớn hơn (có thể dao
+động - non-constant) so với băng thông đo quy định trong bảng 6.5.3.1.3-2, ETSI
+TS 138 521-2. Ghi nhận thời gian đo (trên TS active). Đối với mỗi tần số phát xạ
+giả xác nhận ở phép đo khởi tại TRP mà nhỏ hơn độ lệch (dB) của giới hạn TRP quy định tại
+bảng 6.5.3.1.3-2,
+ETSI TS 138 521-2
+thì tiếp tục đo TRP fine ở bước b).
+Giá trị lệch là độ không đảm bảo đo
+TRP ở mức tin cậy
+95% bao gồm cả ảnh hưởng thành phần không
+đảm bảo đo của lưới khởi tạo TRP
+(coarse TRP grids) coarse TRP grids khác nhau và các giá trị lệch khác nhau có
+thể sử dụng đối với tần số khác nhau. Các giá trị này phải được ghi nhận trong
+báo cáo đo kiểm.
+b) Phép đo fine TRP tuân thủ theo phụ
+lục L, ETSI TS 138 521-2 sử dụng lưới đo fine TRP quy định trong bảng I-3 phụ lục
+I, ETSI TS 138 521-2 đối với mỗi tần số phát xạ giả phát hiện trong bước a). Sử
+dụng băng thông đo tương ứng trong bảng 6.5.3.1.3-2, ETSI TS 138 521-2.
+6) SS tắt chức năng UBF theo hướng dẫn
+tại mục 4.9.3, TS 38.508-1.
+CHÚ THÍCH 1: Dải tần quy định tại bảng
+6.5.3.1.3-2, ETSI TS 138 521-2, có thể chia thành các dải nhỏ. Đối với dải tần
+có thể sử dụng hệ thống đo kiểm (ăng ten, buồng đo) khác nhau.
+CHÚ THÍCH 2: Khi chuyển sang dạng sóng
+CP-OFDM, như quy định tại bảng 6.5.3.1.4.1-1, ETSI TS 138 521-2 thì gửi bản tin
+NR RRCReconfiguration (theo mục TS 38.508-1 mục 4.6.3
+bảng 4.5.3-118
+PUSCH- Config với điều kiện CP- OFDM
+CHÚ THÍCH 3: Với phép đo coarse TRP,
+lưới đo và giá trị lệch (bù) tương ứng tham chiếu bước 5 (a) ở trên. Đối với một
+số lưới đo tham khảo mục B18, TR 38.903.
+CHÚ THÍCH 4: Giá trị mặc định của
+BEAM_SELECT_WAIT_TIME quy định tại mục K.1.1, ETSI TS 133 521-2.
+3.4.1.3.3.2. Phát xạ giả đối với UE đồng
+kết hợp
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm tập
+cấu hình cần thiết đo kiểm UE và các bước đối với trạm gốc (SS-Subscriber
+Station) để đảm bảo chính xác phép đo.
+Bảng 102 - Cấu
+hình đo phát xạ giả UE đồng kết hợp
+<jsontable name="bang_105"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.3.1.1 đối với TE và mục A.3.4.1.1
+đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.1, ETSI TS 138 521-2; các tín hiệu đường
+lên theo G.0, G.1, G.3.1
+của ETSI TS 138 521-2.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 6.5.3.2.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS 138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung Connectivity NR, tuân thủ nhủ tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng
+0_1 cho C_RNTI để sắp xếp cho UL RMC theo bảng 6.5.1.4.1-1 của ETSI TS 138
+521-2. Do UE không có tải và không có dữ liệu vòng lặp để gửi nên UE gửi các
+bit đệm MAC đường lên trên UL RMC.
+2) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến
+UE; cho phép ít nhất 200 ms để UE đạt được mức PUMAX.
+3) Đặt UE ở hướng với đỉnh Tx beam
+Inband với quét 3D EIRP như mô tả tại phụ lục K.1.1, ETSI TS 138 521-2. Thời
+gian đo ít nhất BEAM_SELECT_WAIT_TIME (Chú thích 3) để quá trình lựa chọn búp
+sóng UE Tx hoàn tất.
+4) SS kích hoạt chức năng khóa búp
+sóng UE (UBF - UE Beamlock Function) thông qua thực hiện thủ tục như mục 4.9.2,
+TS 38.508-1, chỉ sử dụng điều kiện Tx.
+5) Đo phát xạ giả máy phát theo các bước
+dưới đây:
+c) Thực hiện phép đo khởi tạo (coarse)
+để xác định các tần số phát xạ giả và lức công suất tương ứng tuân thủ theo thủ
+tục trong phụ lục L, lưới đo TRP quy định theo bảng I-3 phụ lục I, ETSI TS 138
+521-2. Thực hiện toàn bộ phép đo ở cả 2 phân cực ngang và phân cực dọc trên dải
+tần và băng thông đo quy định tại bảng 6.5.3.1.3-2, ETSI TS 138 521-2. Tùy chọn,
+khi SNR (tỷ số nhiễu nền của thiết bị) đảm bảo ở 10dB thì có thể sử dụng băng
+thông đo lớn hơn (có thể dao động - non-constant) so với bảng thông đo quy định
+trong bảng 6.5.3.1.3-2, ETSI TS 138 521-2. Ghi nhận thời gian đo (trên TS
+active). Đối với mỗi tần số phát xạ giả xác nhận ở phép đo khởi tại TRP mà nhỏ
+hơn độ lệch (dB) của giới hạn TRP quy định tại bảng 6.5.3.1.3-2, ETSI TS 138
+521-2 thì tiếp tục đo TRP fine ở bước b).
+Giá trị lệch là độ không đảm bảo đo
+TRP ở mức tin cậy 95% bao gồm cả ảnh hưởng thành phần không đảm bảo đo của lưới
+khởi tạo TRP (coarse TRP grids), coarse TRP grids khác nhau và các giá trị lệch
+khác nhau có thể sử dụng đối với tần số khác nhau. Các giá trị này phải được
+ghi nhận trong báo cáo đo kiểm.
+d) Phép đo fine TRP tuân thủ theo phụ
+lục L, ETSI TS 138 521-2 sử dụng lưới đo fine TRP quy định trong bảng I-3 phụ lục
+I, ETSI TS 138 521-2 đối với mỗi tần số phát xạ giả phát hiện trong bước a). Sử
+dụng băng thông đo tương ứng trong bảng 6.5.3.1.3-2, ETSI TS 138 521-2.
+6) SS tắt chức năng UBF theo hướng dẫn
+tại 4.9.3. TS 38.508-1.
+CHÚ THÍCH 1: Dải tần quy định tại bảng
+6.5.3.1.3-2. ETSI TS 138 521-2, có thể chia thành các dải nhỏ. Đối với dải tần
+có thể sử dụng hệ thống đo kiểm (ăng ten, buồng đo) khác nhau.
+CHÚ THÍCH 2: Với phép đo coarse TRP,
+lưới đo và giá trị lệch (bù) tương ứng tham chiếu bước 5 (a) ở trên. Đối với một
+số lưới đo tham khảo mục B18, TR 38.903.
+CHÚ THÍCH 3: Giá trị mặc định của
+BEAM_SELECT_WAIT_TIME quy định tại mục K.1.1, ETSI TS 138 521-2.
+3.4.2. Yêu cầu
+đối với máy thu
+3.4.2.1. Độ nhạy tham chiếu
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải được
+áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp của băng thông kênh đo kiểm
+và khoảng cách sóng mang con; chi tiết tại Bảng 103. Các kênh đo tham chiếu
+uplink (Reference Measurement Channels - RMCs) được quy định tại phụ lục A.2,
+ETSI TS 138 521-2.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-2.
+Bảng 103 - Cấu
+hình đo độ nhạy tham chiếu
+<jsontable name="bang_106"> </jsontable>
+Bảng 104 - Cấu
+hình đường xuống cho mỗi vị trí RB
+<jsontable name="bang_107"> </jsontable>
+Bảng 105 - Cấu
+hình đường lên đối với độ nhạy tham chiếu, LCRB@ RBstart
+format
+<jsontable name="bang_108"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1. hình A.3.3.1.1 đối với TE và mục A.3.4.1.1
+đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo phụ lục C.0, C.1 và C.3.1 của ETSI TS 138 521-2; các tín hiệu đường
+lên theo G.0, G.1, G.3.1 của ETSI TS 138 521-2.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo các bảng 7.3.2.4.1-1, 7.3.2.4.1-2, và 7.3.2.4.1-3 của ETSI TS 138
+521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS 138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) SS phát PDSCH thông qua PDCCH DCI định
+dạng 1_1 cho C_RNTI để phá: DL RMC theo bảng 7.3.2.4.1-1, ETSI TS 138 521-2. SS
+gửi các bít đệm MAC đường xuống trên DL RMC
+2) SS gửi thông tin lịch trình đường
+lên cho mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp
+xếp cho UL RMC theo bảng 7.3.2.4.1-1 của ETSI TS 138 521-2. Do UE không có tải
+để gửi nên UE gửi các bit đệm MAC đường lên trên UL RMC.
+3) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến
+UE; cho phép ít nhất 200 ms để UE đạt được mức PUMAX.
+4) Đặt UE ở hướng với đỉnh Rx beam với
+quét 3D EIS như mô tả tại phụ lục K.1.2, ETSI TS 138
+521-2. Thời gian đo ít nhất BEAM_SELECT_WAIT_TIME (Chú thích 1) để quá trình lựa
+chọn búp sóng UE Rx hoàn tất.
+5) Thực hiện thủ tục EIS như mô tả tại
+phụ lục K.1.4, ETSI TS 138 521-2, để tính “averaged EIS” thông qua việc
+thay đổi mức công suất của tín hiệu mong muốn với bước nhẩy là 0.2dB. Đối với mỗi
+bước công suất, đo thông lượng trung bình trong khoảng thời gian đủ đặc tính thống
+kê theo phụ lục H.2, ETSI TS 138 521-2.
+6) So sánh giá trị (dB) của giá trị
+“averaged EIS” tương ứng hướng đỉnh búp sóng Rx trong bước 5 với giá trị quy định
+tại bảng 7.3.2.5-1, ETSI TS 138 521-2. Nếu giá trị EIS thấp hơn hoặc bằng thì
+UE đạt yêu cầu. Ngược lại UE không đảm bảo yêu cầu đo kiểm
+CHÚ THÍCH 1: Giá trị mặc định
+BEAM_SELECT_WAIT_TIME quy định trong phụ lục K.1.1, ETSI TS 133
+521-2.
+3.4.2.2. Độ chọn lọc kênh lân cận
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần 5G. Tất cả các cấu hình này phải được áp dụng
+cho đo kiểm các tham số đối với mỗi tổ hợp băng thông kênh và khoảng cách sóng
+mang con, chi tiết trong bảng dưới. Các kênh đo tham chiếu uplink và downlink
+(Reference Measurement Channels - RMCs) được quy định tại phụ lục A, ETSI TS
+138 521-2. Chi tiết OCNG patterns quy định tại phụ lục A, ETSI TS 138 521-2.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-2.
+Bảng 106 - Cấu
+hình đo kiểm độ chọn lọc kênh lân cận
+<jsontable name="bang_109"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình A.3.1.4.1 đối với TE và mục A.3.4
+đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2, C3.1 và
+các tín hiệu đường lên theo G.0, G.1, G.2, G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu UL được thiết
+lập theo bảng 7.5.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS
+138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR. Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5, TS 38.508-1.
+b) Thủ tục đo
+1) Đặt UE ở hướng với đỉnh Rx beam tìm được như mô
+tả tại phụ lục K, ETSI TS 138 521-2.
+2) SS phát PDSCH qua PDCCH DCI định dạng
+1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.5.4.1-1, ETSI TS 138
+521-2. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+3) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp
+cho UL RMC theo bảng 7.5.4.1-1. ETSI TS 138 521-2. Do UE không có dữ liệu tải để
+gửi nên UE phát các bit đệm MAC đường lên trên UL RMC.
+4) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến
+UE; cho phép ít nhất 200 ms để UE đạt được mức PUMAX.
+5) Thực hiện thủ tục đo đặc tính chặn
+như trong phụ lục K.1.8 sử dụng mức tín hiệu Downlink và mức tín hiệu nhiễu
+như quy định tại bảng 7.5.5-2 (trường hợp 1), ETSI TS 138 521-2. Đặc tính tín hiệu
+nhiễu được điều chế như quy định tại mục D, ETSI TS 138 521-2, với tần
+số thấp hơn tín hiệu mong muốn.
+6) Lặp lại bước 5 sử dụng tần số tín
+hiệu nhiễu lớn hơn tín hiệu mong muốn trong trường hợp 1.
+7) Thực hiện thủ tục đo đặc tính chặn
+như trong phụ lục K.1.8 sử dụng mức tín hiệu Downlink và mức tín hiệu nhiễu như
+quy định tại bảng 7.5.5-3 (trường hợp 2), ETSI TS 138 521-2. Đặc tính tín hiệu
+nhiễu được điều chế như quy định tại mục D, ETSI TS 138 521-2, với tần số thấp
+hơn tín hiệu mong muốn. Đo thông lượng trung bình với thời gian đảm bảo tính thống
+kê theo phụ lục H.2. ETSI TS 138 521-2.
+8) Lặp lại bước 7 sử dụng tần số tín
+hiệu nhiễu lớn hơn tín hiệu mong muốn trong trường hợp 2.
+9) Lặp lại áp dụng các tổ hợp băng tần
+hoạt động và các băng
+thông kênh trong cả trường hợp 1 và trường hợp 2.
+3.4.2.3. Đặc tính chặn
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần 5G. Tất cả các cấu hình này phải được áp dụng
+cho đo kiểm các tham số đối với mỗi tổ hợp băng thông kênh và khoảng cách sóng
+mang con, chi tiết trong bảng dưới. Các kênh đo tham chiếu uplink (Reference
+Measurement Channels - RMCs) được quy định tại các phụ lục A.2 và A.3 của ETSI
+TS 138 521-2. Chi tiết OCNG patterns quy định tại phụ lục A.5, ETSI TS
+138 521-2.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-2.
+Bảng 107 - Cấu
+hình đo kiểm đặc tính chặn
+<jsontable name="bang_110"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-1, hình 3.1.4.1 đối với TE và mục A.3.4 đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-1.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường lên theo G.0, G.1, G.2,
+G.3.1 của ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu DL và UL được
+thiết lập theo bảng 7.6.2.4.1-1. ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS 138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) Đặt UE ở hướng với đỉnh Rx beam tìm
+được như mô tả tại phụ lục K, ETSI TS 138 521-2.
+2) SS phát PDSCH qua PDCCH DCI định dạng
+1_1 đối với C_RNTI để phát DL RMC quy định tại bảng 7.6.2.4.1-1, ETSI TS 138
+521-2. SS gửi các bit đệm MAC đường xuống trên DL RMC.
+3) SS gửi thông tin lịch đường lên cho
+mỗi quá trình UL HARQ thông qua PDCCH DCI định dạng 0_1 cho C_RNTI để sắp xếp
+cho UL RMC theo bảng 7.6.2.4.1-1, ETSI TS 138 521-2. Do UE không có dữ liệu tải
+và không có dữ liệu vòng lặp để gửi nên UE phát các bit đệm MAC đường lên trên
+UL RMC.
+4) Gửi liên tục tại đường lên các lệnh
+điều khiển công suất "tăng" trong tất cả thông tin lịch đường lên đến
+UE; cho phép ít nhất 200 ms để UE đạt được mức PUMAX.
+5) Thực hiện thủ tục đo đặc tính chặn
+như trong phụ lục K.1.8 sử dụng mức tín hiệu Downlink và mức tín hiệu nhiễu như
+quy định tại bảng 7.6.2.5-1, ETSI TS 138 521-2. Đặc tính tín hiệu nhiễu được điều
+chế như quy định tại mục D, ETSI TS 138 521-2. Đo thông lượng trung
+bình với thời gian đảm bảo tính thống kê theo phụ lục H.2, ETSI TS 138 521-2.
+6) Lặp lại các bước trên sử dụng các
+tín hiệu nhiễu quy định tại bảng 7.6.2.5-1, ETSI TS 138 521-2.
+CHÚ THÍCH: Giá trị mặc định
+BEAM_SELECT_WAIT_TIME quy định tại mục K.1.1, ETSI TS 138 521-2.
+3.4.2.4. Phát xạ giả
+a) Điều kiện ban đầu
+Các cấu hình đo kiểm ban đầu bao gồm
+các điều kiện môi trường, các tần số đo kiểm, các băng thông đo kiểm và khoảng
+cách sóng mang con trên băng tần hoạt động 5G. Tất cả các cấu hình này phải được
+áp dụng cho đo kiểm các tham số đối với mỗi tổ hợp băng thông kênh và khoảng
+cách sóng mang con, chi tiết tại Bảng 95. Các kênh đo tham chiếu uplink và
+downlink (Reference Measurement Channels - RMCs) được quy định tại các phụ lục
+A.2 và A.3 của ETSI TS 138 521-1. Chi tiết OCNG patterns quy định tại phụ lục A.5,
+ETSI TS 138 521-1.
+Các cấu hình của PDSCH và PDCCH tham
+khảo phụ lục C.2, ETSI TS 138 521-1.
+Bảng 108 - Cấu
+hình đo kiểm đối với phát xạ giả máy thu
+<jsontable name="bang_111"> </jsontable>
+1) Kết nối SS tới đầu nối ăng ten của
+UE như chỉ dẫn tại Phụ lục A, TS 38.508-2, hình A.3.1.5 đối với TE và mục A.3.2
+đối với UE.
+2) Thiết lập các tham số cho tế bào
+theo 4.4.3, TS 38.508-2.
+3) Các tín hiệu đường xuống ban đầu được
+thiết lập theo C.0, C.1, C.2, C3.1 và các tín hiệu đường lên theo G.0, G.1, G.2, G.3.1 của
+ETSI TS 138 521-1.
+4) Các kênh đo tham chiếu DL và UL được
+thiết lập theo bảng 7.9.4.1-1, ETSI TS 138 521-2.
+5) Các điều kiện truyền sóng được thiết
+lập theo B.0 của ETSI TS 138 521-2.
+6) Đảm bảo UE ở trạng thái
+RRC_CONNECTED với các tham số thủ tục chung như sau: Connectivity NR, Connected
+không giải phóng On, Test Mode On và Test Loop Function On tuân thủ như tại 4.5,
+TS 38.508-1.
+b) Thủ tục đo
+1) Chọn một trong ba hướng của lựa chọn
+mặt phẳng (1,2 hoặc 3) từ bảng J.2-1 đến bảng J.2-3 để gắn mẫu thử bên trong QZ
+2) Nếu áp dụng việc tìm lại vị trí, đặt
+mẫu thử vào vị trí định hướng 1 nếu góc cực đại của chùm tia đỉnh nằm trong khoảng
+0° ≤ 0 ≤ 90° đối với lựa chọn hướng tại bước 1; đặt mẫu thử vào vị trí định hướng
+2 (hoặc lựa chọn 1 hoặc 2) nếu góc cực đại của chùm tia đỉnh nằm trong khoảng
+90° ≤ 0 ≤ 180° đối với vị trí định hướng 1 đối với lựa chọn hướng tại bước 1. Nếu
+không áp dụng việc tìm lại vị trí, thì đặt mẫu thử ở vị trí định hướng 1.
+3) Đặt mẫu thử tại hướng chùm tia đỉnh
+phát trong băng tìm được bằng cách quét giá trị bức xạ đẳng hướng tương đương 3
+chiều (3D EIRP) thực hiện theo phụ lục K1.1, sử dụng cấu hình đường lên theo mục
+6.2.1.1. Cho phép tối thiểu giá trị BEAM_SELECT_WAIT_TIME (chú thích 3) hoàn
+thành cho việc lựa chọn chùm tia
+phát của mẫu thử.
+4) Hệ thống mô phỏng kích hoạt tính
+năng khóa chùm tia của mẫu thử (UBF) bằng cách thực hiện quá trình như mô tả
+trong mục 4.9.2, 3GPP TS 38.508-1 với điều kiện chỉ sử dụng tín hiệu phát.
+5) Thực hiện đo phát xạ giả bức xạ
+theo từng bước phía dưới trừ trường hợp theo phụ lục K nếu áp dụng việc tìm lại
+vị trí. Bước a) là tùy chọn và chỉ áp dụng nếu tỉ số SNR ≥ 0 được đáp ứng (mức
+yêu cầu đo kiểm trong bảng 7.9.5-1 và bảng 7.9.5-2 trừ đi giá trị lệch và giá
+trị nhiễu nền của hệ thống đo kiểm).
+a) Thực hiện phép đo công suất bức xạ
+tổng cộng thô để xác định các tần số phát xạ giả và mức công suất tương ứng
+theo thủ tục tại phụ lục K, sử dụng lưới tham số lựa chọn cho phép đo công suất
+bức xạ tổng cộng thô theo bảng M.4.5-3
+tại phụ lục M, ETSI TS 138 521-2. Thực hiện phép đo theo cả phân cực ngang và
+phân cực dọc với tần số và băng thông đo kiểm tại bảng 7.9.5-2. Có thể áp dụng
+băng thông đo kiểm lớn hơn mức cố định cho tại bảng 7.9.5-1. Chu kỳ của phép đo
+sẽ bao quát được các khe thời gian hoạt động. Với mỗi tần số phát xạ giả tại
+phép đo công suất bức xạ tổng cộng thô được xác định bằng độ lệch nhỏ hơn giới
+hạn mức công suất bức xạ tổng cộng quy định tại bảng 7.9.5-2, tiếp theo thực hiện
+phép đo công suất bức xạ tổng cộng tính như tại bước b).
+Giá trị độ lệch là độ không đảm bảo đo
+của phép đo công suất bức xạ tổng cộng tại mức 95% công suất bao gồm mức ảnh hưởng
+của yếu tố độ không đảm bảo đo của lưới đo thô ngoại trừ ảnh hưởng của nhiễu. Sự
+khác nhau của lưới đo công suất bức xạ tổng cộng thô và giá trị độ lệch tương ứng
+đối với các tần số khác nhau. Giá trị của lưới đo công suất bức xạ tổng cộng và độ lệch phải
+được ghi lại trong báo cáo đo kiểm.
+Bảng 109 -
+Giá trị độ lệch thông thường đối với phép đo TRP thô
+<jsontable name="bang_112"> </jsontable>
+b) Thực hiện đo phép đo công suất bức xạ tổng cộng tính
+theo phụ lục K, ETSI TS 138 521-2, sử dụng sử dụng lưới tham số lựa chọn cho
+phép đo công suất bức xạ tổng cộng tính theo bảng M.4.5-3 tại phụ lục
+M, ETSI TS 138 521-2 theo từng tần số phát xạ giả xác định tại bước a). Băng
+thông đo kiểm áp dụng theo bảng 7.9.5-2.
+6) Hệ thống mô phỏng ngừng kích hoạt
+tính năng khóa chùm tia của
+mẫu thử (UBF) bằng cách thực hiện quá trình như mô tả trong mục 4.9.3, 3GPP TS
+38.508-2.
+CHÚ THÍCH 1: Dải tần xác định trong bảng
+có thể chia thành các dải tần nhỏ hơn. Mỗi dải tần tương ứng với một hệ thống
+đo kiểm khác nhau, ví dụ như ăng ten hoặc/và hộp đo cách ly được sử dụng. Để
+đáp ứng chỉ tiêu thì tất cả các dải tần phải đáp ứng yêu cầu.
+CHÚ THÍCH 2: Khi chuyển sang dạng sóng
+DFT-s-OFDM, được xác định tại Bảng 109, gửi một bản tin NR RRCRReconfiguration
+theo mục 4.6.3, 3GPP TS 38.508-1, bảng 4.6.3-118 PUSCH-Config với điều kiện
+TRANSFORM_PRECODER_ENABLED.
+CHÚ THÍCH 3: Giá trị mặc định
+BEAM_SELECT_WAIT_TIME quy định tại mục K.1.1. ETSI TS 138 521-2.
+CHÚ THÍCH 4: Nếu chùm tia đỉnh (trong
+bảng) thỏa mãn 0° ≤ θ ≤ 90°, thực hiện quét tổng công suất bức xạ theo nửa bán
+cầu thứ nhất (0° ≤ θ ≤ 90°) đối với mẫu thử ở vị trí định hướng 1 và thực hiện
+quét tổng công suất bức xạ theo nửa bán cầu thứ hai (90° ≤ θ ≤ 0°) đối với mẫu
+thử ở vị trí định hướng 2. Nếu chùm tia đỉnh (trong băng) thỏa mãn 90° ≤ θ ≤
+180°, thực hiện quét tổng công suất bức xạ theo nửa bán cầu thứ nhất (0° ≤ θ ≤
+90°) đối với mẫu thử ở vị trí định hướng 2 và thực hiện quét tổng công suất bức
+xạ theo nửa bán cầu thứ hai (90° ≤ θ ≤ 0°) đối với mẫu thử ở vị trí định hướng
+1. Mẫu thử phải được kích hoạt tính năng khóa chùm tia (UBF) và tìm lại vị trí
+trong quá trình thực hiện phép đo.
+4. QUY ĐỊNH VỀ
+QUẢN LÝ
+4.1. Thiết bị đầu cuối mạng thông tin
+di động 5G độc lập thuộc phạm vi điều chỉnh trong 1.1 phải
+tuân thủ các quy định kỹ thuật trong Quy chuẩn này.
+4.2. Phương tiện, thiết bị đo: Tuân thủ
+các quy định hiện hành.
+5. TRÁCH NHIỆM CỦA TỔ
+CHỨC, CÁ NHÂN
+Các tổ chức, cá nhân liên quan có
+trách nhiệm thực hiện các quy định về chứng nhận hợp quy và công bố hợp quy các
+thiết bị đầu cuối mạng thông tin di động 5G độc lập và chịu sự kiểm tra của cơ
+quan quản lý nhà nước theo các quy định hiện hành.
+6. TỔ CHỨC THỰC HIỆN
+6.1. Cục Viễn thông, Cục Tần số
+Vô tuyến điện và các Sở Thông tin và Truyền thông có trách nhiệm tổ chức triển
+khai hướng dẫn và quản lý các thiết bị đầu cuối mạng thông tin di động 5G độc lập
+theo Quy chuẩn này.
+6.2. Trong trường hợp các quy định nêu
+tại quy chuẩn này có sự thay đổi, bổ sung hoặc được thay thế thì thực hiện theo
+quy định tại văn bản mới.
+6.3. Trong quá trình triển khai thực
+hiện quy chuẩn này, nếu có vấn đề phát sinh, vướng mắc, các tổ chức và cá nhân
+có liên quan phản ánh bằng văn bản về Bộ Thông tin và Truyền thông (Vụ Khoa học
+và Công nghệ) để được hướng dẫn, giải quyết./.
+ 
+Phụ
+lục A
+(Quy định)
+Quy định về mã HS của thiết bị đầu cuối mạng
+thông tin di động 5G độc lập
+<jsontable name="bang_113"> </jsontable>
+ 
+Thư mục tài
+liệu tham khảo
+[1] ETSI TS 138 101-1 (V16.7.0)
+(05-2021): "5G User Equipment (UE) radio transmission and reception; Part
+1: Range 1 Standalone (3GPP TS 38.101-1 version 16.7.0 Release 16);
+[2] ETSI TS 138 101-2 (V16.6.0)
+(01-2021): “5G User Equipment (UE) radio transmission and reception; Part 2:
+Range 2 Standalone (3GPP TS 38.101-1 version 16.5.0 Release 16);
+[3] ETSI TS 138 521-1 (V16.6.0)
+(02-2021): “5G User
+Equipment (UE) conformance specification; Radio transmission and reception:
+Part 1: Range 1 Standalone (33PP TS 38.521-1 version 16.5.0 Release 16);
+[4] ETSI TS 138 521-2 (V16.5.0)
+(11-2020): “5G User Equipment (UE) conformance specification; Radio
+transmission and reception: Part 2: Range 2 Standalone (3GPP TS 38.521-2 version 16.5.0
+Release 16).

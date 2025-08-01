@@ -1,0 +1,189 @@
+Index: 157714
+Tiêu đề: Thông tư 102/2000/TT-BNN-KL hướng dẫn lập dự toán cho các dự án theo dõi diễn biến rừng và đất lâm nghiệp do Bộ nông nghiệp và phát triễn nông thôn ban hành
+Loại văn bản: Thông tư
+Số hiệu: 102/2000/TT-BNN-KL
+Ngày ban hành: 02/10/2000
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Văn Đẳng
+Nơi ban hành: Bộ Nông nghiệp và Phát triển nông thôn
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG TƯ
+CỦA BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN SỐ
+102/2000/TT-BNN-KL NGÀY 02 THÁNG 10 NĂM 2000 HƯỚNG DẪN LẬP DỰ TOÁ N CHO CÁC DỰ
+ÁN THEO DÕI DIỄN BIẾN RỪNG VÀ ĐẤT LÂM NGHIỆP
+Thực hiện Chỉ thị
+32/2000/CT-BNN-KL ngày 27 tháng 3 năm 2000 của Bộ trưởng Bộ Nông nghiệp và Phát
+triển Nông thôn về việc tổ chức theo dõi diễn biến rừng và đất lâm nghiệp, Các
+Chi cục Kiểm lâm cần nhanh chóng xây dựng dự án và trình UBND cấp tỉnh phê duyệt
+để kịp ghi vốn năm 2001. Dưới đây là hướng dẫn lập dự toán cho các khâu nhập dữ
+liệu, số hoá bản đồ, thu thập thông tin ngoài thực địa và sử dụng ảnh viễn
+thám.
+I. ĐỊNH MỨC
+CHI PHÍ VỀ LAO ĐỘNG ĐỂ SỐ HOÁ BẢN ĐỒ
+Căn cứ định mức số hoá bản đồ của
+Phương án kinh tế kỹ thuật thực hiện chương trình lưu trữ, quản lý hồ sơ và bản
+đồ địa giới hành chính các cấp bằng công nghệ thông tin do Ban tổ chức cán bộ
+Chính phủ xây dựng được Thủ tướng chính phủ phê duyệt tại công văn số:
+146/CP-NC ngày 13 tháng 2 năm 1998 và văn bản Số 3136 BNN/KHCN, ngày 27 tháng 8
+năm 1999 của Bộ Nông nghiệp và Phát triển Nông thôn về việc phê duyệt định mức
+số hoá bản đồ.
+<jsontable name="bang_1"> </jsontable>
+Nếu các bản đồ có tỷ lệ nhỏ hơn
+1/50.000 thì áp dụng định mức số hoá như tỷ lệ bản đồ 1/50.000
+Chi phí trực tiếp (công+vật
+tư+máy) 25.000 đồng/công bao gồm:
+a. Công lao động: 20.000 đ/công
+b. Chi phí máy móc, thiết bị:
+4.000 đồng (20% giá trị công lao động)
+c. Chi phí vật liệu: 1.000 đồng
+(5% giá trị công lao động)
+Chi phí quản lý chung :10% chi
+phí trực tiếp
+Khâu số hoá bản đồ bao gồm các
+công đoạn chính sau:
+1- Công tác chuẩn bị: Nhận tư liệu,
+phân loại tư liệu, kiểm tra tư liệu, xử lý cơ sở toán học bản đồ. 
+Công doạn chuẩn bị áp dụng cho
+việc số hoá mới các bản đồ.
+2- Số hoá bản đồ: 
+Công đoạn số hoá bao gồm số hoá bằng
+bàn số hoá hoặc số hoá bằng quét và vector hóa. 
+Các lớp thông tin chính được số
+hoá bao gồm:
+<jsontable name="bang_2"> </jsontable>
+a- Bản đồ địa hình, các lớp 1,
+2, 3, 4 được số hoá, hệ số định mức là 1,0
+b- Bản đồ rừng, các lớp 2, 5, 6
+được số hoá, hệ số định mức là 0,7
+c- Bản đồ tiểu khu, các lớp 2,
+4, 6 được số hoá, hệ số định mức là 0,4
+d- Bản đồ địa hình có thêm ranh
+giới rừng, các lớp 1, 2, 3, 4, 5, 6 được số hoá, hệ số định mức là 1, 5.
+Lớp thuỷ văn luôn được số hoá vì
+đây là lớp dùng để hiệu chỉnh hình học, kết nối với các lớp thông tin đã số hoá
+trước đó.
+Công doạn số hoá áp dụng cho việc
+số hoá mới các bản đồ: 
+Tuỳ loại bản đồ được số hoá, như
+đã nêu trong 4 trường hợp trên, ta có hệ số định mức được áp dụng cho công đoạn
+số hoá tương ứng là 1,0 hoặc 0,7 hoặc 0,4 hoặc 1,5. Hệ số này được nhân với định
+mức cơ bản của công đoạn số hoá. 
+3- Biên tập bản đồ: 
+Công đoạn biên tập bản đồ gồm: 
+- Kiểm tra và tích hợp các lớp
+thông tin.
+- Chuẩn hoá dữ liệu, xử lý địa
+hình.
+- Kiểm tra ghép mảnh, tiếp biên
+cho mọi lớp bản đồ.
+- Trình bày bản đồ để in với các
+lớp địa danh, văn bản, kí hiệu theo quy định cho lớp nền và cho lớp chuyên đề,
+trình bày mầu cho lớp chủ đề (Ví dụ rừng, đất, loại quy họach...).
+Công đoạn biên tập áp dụng cho
+các trường hợp:
+a- Biên tập khi số hoá mới hoàn
+toàn một bản đồ với đầy đủ các lớp.
+b- Biên tập với một vài lớp mới
+số hoá kết nối với các lớp cũ đã số hoá trứơc.
+c- Biên tập kết nối cơ sở dữ liệu
+bản đồ rừng với thuộc tính các lô trạng thái rừng và phiếu 2.
+d- Biên tập trong bước hiệu chỉnh
+hình học một ảnh viễn thám.
+e- Biên tập trong bước giải
+đoán, khái quát hoá lớp ranh giới lô trạng thái rừng do giải đoán từ ảnh viễn
+thám số.
+f- Biên tập một bản đồ thành qủa
+mới trình bầy theo chuyên đề hoặc thu phóng theo đơn vị hành chính.
+Hệ số định mức cho khâu biên tập
+bản đồ là 1, trừ trường hợp bản đồ tiểu khu hệ số là 0,4
+4 - In và kiểm tra.
+Công đoạn in & kiểm tra áp dụng
+cho các trường hợp: 
+a- Sau mỗi công đoạn biên tập.
+b- In nhân bản các bản đồ thành
+quả (áp dụng theo dịnh mức mảnh tỷ lệ 1/10.000 hoặc nếu bản đồ phức tạp dùng
+theo định mức mảnh tỷ lệ 1/25.000)
+5- Lưu trữ 
+Ghi và lưu trữ chuyển dữ liệu.
+Công đoạn ghi và lưu trữ áp dụng cho các trường hợp: 
+a- Sau khi số hoá, biên tập một
+bản đồ mới.
+b- Sau khi giải đoán ảnh viễn
+thám số.
+II- ĐỊNH MỨC
+CHI TẠO LẬP TIN ĐIỆN TỬ THUỘC CÔNG NGHỆ THÔNG TIN
+Căn cứ Thông tư số:
+111/1998/TT/BTC ngày 3 tháng 8 năm 1998 của Bộ Tài chính hướng dẫn mức chi tạo
+lập tin điện tử thuộc công nghệ thông tin.
+<jsontable name="bang_3"> </jsontable>
+Định mức được áp dụng cho các
+khâu công việc sau:
+1 - Nạp thông tin phiếu 2 theo lô
+trạng thái (kết qủa kiểm kê rừng): áp dụng định mức nhập dữ liệu có cấu trúc, mức
+80đ/trường (Vì phiếu nhập là phiếu ngoại nghiệp, khó đọc, phức tạp). Mỗi phiếu
+2 gồm 30 trường, mỗi trang gồm 14 lô (dòng).
+2 - Tạo lập cơ sở dữ liệu về diện
+tích trữ lựơng tài nguyên rừng, các trang EXEL theo tiểu khu có móc nối tương ứng
+với các trang của xã, huyện, tỉnh và móc nối với bản đồ tài nguyên rừng theo tiểu
+khu: áp dụng định mức tạo trang siêu văn bản phức tạp mức 6000đ/trang (Dùng
+macro của Exel và ngôn ngữ Visual Basic) mức 8000 đ/trang nếu có móc nối với bản
+đồ (Basic của Mapinfo).
+Số trang biểu Exel theo mẫu kiểm
+kê 286, mỗi tiểu khu 6 biểu (2a,2b, 3a,3b, 4a,4b) ;mỗi xã 8 biểu (1a, 1b, 2a,
+2b, 3a,3b, 4a, 4b) ; mỗi huyện, tỉnh (8 biểu).
+III- ĐỊNH MỨC
+CHI CHO THEO DÕI BIẾN ĐỘNG RỪNG TRÊN THỰC ĐỊA, ĐƯA LÊN BẢN ĐỒ VÀ CẬP NHẬT VÀO
+CƠ SỞ DỮ LIỆU
+Vận dụng theo định mức giao đất
+giao rừng quy định tại Thông tư liên bộ Tài chính, Lâm nghiệp số: 74/TT, LB
+ngày 13 tháng 10 năm 1995 hướng dẫn việc sử dụng, quản lý cấp phát và quyết
+toán kinh phí chi giao đất lâm nghiệp cho tổ chức, hộ gia đình, cá nhân sử dụng
+ổn định, lâu dài vào mức đích lâm nghiệp.
+<jsontable name="bang_4"> </jsontable>
+Định mức trên được dùng cho bước
+quyết toán theo diện tích biến động thực tế. Để lập dự toán theo dõi diễn biến
+rừng đất lâm nghiệp, cập nhật lên bản đồ và cơ sở dư liệu, tạm tính bình quân
+15.000 đ/ha, khi quyết toán sẽ theo diện tích biến động thực tế.
+Diện tích biến động cần cập nhật
+từ thực địa lên bản đồ tạm dự tính 5% tổng diện tích đất lâm nghiệp của tỉnh.
+Lưu ý trong chu kỳ trước mắt, diện tích biến động cần cập nhật không chỉ bao gồm
+các biến động thật mà có một phần là các biến đổi cần cập nhật do bản đồ không
+đúng với thực địa.
+IV - CÁC HẠNG
+MỤC CỦA DỰ TOÁN
+Tổng giá trị dự toán cho dự án
+được phân ra các hạng mục sau:
+* Chi phí trực tiếp Al 
+- Chi phí quản lý điều hành
+chung là 3% A1 (chi phí gián tiếp)
+- Chi phí chung quản lý, kiểm tra
+kỹ thuật, thu thập tài liệu, điện nước, công tác phí và các chi khác của các
+đơn vị thực hiện thi công là 10% Al (chi phí gián tiếp)
+* Chi phí trực tiếp không tính
+cho phần trang thiết bị của Dự án.
+- Giá thành A2 = 113% A1 (Chi
+phí trực tiếp + chi phí gián tiếp) 
+- Chi phí lập và bảo vệ dự án
+chiếm 0,5 % A2
+Chi phí kiểm tra nghiệm thu của
+bên A là 2% A2
+* Tổng chi phí giá thành A3 =
+102,5 % A2 (0.5 % cho lập và bảo vệ dự án , 2% kiểm tra - nghiệm thu)
+* Tổng dự toán A4 là 105 % A3, gồm
+tổng chi phí giá thành cộng 5 % tổng chi phí giá thành cho thuế doanh thu dịch
+vụ kỹ thuật. 
+V- HƯỚNG DẪN
+ÁP DỤNG ĐỊNH MỨC CHO CÁC CÔNG VIỆC CHÍNH 
+(Chi phí trực tiếp A1)
+Đơn vị : triệu đồng
+<jsontable name="bang_5"> </jsontable>
+Tổng Chi phí từ mục 1 đến 18 là
+Chi phí trực tiếp của Dự án (A1).
+Phần dự toán cho trang thiết bị,
+đào tạo sử dụng trang thiết bị tính riêng. 
+Trong qua trình thực hiện, nếu
+có vướng mắc xin liên hệ với Cục Kiểm lâm để giải thích chi tiết.
+<jsontable name="bang_6"> </jsontable>

@@ -1,0 +1,904 @@
+Index: 158853
+Tiêu đề: Quyết định 70/2000/QĐ-ĐC về quy định kỹ thuật số hóa bản đồ địa hình tỉ lệ 1:10000, 1:25000, 1:50000 và 1:100000 do Tổng cục trưởng Tổng cục Địa chính ban hành
+Loại văn bản: Quyết định
+Số hiệu: 70/2000/QĐ-ĐC
+Ngày ban hành: 25/02/2000
+Ngày hiệu lực: Đã biết
+Người ký: Đặng Hùng Võ
+Nơi ban hành: Tổng cục Địa chính
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ
+VIỆC BAN HÀNH QUY ĐỊNH KỸ THUẬT SỐ HÓA BẢN ĐỒ ĐỊA HÌNH TỈ LỆ 1:10000, 1:25000,
+1:50000 VÀ 1:100000
+TỔNG CỤC TRƯỞNG TỔNG CỤC ĐỊA CHÍNH
+Căn cứ Nghị định số 34/CP ngày 23/4/1994 của
+Chính phủ về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục Địa
+chính;
+Xét đề nghị của ông Vụ trưởng Vụ Đo đạc Bản
+đồ,
+QUYẾT ĐỊNH
+Điều 1. Ban hành kèm theo
+quyết định này bản “Quy định kỹ thuật số hóa bản đồ địa hình tỉ lệ 1:10 000,
+1:25 000, 1:50 000 và 1:100 000”
+Điều 2. Quy
+định kỹ thuật này có hiệu lực áp dụng sau 15 ngày kể từ ngày ký quyết định. Mọi
+quy định khác trái với quy định này đều bãi bỏ.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+KỸ
+THUẬT SỐ HÓA BẢN ĐỒ ĐỊA HÌNH TỈ LỆ 1:10000, 1:25000, 1:50000 VÀ 1:100000
+(Ban
+hành theo Quyết định số 70/2000/QĐ-ĐC ngày 25 tháng 2 năm 2000 của Tổng cục
+trưởng Tổng cục Địa chính)
+MỤC LỤC
+1. Quy định chung.................................................................................................................... 
+2. Quy trình kỹ thuật số hóa bản đồ........................................................................................... 
+3. Quy định về nội dung và phân lớp nội dung
+bản đồ số hóa.................................................... 
+4. Quy định các chuẩn cơ sở.................................................................................................... 
+5. Quy định về tài liệu dùng để số hóa....................................................................................... 
+6. Quy định về phương pháp số hóa......................................................................................... 
+7. Quy định về cơ sở toán học của bản đồ địa
+hình số............................................................... 
+8. Quy định về sai số và độ chính xác của dữ
+liệu bản đồ số hóa............................................... 
+9. Các quy định số hóa và biên tập bản đồ................................................................................ 
+10. Quy định về ghi lý lịch bản đồ............................................................................................. 
+11. Nguyên tắc kiểm tra và nghiệm thu...................................................................................... 
+12. Quy định hoàn thiện và giao nộp sản phẩm.......................................................................... 
+13. Phụ lục 1. Tên và số hiệu các phông chữ
+tiếng Việt trong tệp chuẩn VNFONT.RSC................ 
+14. Phụ lục 2. Bảng quy định phân nhóm lớp,
+lớp và mã số của các yếu tố nội dung bản đồ địa hình tỉ lệ 1:10000 đến 1:100000.................................................................................................................................. 
+15. Phụ lục 3-1. Bảng hướng dẫn sử dụng ký hiệu
+bản đồ địa hình tỉ lệ 1:10000, 1:25000 trong môi trường Microstation    
+16. Phụ lục 3-2. Bảng hướng dẫn sử dụng ký hiệu
+bản đồ địa hình tỉ lệ 1:50000, 1:100000 trong môi trường Microstation  
+17. Phụ lục 4-1. Bảng hướng dẫn số hóa và
+biên tập bản đồ địa hình tỉ lệ 1:10000...................... 
+18. Phụ lục 4-2. Bảng hướng dẫn số hóa và
+biên tập bản đồ địa hình tỉ lệ 1:25000...................... 
+19. Phụ lục 4-3. Bảng hướng dẫn số hóa và
+biên tập bản đồ địa hình tỉ lệ 1:50000...................... 
+20. Phụ lục 4-4. Bảng hướng dẫn số hóa và
+biên tập bản đồ địa hình tỉ lệ 1:100000..................... 
+21. Phụ lục 5. Lý lịch bản đồ..................................................................................................... 
+ 
+1. QUY ĐỊNH CHUNG
+1.1. Các quy định được đưa ra trong văn bản
+này nhằm mục đích đảm bảo sự thống nhất các dữ liệu bản đồ địa hình tỉ lệ
+1:10000, 1:25000, 1:50000 và 1:100000 thực hiện bằng phương pháp số hóa phục vụ
+cho các mục đích khai thác, sử dụng khác nhau và lưu trữ, cập nhật để quản lý
+sử dụng lâu dài.
+1.2. Cơ sở dữ liệu bản đồ địa hình số hóa tỉ
+lệ 1:10000, 1:25000, 1:50000 và 1:100000 phải được lưu trữ theo mô hình dữ liệu
+không gian (spatial data model), trong đó các đối tượng không gian tùy thuộc
+vào độ lớn của chúng trong không gian cũng như yêu cầu về tỉ lệ thể hiện mà
+được biểu thị bằng điểm, đường thẳng, đường nhiều cạnh, hoặc là vùng khép kín.
+Các tệp tin (file) bản đồ phải ở dạng “mở”, nghĩa là phải cho phép chỉnh sửa
+cập nhật thông tin khi cần thiết và có khả năng chuyển đổi khuôn dạng (format)
+để sử dụng trong các phần mềm bản đồ thông dụng khác nhau phục vụ những mục
+đích khác nhau như chế bản, làm nền cơ sở cho Hệ thông tin địa lý (GIS), v.v.
+1.3. Phần mềm dùng để số hóa bản đồ phụ thuộc
+vào điều kiện trang thiết bị, trình độ của các kỹ thuật viên, cũng như thói
+quen và khả năng tiếp cận với công nghệ mới của từng đơn vị sản xuất. Các phần
+mềm này có thể là Microstation, I/GEOVEC, CADMap, Provec, Vtrac, WinGIS, v.v.
+Tuy nhiên, để đảm bảo chuẩn dữ liệu thống nhất thì dữ liệu đồ họa cuối cùng
+phải được chuyển về khuôn dạng *.DGN. Do vậy những quy định trong văn bản này
+được biên soạn dựa trên cấu trúc của môi trường đồ họa Microstation. Khi sử
+dụng các môi trường đồ họa khác sẽ áp dụng tương tự theo cấu trúc có sẵn của
+môi trường đó.
+1.4. Nội dung bản đồ sau khi số hóa phải đảm
+bảo đầy đủ, chính xác, chi tiết như nội dung bản đồ gốc dùng để số hóa. Dữ liệu
+phải được làm sạch, lọc bỏ những điểm nút thừa, làm trơn những chỗ gãy và không
+có đầu thừa, đầu thiếu (Tuy nhiên làm trơn nét không được làm thay đổi hình
+dạng của đối tượng biểu thị so với bản đồ gốc).
+Độ chính xác về cơ sở toán học, về vị trí các
+yếu tố địa vật và độ chính xác tiếp biên không được vượt quá hạn sai cho phép
+quy định tại mục 8 văn bản này.
+1.5. Về hình thức trình bày, bản đồ số phải
+tuân thủ theo đúng các yêu cầu thể hiện nội dung đã được quy định trong qui
+phạm và hệ thống ký hiệu hiện hành của Tổng cục Địa chính. Do vậy khi biên tập
+bản đồ số phải sử dụng đúng bộ ký hiệu bản đồ địa hình số tỉ lệ tương ứng và bộ
+phông chữ Việt được nêu tại phụ lục 1 văn bản này. Bộ ký hiệu bản đồ địa hình
+số các tỉ lệ và bộ phông chữ tiếng Việt nói trên được áp dụng thống nhất cho cả
+các bản đồ địa hình thành lập bằng các phương pháp số khác.
+1.6. Các ký hiệu độc lập trên bản đồ phải thể
+hiện bằng các ký hiệu dạng cell được thiết kế sẵn trong các tệp *.cell, mà
+không dùng công cụ vẽ hình (shape) hay vòng tròn (circle) để vẽ. Ví dụ, ký hiệu
+nhà độc lập phải dùng cell NHDL, mà không dùng công cụ vẽ hình chữ nhật để vẽ.
+1.7. Các đối tượng dạng đường không dùng
+B-spline để vẽ, mà phải dùng line string, các đường có thể là polyline,
+linestring, chain hoặc comlex chain. Điểm đầu đến điểm cuối của một đối tượng
+đường phải là một đường liền không đứt đoạn và phải có điểm nút ở những chỗ
+giao nhau giữa các đường cùng loại.
+1.8. Những đối tượng dạng vùng (polygon) của
+cùng một loại đối tượng có dùng kiểu ký hiệu là pattern, shape hoặc fill color
+phải là các vùng đóng kín, kiểu đối tượng là shape hoặc complex shape.
+1.9. Bản đồ được số hóa theo từng mảnh, nhưng
+phải đảm bảo khả năng tiếp nối liên tục về dữ liệu của các mảnh bản đồ cùng tỉ
+lệ kề cạnh nhau trong toàn lãnh thổ Việt Nam. Khi lưu trữ bản đồ số cùng tỉ lệ
+theo một khu vực nào đó thì vẫn phải đảm bảo việc chia mảnh và trình bày trong
+ngoài khung theo quy định của qui phạm hiện hành. Ngoài ra còn đảm bảo khả năng
+ra phim chế in offset bằng công nghệ điện tử cho từng mảnh đúng như bản đồ địa
+chính được chế in theo công nghệ truyền thống trên giấy mà không cần biên tập
+lại nội dung (chỉ cho phép thêm bớt một số chi tiết phụ để ra phim chế in).
+1.10. Để đảm bảo độ chính xác về cơ sở toán
+học, sự đúng đắn về tương quan địa lý và tương quan topology, các yếu tố nội
+dung bản đồ phải được số hóa theo một trình tự nhất định quy định tại mục 9.3
+của văn bản này.
+2. QUY TRÌNH KỸ THUẬT
+SỐ HÓA BẢN ĐỒ
+Bản đồ được số hóa theo quy trình kỹ thuật
+sau:
+1. Thu thập, đánh giá và chuẩn bị bản đồ gốc
+để số hóa hoặc chuẩn bị phim cho khâu quét.
+2. Thiết kế thư mục lưu trữ bản đồ.
+3. Chuẩn bị phân nhóm lớp, lớp và thư viện ký
+hiệu bản đồ trong môi trường đồ họa.
+4. Chuẩn bị cơ sở toán học cho bản đồ.
+5. Quét phim, bản đồ (nếu dùng phương án
+quét).
+6. Nắn phim (nếu dùng phương án quét) hoặc
+định vị bản gốc lên bàn số hóa.
+7. Số hóa, làm sạch dữ liệu.
+8. Biên tập bản đồ.
+9. In trên plotter, kiểm tra, sửa chữa và
+tiếp biên (tối đa 2 lần).
+10. Ghi lý lịch bản đồ trên máy tính.
+11. Nghiệm thu bản đồ trên máy tính.
+12. Ghi bản đồ vào đĩa CD
+13. Nghiệm thu đĩa CD và giao nộp sản phẩm.
+3. QUY ĐỊNH VỀ NỘI
+DUNG VÀ PHÂN LỚP NỘI DUNG BẢN ĐỒ ĐỊA HÌNH SỐ HÓA
+3.1. Nội dung bản đồ số phải thống nhất như
+bản đồ địa hình in trên giấy đã được quy định trong qui phạm thành lập bản đồ
+địa hình ở các tỉ lệ do Tổng cục Địa chính ban hành. Toàn bộ ký hiệu được thiết
+kế theo ký hiệu bản đồ địa hình hiện hành tỉ lệ tương ứng, riêng nền khu vực
+núi đá được thay tơ-ram núi đá bằng màu nâu 10% và tơ-ram khu vực ruộng nuôi
+tôm được thay bằng màu lơ 7% để giảm tải trọng cho bộ nhớ của máy tính (sẽ được
+quy định trong bộ ký hiệu dùng cho số hóa.
+3.2. Phân lớp nội dung bản đồ số:
+Các yếu tố nội dung bản đồ số hóa được chia
+thành 7 nhóm lớp theo 7 chuyên đề là: Cơ sở toán học, Thủy hệ, Địa hình, Dân
+cư, Giao thông, Ranh giới và Thực vật. Các yếu tố thuộc một nhóm lớp được số
+hóa thành một tệp tin riêng. Trong một nhóm lớp các yếu tố nội dung lại được
+sắp xếp theo từng lớp. Cơ sở của việc phân chia nhóm lớp và lớp là các quy định
+về nội dung bản đồ địa hình trong các quyển “Ký hiệu bản đồ địa hình tỉ lệ
+1:10000, 1:25000” ban hành năm 1995 và “Ký hiệu bản đồ địa hình tỉ lệ 1:50000
+và 1:100000” ban hành năm 1998.
+a. Nội dung của các nhóm lớp và qui tắc đặt
+tên các tệp tin:
+Như trên đã nêu, các yếu tố nội dung bản đồ
+thuộc các nhóm lớp khác nhau được số hóa thành các tệp tin khác nhau. Nội dung
+chính của các nhóm lớp quy định như sau:
+1. Nhóm lớp “Cơ sở toán học” bao gồm khung
+bản đồ; lưới kilomet; các điểm khống chế trắc địa; giải thích, trình bày ngoài
+khung và các nội dung có liên quan.
+2. Nhóm lớp “Dân cư” bao gồm nội dung dân cư
+và các đối tượng kinh tế, văn hóa, xã hội.
+3. Nhóm lớp “Địa hình” bao gồm các yếu tố
+dáng đất, chất đất, các điểm độ cao.
+4. Nhóm lớp “Thủy hệ” bao gồm các yếu tố thủy
+văn và các đối tượng liên quan.
+5. Nhóm lớp “Giao thông” bao gồm các yếu tố
+giao thông và các thiết bị phụ thuộc.
+6. Nhóm lớp “Ranh giới” bao gồm đường biên
+giới, mốc biên giới; địa giới hành chính các cấp; ranh giới khu cấm; ranh giới
+sử dụng đất.
+7. Nhóm lớp “Thực vật” bao gồm ranh giới thực
+vật và các yếu tố thực vật.
+Để tiện cho việc lưu trữ và khai thác dữ
+liệu, các tệp tin chứa các đối tượng của từng nhóm lớp phải được đặt tên theo
+một qui tắc thống nhất: các ký tự đầu là số hiệu mảnh, 2 ký tự cuối là các chữ
+viết tắt dùng để phân biệt các nhóm lớp khác nhau. Tuy nhiên, để tránh cho tên
+tệp không dài quá 8 ký tự, quy định dùng chữ A thay cho số múi 48 và chữ B thay
+cho múi 49. Tên tệp có thể bỏ qua số đai và số múi, nhưng tên thư mục chứa các
+tệp tin thành phần của 1 mảnh bản đồ thì phải đặt theo phiên hiệu đầy đủ của
+mảnh đó, ví dụ \FA118Cb1\118Cb1CS.dgn.
+Các tệp tin được đặt tên cụ thể như sau:
+1. Tệp tin của nhóm “Cơ sở toán học” được đặt
+tên: (phiên hiệu mảnh)CS.dgn (ví dụ 118CbCS.dgn).
+2. Tệp tin của nhóm “Dân cư” được đặt tên:
+(phiên hiệu mảnh)DC.dgn (ví dụ 117ADC.dgn).
+3. Tệp tin của nhóm “Địa hình” được đặt tên:
+(phiên hiệu mảnh)DH.dgn (ví dụ 117ADH.dgn).
+4. Tệp tin của nhóm “Thủy hệ” được đặt tên:
+(phiên hiệu mảnh)TH.dgn (ví dụ 117ATH.dgn).
+5. Tệp tin của nhóm “Giao thông” được đặt
+tên: (phiên hiệu mảnh)GT.dgn (ví dụ 117AGT.dgn).
+6. Tệp tin của nhóm “Ranh giới” được đặt tên:
+(phiên hiệu mảnh)RG.dgn (ví dụ 117ARG.dgn).
+7. Tệp tin của nhóm “Thực vật” được đặt tên:
+(phiên hiệu mảnh)TV.dgn (ví dụ 117ATV.dgn).
+b. Lớp thông tin (level) và mã đối tượng
+(code):
+Trong mỗi tệp, yếu tố nội dung được chia
+thành các lớp đối tượng. Mỗi tệp tin có tối đa 63 lớp (trong MICROSTATION)
+nhưng khi phân lớp không sử dụng hết toàn bộ mà dành lại một số lớp trống cho
+các thao tác phụ khi số hóa (xem phụ lục 2). Mỗi lớp có thể gồm một hoặc một
+vài đối tượng có cùng tính chất, mỗi đối tượng được gán một mã (code) riêng. Mã
+này thống nhất áp dụng cho toàn hệ thống bản đồ địa hình.
+4. QUY ĐỊNH CÁC CHUẨN
+CƠ SỞ
+4.1. Quy định các tệp chuẩn:
+Để đảm bảo cho các dữ liệu bản đồ được thống
+nhất, các bản đồ phải được xây dựng và biên tập trong môi trường Microstation
+và các modul khác chạy trên phần mềm này, trên cơ sở các tệp chuẩn sau đây:
+1. Seedfile: vn2d.dgn, vn3d.dgn (cho tệp tin
+3 chiều của nhóm lớp “địa hình”).
+2. Phông chữ tiếng Việt: vnfont.rsc.
+3. Thư viện các ký hiệu độc lập cho các tỉ lệ
+tương ứng: dh10_25.cell dùng cho tỉ lệ 1:10000 và 1:25000; dh50_100.cell dùng
+cho tỉ lệ 1:50000 và 1:100000.
+4. Thư viện các ký hiệu hình tuyến cho các tỉ
+lệ tương ứng: dh10_25.rsc dùng cho tỉ lệ 1:10000 và 1:25000; dh50_100.rsc dùng
+cho tỉ lệ 1:50000 và 1:100000.
+5. Bảng chuẩn mã hóa (future table):
+dh10_25.tbl dùng cho tỉ lệ 1:10000 và 1:25000; dh50_100.tbl dùng cho tỉ lệ
+1:50000 và 1:100000.
+6. Bảng sắp xếp thứ tự in (Pen table): dh.pen
+(dùng trong trường hợp in bản đồ trên máy in phun bằng chương trình IPlot của
+Intergraph).
+4.2. Chuẩn màu:
+<jsontable name="bang_2"> </jsontable>
+(Ghi chú: Tùy thuộc vào loại máy in phun
+(plotter) mà thành phần màu có thể thay đổi, nhưng số liệu màu phải giữ
+nguyên).
+4.3. Chuẩn lực nét:
+
+<jsontable name="bang_3"> </jsontable>
+
+5. QUY ĐỊNH VỀ TÀI
+LIỆU DÙNG ĐỂ SỐ HÓA:
+5.1. Tài liệu dùng để số hóa bản đồ địa hình
+là bản đồ gốc đo vẽ, gốc biên vẽ hoặc thanh vẽ, phim gốc chế in. Trường hợp đặc
+biệt khi không có các loại tài liệu trên (các loại bản đồ gốc) có thể dùng bản
+đồ màu hoặc lưu đồ đen để số hóa. Tuy nhiên khi chọn bản đồ màu hoặc lưu đồ đen
+in trên giấy để số hóa cần đo, kiểm tra kích thước và chọn mảnh bản đồ có sai
+số biến dạng nhỏ nhất so với kích thước lý thuyết và sai số chồng ghép màu nhỏ
+nhất để làm gốc số hóa. Trong trường hợp bản gốc được lập trên đế cứng không
+thuận tiện cho số hóa thì phải chụp ảnh, phiên lại tài liệu gốc sang phim dương
+để số hóa, không được dùng phương pháp can vẽ lại tài liệu để số hóa.
+5.2. Kích thước các tài liệu gốc dùng để số
+hóa so với kích thước lý thuyết không được vượt các hạn sai sau đây:
+- Sai số kích thước 4 cạnh khung trong không
+vượt quá 0,5 mm trên bản gốc.
+- Sai số kích thước đường chéo không vượt quá
+0.7 mm trên bản gốc.
+5.2. Tài liệu bản đồ dùng để số hóa phải đảm
+bảo chính xác về cơ sở toán học, tính hiện thời về chất lượng nội dung, đủ điểm
+mốc để định vị hình ảnh của bản đồ (xem thêm mục 9.2) và phù hợp về hệ qui
+chiếu theo quy định của Tổng cục Địa chính (trừ khi có yêu cầu đặc biệt khác
+hoặc khi kết hợp hiệu chỉnh, cập nhật nội dung với số hóa bản đồ).
+6. QUY ĐỊNH VỀ PHƯƠNG
+PHÁP SỐ HÓA:
+Trên thực tế đang tồn tại một số phương pháp
+số hóa bản đồ như sau:
+- Số hóa bằng bàn số hóa (Digitizing)
+- Quét hình ảnh bản đồ sau đó nắn và vector
+hóa bán tự động (Scanning and vectorizing).
+- Quét hình ảnh bản đồ sau đó nắn và vector
+hóa tự động.
+Trong các phương pháp số hóa nói trên, phương
+pháp số hóa bằng bàn số cho độ chính xác không cao, khâu kiểm tra độ chính xác
+kết quả số hóa cũng khó khăn, đồng thời năng suất lao động cũng thấp do vậy
+không nên dùng để số hóa bản đồ địa hình.
+Phương pháp vector hóa tự động cho độ chính
+xác và năng suất cao. Song phương pháp này đòi hỏi phải có thiết bị quét độ phân
+giải cao, ảnh quét phải sạch, rõ ràng, điều này phụ thuộc nhiều vào chất lượng
+tài liệu số hóa và kinh nghiệm quét. Thông thường phải làm sạch hình ảnh trước
+khi số hóa.
+Nên dùng phương pháp quét hình ảnh sau đó nắn
+và vector hóa bán tự động vì phương án này cho độ chính xác cao hơn, thời gian
+nhanh hơn và động tác số hóa đơn giản hơn, đồng thời khâu kiểm tra trên máy
+tính cũng thuận tiện hơn.
+7. QUY ĐỊNH VỀ CƠ SỞ
+TOÁN HỌC CỦA BẢN ĐỒ ĐỊA HÌNH SỐ
+Cơ sở toán học của bản đồ địa hình số là cơ
+sở toán học quy định cho bản đồ địa hình không được áp dụng theo quy định của
+Nhà nước, được thể hiện trong tệp tin chuẩn Vn2d.dgn.
+Cách chia mảnh, ghi phiên hiệu mảnh và tên
+mảnh bản đồ tuân theo quy định chung hiện nay của Tổng cục Địa chính cho các
+loại bản đồ địa hình in trên giấy.
+Khung trong, lưới kilomet, lưới kinh vĩ độ
+của bản đồ phải được xây dựng bằng các chương trình chuyên dụng cho thành lập
+lưới chiếu bản đồ (như modul Grid Generation trong MGE của Intergraph), các
+điểm góc khung, các mắt lưới km không có sai số (trên máy tính) so với tọa độ
+lý thuyết. Không dùng các công cụ vẽ đường thẳng hoặc đường cong để vẽ lại lưới
+km và khung trong bản đồ theo ảnh quét. Các điểm tam giác cũng không được số
+hóa theo hình ảnh quét mà phải được thể hiện lên bản đồ theo đúng tọa độ thật
+của điểm đó (theo số liệu ghi trong lý lịch bản đồ).
+Khi trình bày các yếu tố nội dung của khung
+trong và khung ngoài bản đồ không được làm xê dịch vị trí của các đường lưới
+km, khung trong hoặc các mắt lưới kinh vĩ độ của tờ bản đồ.
+8. QUY ĐỊNH VỀ SAI SỐ
+VÀ ĐỘ CHÍNH XÁC CỦA DỮ LIỆU BẢN ĐỒ SỐ HÓA
+8.1. Quy định về sai số định vị và nắn bản
+đồ:
+Sai số định vị 4 góc khung bản đồ và nắn hình
+ảnh theo các điểm khống chế tọa độ trắc địa không được vượt quá 0.1 mm trên bản
+đồ; theo các điểm đối khác như mắt lưới kilomet, điểm tăng dày cũng không được
+vượt quá 0,15 mm.
+Sai số khoảng cách từ các mắt lưới kilomet
+đến điểm khống chế tọa độ trắc địa gần nhất không được vượt quá 0,15 mm.
+Sai số kích thước của hình ảnh bản đồ sau khi
+nắn so với kích thước lý thuyết quy định: các cạnh góc khung (khung trong)
+không vượt quá 0,2 mm; đường chéo không vượt quá 0,3 mm.
+8.2. Quy định về độ chính xác số hóa các yếu
+tố nội dung bản đồ:
+• Sai số dữ liệu về vị trí của các địa vật
+độc lập trên bản đồ sau khi số hóa không được vượt quá hạn sai của sai số thanh
+vẽ bản đồ bằng công nghệ truyền thống là 0,2 mm so với gốc biên vẽ hoặc gốc
+thanh vẽ chế in (có thể kiểm tra bằng đối chiếu bản đồ đã vectơ hóa với file
+ảnh rastơ nắn chính xác cuối cùng trước khi vectơ hóa, hoặc bằng xác định tọa độ,
+khoảng cách của các địa vật trên máy tính).
+• Các đối tượng được số hóa phải đảm bảo đúng
+chỉ số lớp và mã đối tượng của chúng (quy định tại phụ lục 2 và phụ lục 4). Chỉ
+số lớp được thể hiện bằng số lớp (level) trong tệp (file) *.DGN. Trong quá
+trình số hóa, các đối tượng được gán mã (code) đã được quy định trong cột tương
+ứng ở phụ lục 2 và 4. Tùy theo chương trình được sử dụng để số hóa mà việc mã
+hóa có thể được thực hiện bằng các chương trình khác nhau. Ví dụ, các bản đồ
+địa hình được số hóa bằng các chương trình I/RASB, I/RASC và GEOVEC chạy trên
+nền Microstation thì dùng bảng chuẩn mã hóa (future table) dh10_25.tbl,
+dh50_100.tbl (dùng cho các tỉ lệ tương ứng) được biên tập bằng modul MSFC (của
+Intergraph).
+• Các dữ liệu số phải đảm bảo tính đúng đắn,
+chuẩn xác:
+- Các đối tượng kiểu đường phải đảm bảo tính
+liên thông, chỉ cắt và nối với nhau tại các điểm giao nhau của đường.
+- Đường bình độ, điểm độ cao được gán đúng
+giá trị độ cao.
+- Giữ đúng mối quan hệ không gian giữa các yếu
+tố nội dung bản đồ, ví dụ:
++ Các sông, suối, kênh, mương vẽ một nét phải
+bắt liền vào hệ thống sông ngòi vẽ 2 nét.
++ Đường bình độ phải hợp dáng với thủy hệ.
++ Đường giao thông không được đè lên hệ thống
+thủy văn trong trường hợp các đối tượng này chạy sát và song song nhau, nhưng
+vẫn phải đảm bảo tương quan về vị trí địa lý (ví dụ, đường ở phía bên phải hay
+bên trái sông).
++ Đường bình độ không cắt nhau, và phải vẽ
+liên tục. Trong trường hợp đường bình độ vẽ chập, trốn trên bản đồ gốc dùng để
+số hóa, khi số hóa phải phóng to khu vực chập, trốn bình độ để vẽ liên tục.
+- Đường bao của các đối tượng kiểu vùng đảm
+bảo khép kín (kể cả hệ thống thủy văn, đường giao thông vẽ hai nét theo tỉ lệ
+có lồng màu và các khu phố đồng tính chất trong vùng dân cư; vùng dân cư có cây
+che phủ…).
+- Kiểu, cỡ chữ, số ghi chú trên bản đồ phải
+tương ứng với kiểu, cỡ chữ quy định trong ký hiệu bản đồ địa hình tỉ lệ tương
+ứng. Địa danh gắn liền với phạm vi phân bố hiện tượng, đối tượng có độ uốn lượn
+phải bố trí theo đúng phạm vi, góc, chiều uốn lượn của hiện tượng, đối tượng.
+Các quy định đặc thù khác khi số hóa từng nội
+dung cụ thể của bản đồ được quy định trong mục 9.
+8.3. Quy định về sai số khi tiếp biên:
+• Về nguyên tắc, các bản đồ gốc được dùng để
+số hóa đều phải là những bản đồ chính qui (xem mục 5), do vậy sai số tiếp biên
+còn lại từ bản gốc số hóa phải nằm trong hạn sai cho phép như khi thanh vẽ bản
+đồ trên giấy: không vượt quá 0,2 mm trên bản đồ gốc. Tuy vậy, ngoài sai số kể
+trên, còn có các sai số gây ra do quá trình nắn, quá trình số hóa, nên độ lệch
+của các yếu tố ở mép biên các tờ bản đồ cùng tỉ lệ cho phép được lệch tối đa là
+0,3mm tính trên bản đồ gốc. Trong trường hợp độ lệch này lớn hơn hạn sai, hoặc
+các yếu tố ở mép biên không khớp nhau thì phải tìm hiểu nguyên nhân để xử lý.
+Khi không thể xử lý được phải ghi chú “tài liệu không khớp” tại phần biên đó,
+sau đó ghi rõ lý do và những việc đã xử lý vào lý lịch bản đồ.
+• Việc tiếp biên phải được tiến hành trên máy
+tính. Sau khi đã tiếp biên, trên những mảnh cùng trong một múi chiếu, các yếu
+tố nội dung tại mép biên bản đồ phải được tiếp khớp với nhau một cách tuyệt
+đối. Đối với những mảnh nằm trên hai múi chiếu liền nhau, độ lệch này cũng
+không được vượt quá 0,2 mm trên bản đồ số hóa.
+• Các yếu tố nội dung bản đồ cùng tỉ lệ sau
+khi tiếp biên phải đảm bảo tiếp khớp với nhau cả về định tính và định lượng
+(nội dung, lực nét, màu sắc và thuộc tính)
+• Tại các vùng biên khu đo, nếu không có bản
+đồ cùng tỉ lệ để tiếp biên mà có bản đồ địa hình chính qui khác tỉ lệ thì phải
+tiến hành tiếp biên nguyên tắc (tức là thu hoặc phóng về cùng một tỉ lệ để tiếp
+biên). Khi tiếp biên nguyên tắc với bản đồ khác tỉ lệ, nên lấy nội dung bản đồ
+tỉ lệ lớn hơn làm chuẩn và những yếu tố nội dung cùng loại, cùng tên (có xét
+tới cả việc biên tập tổng hợp nội dung bản đồ về cùng một tỉ lệ) phải đảm bảo
+tiếp biên khớp với nhau khi qui về tỉ lệ bản đồ số hóa. Sai số tiếp biên nguyên
+tắc không được vượt quá hạn sai nêu trên (0,3 mm) cộng với sai số cho phép khi
+tổng hợp khái quát nội dung bản đồ về tỉ lệ nhỏ hơn. Có thể tiếp biên trên máy
+tính nếu bản đồ khác tỉ lệ đã được số hóa hoặc in bản đồ ra giấy ở tỉ lệ cần
+tiếp biên để tiếp biên nếu bản đồ khác tỉ lệ chưa được số hóa.
+9. CÁC QUY ĐỊNH SỐ
+HÓA VÀ BIÊN TẬP BẢN ĐỒ
+9.1. Quét tư liệu bản đồ:
+Tư liệu dùng để quét chính là các tài liệu
+dùng để số hóa bản đồ (xem mục 5.1). Ngoài các tiêu chuẩn kỹ thuật đã nêu trên,
+các tư liệu này phải sạch, rõ nét và phải có đủ điểm mốc để nắn, cụ thể là có
+đủ 4 mốc trùng với 4 góc khung trong của tờ bản đồ và 36 - 50 điểm khác (điểm
+tam giác và giao điểm các mắt lưới kilomet; Số điểm mốc này tùy thuộc vào chất
+lượng phim gốc, bản gốc, vào kinh nghiệm của người thao tác quét và vào thiết
+bị dùng để quét trong trường hợp dùng phương án quét để số hóa). Trong trường
+hợp số điểm nói trên không đủ thì phải tiến hành các biện pháp tăng dày điểm
+nắn, như trích điểm, bình mốc v.v. như trong công nghệ truyền thống.
+Các bản phim dương, lưu đồ đen được quét bằng
+máy quét đen trắng, còn các tư liệu là bản đồ màu phải được quét bằng máy quét
+màu. Độ phân giải quét các tư liệu đen trắng tối thiểu là 300 dpi và tối đa là
+500 dpi, tư liệu màu từ 200 đến 300 dpi, tùy theo chất lượng bản gốc dùng để
+quét. Tùy theo phần mềm dùng để số hóa mà ảnh quét được ghi lại ở khuôn dạng
+(format) phù hợp.
+Ảnh sau khi quét phải đầy đủ, rõ nét, sạch
+sẽ, không có lỗi về quét (chẳng hạn hình ảnh không bị co hoặc dãn cục bộ) để
+đảm bảo chất lượng cho khâu nắn và vectơ hóa.
+9.2. Định vị bản đồ trên bàn số hóa hoặc nắn hình
+ảnh bản đồ:
+Khi định vị bản đồ gốc để số hóa hoặc nắn ảnh
+quét, các điểm chuẩn để định vị và nắn là các mốc khung trong, các giao điểm
+lưới km và các điểm khống chế tọa độ trắc địa có trên mảnh bản đồ. Sai số cho
+phép sau khi định vị hoặc nắn phải nằm trong hạn sai của sai số định vị và nắn
+nêu ở mục 8.1.
+Tùy thuộc vào cơ sở toán học của tài liệu
+được sử dụng, cũng như số điểm đối được chọn để nắn mà phương pháp nắn có thể
+là afine hoặc projective.
+File ảnh đã nắn hoàn chỉnh phải được lưu
+riêng (kể cả sau khi đã số hóa xong) để sử dụng trong quá trình kiểm tra nghiệm
+thu.
+9.3. Trình tự số hóa các yếu tố nội dung bản
+đồ:
+Bản đồ chỉ được số hóa sau khi đã nắn ảnh
+quét đạt hạn sai như đã nêu trên. Các yếu tố thuộc cơ sở toán học của bản đồ
+phải được xây dựng tự động theo các chương trình chuyên dụng cho lưới chiếu bản
+đồ, điểm khống chế tọa độ trắc địa được thể hiện theo tọa độ thật, các yếu tố
+nội dung khác của bản đồ được số hóa theo trình tự như sau:
+1. Điểm khống chế trắc địa (các điểm khống
+chế trắc địa khác không dùng trong quá trình định vị và nắn)
+2. Thủy hệ và các đối tượng có liên quan.
+3. Địa hình.
+4. Giao thông và các đối tượng có liên quan.
+5. Dân cư và đối tượng văn hóa, kinh tế, xã
+hội.
+6. Ranh giới hành chính
+7. Thực vật.
+9.4. Điểm khống chế trắc địa (các điểm không
+dùng trong quá trình định vị và nắn):
+Ngoài các điểm khống chế tọa độ trắc địa được
+xác định trên bản đồ khi định vị và nắn hình ảnh đã nêu ở mục 9.2, còn các điểm
+khác: điểm độ cao Nhà nước, điểm độ cao kỹ thuật, điểm khống chế đo vẽ … phải
+được thể hiện bằng các ký hiệu tương ứng đã thiết kế sẵn trong các tệp tin
+*.cell. Sai số đặt tâm ký hiệu so với vị trí trên bản gốc hoặc so với hình ảnh
+quét đã nắn khi số hóa không được vượt quá 0,1 mm trên bản đồ.
+9.5. Dân cư và các đối tượng kinh tế, văn
+hóa, xã hội:
+Các khu dân cư được thể hiện theo tỉ lệ phải
+được số hóa thành một đối tượng kiểu vùng khép kín. Trong trường hợp khu dân cư
+có hình thù quá phức tạp có thể cắt thành một số vùng nhỏ hơn giáp nhau. Không
+số hóa khu dân cư đông đúc thành từng vùng riêng biệt theo mép đường giao thông
+nét đôi nửa theo tỉ lệ (nghĩa là khu dân cư phải số hóa thành vùng liên tục và
+đường giao thông nửa theo tỉ lệ số hóa đè qua vùng dân cư).
+Các đường bao làng, nghĩa trang là hàng rào,
+tường vây, ranh giới thực vật v.v. phải số hóa vào các lớp có nội dung tương
+ứng, không số hóa vào lớp riêng.
+Đường dây điện các loại ngoài khu dân cư chạy
+liên tục dùng linestyle để biểu thị, trong khu dân cư dùng cell để biểu thị ký
+hiệu cột vào những vị trí tương ứng.
+9.6. Đường giao thông và các đối tượng liên
+quan:
+Các đối tượng đường giao thông cùng một tính
+chất phải được số hóa liên tục, không đứt đoạn, kể cả các đoạn đường qua sông
+nét đôi, qua cầu, qua các chữ ghi chú hay chạy qua điểm dân cư và các địa vật
+độc lập khác (khi chế in sẽ phải thêm một số thủ thuật để khắc phục những vấn
+đề này).
+Chỗ giao nhau của các đường giao thông (ngã
+ba, ngã tư…) vẽ nửa theo tỉ lệ được phép chồng đè ký hiệu đường, không phải tu
+chỉnh để đảm bảo tính liên tục của đường. Tại các điểm này phải có các điểm nút
+(vertex).
+Đường giao thông cũng như các địa vật hình
+tuyến khác không được trùng lên đường bờ nước hoặc đường sông 1 nét. Trong
+trường hợp các ký hiệu đường này đi quá gần sông, chúng được phép dịch chuyển
+sao cho cách sông hoặc đường bờ nước 0,2 mm trên bản đồ.
+Các đường nét đôi nửa theo tỉ lệ phải được số
+hóa vào giữa tâm đường và phải được biểu thị bằng linestyle, không được số hóa
+2 lần theo mép đường hoặc dùng công cụ offset element hoặc copy parallel để vẽ.
+Các đường 2 nét vẽ theo tỉ lệ nếu 2 mép đường
+song song cách đều nhau thì dùng công cụ multi-line để vẽ. Trường hợp 2 mép
+đường không song song cách đều nhau và các ngã ba, ngã tư có độ rộng được thể
+hiện theo tỉ lệ trên bản đồ thì số hóa theo các mép đường. Lòng đường là vùng
+khép kín đóng theo mép đường.
+Các cầu thể hiện bằng ký hiệu nửa theo tỉ lệ
+dùng linestyle để biểu thị, còn các cầu phi tỉ lệ dùng cell để biểu thị.
+9.7. Thủy hệ và các đối tượng liên quan:
+Các sông suối và đường bờ nước phải được số
+hóa theo đúng hình ảnh đã được quét. Các sông, kênh mương 1 nét cũng phải được
+số hóa liên tục, không đứt đoạn. Mỗi một nhánh sông có tên riêng phải là đoạn
+riêng biệt, không số hóa các nhánh sông có tên khác nhau liền thành 1 nét liên
+tục. Đường bờ sông 2 nét khi số hóa phải vẽ liên tục không để ngắt quãng bởi
+các cầu phà như trên bản đồ giấy (khi ra phim chế in sẽ biên tập lại). Những
+đoạn bờ sông, ao, hồ là đường giao thông hay đập chắn nước, bờ dốc thì được số
+hóa thành các đối tượng tương ứng và được thể hiện bằng các ký hiệu tương ứng.
+Các sông, suối, kênh, mương vẽ một nét phải
+bắt liền vào hệ thống sông ngòi vẽ 2 nét, tại các điểm bắt nối phải có điểm nút
+(vertex).
+Nền sông vẽ nét đôi, ao hồ, các bãi cát chìm,
+đầm lầy là các vùng khép kín đóng theo đường bờ nước. Trường hợp các vùng nước
+quá lớn hoặc quá phức tạp, thì có thể chia chúng ra thành các vùng nhỏ liền kề
+nhau, nhưng không được chồng đè lên nhau.
+Ruộng nuôi tôm trải tơ-ram như trên bản đồ
+giấy mà lồng (fill) màu lơ 7%.
+9.8. Địa hình:
+Đường bình độ phải phù hợp về dáng với thủy
+hệ. Các khe, mom phải được thể hiện rõ ràng trên bản đồ số hóa (nghĩa là đường
+bình độ khi đi qua sông phải có một điểm bắt vào sông, suối 1 nét hoặc vào
+đường bờ nước và điểm đó phải là điểm nhọn nhất của đường bình độ tại khu vực
+đó).
+Đường bình độ không cắt nhau, trong trường
+hợp đường bình độ vẽ chập, trốn trên bản đồ gốc, khi số hóa phải phóng to các
+khu vực này để vẽ liên tục.
+Đường bình độ, điểm độ cao phải được gán đúng
+giá trị độ cao (như là tọa độ thứ 3 (z) của đối tượng, ví dụ, bằng công cụ
+Contour Elevation của MSFC).
+Các loại ký hiệu bãi cát ven bờ, cát làn
+sóng, cát đụn, cát cồn đều được biểu thị như bãi cát phẳng, kích thước chấm
+bằng nhau, màu nâu hoặc màu đen tương ứng với ký hiệu đã được quy định trong
+các quyển ký hiệu. Trên bản in phun và bản đồ giấy, các bãi cát, bãi đá v.v.
+thể hiện bằng các mẫu ký hiệu trải (pattern) nhưng không thể hiện đường viền
+các vùng khép kín (polygon) được dùng để trải mẫu ký hiệu. Tuy vậy, các vùng
+này vẫn phải được lưu giữ riêng vào một lớp (vào lớp 25 của nhóm lớp địa hình -
+xem phụ lục 4) để phục vụ cho việc biên tập các bản đồ khác về sau.
+Khu vực núi đá và vách đá khi không có khả
+năng thể hiện đường bình độ vì độ dốc quá lớn, địa hình phức tạp, thì được phép
+thể hiện bằng sống núi kết hợp với lồng tơ-ram màu nâu 10%. Trong trường hợp trên
+vùng núi đá có thực phủ là rừng thì trên bản in phun thể hiện màu nền của rừng
+và ranh giới vùng núi đá in màu đen (lớp 16 - nhóm lớp địa hình - phụ lục 4)
+cùng với chữ ghi chú “núi đá”, trên bản đồ in offset sẽ in chồng tơ-ram màu núi
+đá lên màu nền rừng và bỏ ranh giới vùng núi đá.
+Đường bình độ cũng phải được số hóa vào đúng
+hình ảnh đã được quét, tuy nhiên trừ những chỗ khi biên tập cần nhấn khe của
+địa hình thì đường bình độ có thể được số hóa lệch đi, nhưng không được vượt
+quá 1/3 khoảng cách giữa 2 đường bình độ tại điểm đó (1/3 khoảng cao đều đường
+bình độ cơ bản).
+Các loại bờ đắp, gò đống vẽ theo tỉ lệ trên
+bản đồ địa hình tỉ lệ 1:10 000 và 1:25 000 không biểu thị bằng cách trải nét từ
+mép bờ tới chân dốc như bản đồ in trên giấy, mà mép bờ cao nhất biểu thị bằng
+ký hiệu qui ước (bằng cách dùng linestyle với phần răng cưa quay về phía dốc
+xuống), chân bờ dốc được thể hiện bằng chấm ranh giới khoanh bao. Phần mái dốc
+được hiểu là khoảng cách từ mép bờ cao nhất đến chấm ranh giới khoanh bao.
+9.9. Thực vật:
+Các vùng thực vật (kể cả thực phủ của làng,
+nghĩa trang, công viên) phải là các vùng khép kín, được lồng (fill) màu hoặc
+được trải mẫu ký hiệu (pattern) phù hợp với các ký hiệu đã được quy định trong
+ký hiệu bản đồ địa hình tỉ lệ tương ứng (xem phụ lục 3 - Bảng hướng dẫn sử dụng
+bộ ký hiệu bản đồ địa hình (các tỉ lệ tương ứng) trong môi trường
+Microstation). Trong trường hợp các vùng thực vật quá lớn, hình thù quá phức
+tạp thì có thể chia một vùng thực vật thành nhiều vùng con nằm cạnh nhau, nhưng
+không được chồng đè lên nhau hoặc để sót các khoảng trống giữa chúng.
+Đối với các vùng thực vật được thể hiện bằng
+mẫu ký hiệu (pattern) như cây bụi, cỏ, các loại cây trồng v.v. tuy trên bản đồ
+giấy cũng như bản đồ số hóa chỉ thể hiện bằng các mẫu ký hiệu (pattern), nhưng
+vẫn cần phải giữ lại các vùng khép kín (polygon) vào một lớp (vào lớp 2 của
+nhóm lớp thực vật - xem phụ lục 2 và 4) để tiện cho việc biên tập các loại bản
+đồ chuyên đề hoặc bản đồ địa hình tỉ lệ nhỏ hơn sau này.
+9.10. Biên giới, địa giới hành chính các cấp,
+ranh giới: (sau đây gọi chung là địa giới)
+Các đường địa giới phải là những đường liên
+tục từ điểm giao nhau này đến điểm giao nhau khác và phải đi theo đúng vị trí
+thực của đường địa giới, không vẽ qui ước như trên bản đồ giấy. Ví dụ, khi
+đường địa giới trùng với sông 1 nét thì đoạn địa giới đó phải trùng khít với
+sông 1 nét mà không vẽ chéo cánh sẻ dọc 2 bên sông như trên bản đồ giấy (khi số
+hóa phải copy đoạn sông 1 nét đó sang lớp địa giới); nếu đường địa giới chạy
+giữa sông vẽ 2 nét, thì đường địa giới được số hóa thành một đường liền đi giữa
+sông (không đứt đoạn). Khi ra phim chế in offset, địa giới sẽ phải biên tập lại
+theo quy định của bản đồ trên giấy.
+Các trường hợp địa giới chạy dọc theo yếu tố
+hình tuyến khác, ví dụ như đường giao thông, cũng áp dụng nguyên tắc như trên.
+9.11. Chữ ghi chú trên bản đồ:
+Kiểu chữ, cỡ chữ, số ghi chú trên bản đồ được
+chọn trong tệp chuẩn phông chữ tiếng Việt Vnfont.rsc và phù hợp với quy định
+của ký hiệu bản đồ địa hình tỉ lệ tương ứng. Địa danh gắn liền với phạm vi phân
+bố hiện tượng, đối tượng có độ uốn lượn phải bố trí theo đúng phạm vi, góc,
+chiều uốn lượn của hiện tượng, đối tượng.
+9.12. Biên tập bản đồ
+Bản đồ sau khi số hóa phải được biên tập theo
+các quy định sau:
+Các yếu tố nội dung bản đồ sau khi số hóa
+phải được biên tập theo đúng quy định về phân nhóm lớp, lớp, mã đối tượng quy
+định trong bảng “Phân chia nhóm lớp và lớp các yếu tố nội dung bản đồ địa hình
+tỉ lệ: 1:10000, 1:25000, 1:50000 và 1:100000” (xem phụ lục 2 và 4).
+Màu sắc, kích thước và hình dáng của các ký
+hiệu dùng để thể hiện nội dung bản đồ phải tuân thủ theo các quy định hiện hành
+cho các loại bản đồ in trên giấy. Để cho các bản đồ số được biên tập theo những
+tiêu chuẩn thống nhất, các yếu tố nội dung bản đồ được thể hiện bằng các ký
+hiệu đã được thiết kế sẵn trong các tệp tin dh10_25.cell và dh50_100.cell cho
+các ký hiệu độc lập và dh10_25.rsc và 50_100.rsc cho các ký hiệu hình tuyến.
+Ngoài ra, mỗi một màu trên bản đồ được quy định gán một số hiệu màu duy nhất
+trong bảng màu và độ lớn lực nét các ký hiệu cũng được gán các số hiệu lực nét
+(mỗi một loại lực nét được gắn một số hiệu lực nét duy nhất - xem bảng chuẩn
+màu và chuẩn lực nét).
+Các đối tượng trên bản đồ được thể hiện bằng
+ký hiệu nào và ứng với số hiệu màu và số hiệu lực nét nào được hướng dẫn cụ thể
+trong “Bảng hướng dẫn số hóa và biên tập bản đồ địa hình (các tỉ lệ tương ứng)”
+(xem phụ lục 4).
+Việc trình bày các nội dung khung trong và
+ngoài khung bản đồ phải tuân theo quy định của ký hiệu bản đồ địa hình tỉ lệ
+tương ứng do Tổng cục Địa chính ban hành.
+9.13. Quy định về tiếp biên bản đồ số hóa:
+Sau khi đã số hóa và biên tập phải tiến hành
+tiếp biên bản đồ. Để được thuận tiện và công việc không bị chồng chéo, thống
+nhất quy định tiếp biên 2 cạnh Đông và Nam mảnh bản đồ.
+Đối với bản đồ cùng tỉ lệ, các biên phải tiếp
+khớp tuyệt đối với nhau khi nằm trong hạn sai của sai số tiếp biên (xem mục
+8.3). Nếu sai số biên ≤ 0,2mm người tiếp biên được tự động dịch chuyển đối
+tượng trên phần mép biên bản đồ để làm trùng khớp. Nếu sai số > 0,2mm và ≤
+0,3mm phải chia đôi khoảng sai để tiến hành chỉnh sửa ở cả 2 mảnh bản đồ.
+Trường hợp vượt hạn sai phải tìm nguyên nhân để xử lý.
+Nếu các cạnh biên khu đo không có bản đồ cùng
+tỉ lệ để tiếp biên nhưng có bản đồ địa hình chính qui khác tỉ lệ thì phải tiến
+hành tiếp biên nguyên tắc (xem thêm mục 8.3), theo quy định bản đồ tỉ lệ nhỏ
+hơn chỉnh sửa theo bản đồ tỉ lệ lớn hơn.
+Trong trường hợp bản đồ gốc không khớp biên
+cần ghi chú rõ là “tài liệu gốc không khớp”.
+10. QUY ĐỊNH VỀ GHI
+LÝ LỊCH BẢN ĐỒ
+Mỗi mảnh bản đồ số phải kèm theo một tệp tin
+về lý lịch bản đồ trong đó ghi rõ những thông tin cơ bản về tài liệu, phương
+pháp số hóa, các đặc điểm về kỹ thuật khi số hóa từng mảnh bản đồ, phần mềm
+dùng để số hóa, phương pháp số hóa cũng như những ghi chú về tài liệu, các giải
+quyết kỹ thuật khác của mình theo nội dung quy định tại phụ lục 5 kèm theo văn
+bản này.
+Trường hợp bản đồ gốc đo vẽ hoặc biên vẽ được
+sản xuất theo công nghệ truyền thống mà bản gốc này được số hóa để ra phim chế
+in thì việc ghi lý lịch phải thực hiện cả trên giấy theo quy định thông thường
+và phải ghi lý lịch cả cho bản đồ số theo quy định tại văn bản này.
+11. NGUYÊN TẮC KIỂM
+TRA NGHIỆM THU
+11.1. Bản đồ sau khi số hóa và biên tập được
+kiểm tra ít nhất 1 lần trên máy tính và 2 lần trên bản in phun. Các lỗi phát
+hiện qua kiểm tra phải được sửa chữa triệt để sao cho bản đồ số có nội dung
+hoàn chỉnh như bản đồ gốc.
+11.2. Công tác kiểm tra nghiệm thu chất lượng
+bản đồ số hóa được tổ chức thực hiện theo “Qui chế quản lý chất lượng công
+trình - sản phẩm đo đạc bản đồ” và “Hướng dẫn kiểm tra kỹ thuật, nghiệm thu
+công trình - sản phẩm đo đạc bản đồ” ban hành theo Quyết định số 657 QĐ/ĐC và
+658 QĐ/ĐC ngày 4 tháng 11 năm 1997 của Tổng cục trưởng Tổng cục Địa chính.
+11.3. Nội dung kiểm tra bản đồ số hóa thực
+hiện trên máy tính và trên bản đồ in ra giấy sau khi số hóa như sau:
+- Nội dung kiểm tra trên máy tính:
++ Kiểm tra độ chính xác nắn chỉnh bằng kiểm
+tra tệp tin ảnh nắn cuối cùng (đối với trường hợp số hóa bản đồ từ ảnh quét).
++ Kiểm tra tọa độ góc khung; kích thước khung
+và đường chéo; kiểm tra giá trị tọa độ, độ cao của các điểm khống chế trắc địa.
++ Kiểm tra tuần tự theo phân lớp nội dung bản
+đồ xem việc phân lớp có chính xác, đầy đủ và đúng quy định không; kiểm tra các
+yếu tố vùng có khép kín không; các mẫu ký hiệu có trải đầy đủ và đúng loại
+không; các yếu tố đường có liên tục không.
++ Kiểm tra tiếp biên các yếu tố nội dung.
++ Kiểm tra xem dữ liệu đã được làm sạch chưa,
+xem việc loại bỏ yếu tố thừa, làm trơn những chỗ gãy, nối những chỗ đứt, hụt đã
+được thực hiện chưa.
++ Kiểm tra việc ghi chép lý lịch bản đồ có
+đầy đủ và đúng quy định không.
+- Nội dung kiểm tra bản đồ in ra giấy:
++ Kiểm tra toàn bộ các yếu tố nội dung có phù
+hợp và chính xác như bản gốc số hóa không. Trừ những yếu tố có thay đổi do đặc
+thù riêng của bản đồ số. Ví dụ: đường địa giới chạy theo giữa địa vật hình
+tuyến vẽ một nét trên bản đồ khi in ra giấy có thể đè lên địa vật đó; nét của
+yếu tố thể hiện sau có thể che yếu tố thể hiện trước v.v. Đối với những yếu tố nếu
+in đúng màu quy định của bản đồ địa hình mà khó kiểm tra có thể chọn màu khác
+rõ ràng hơn để thuận tiện cho việc kiểm tra. Ví dụ: đường bình độ cái có thể in
+màu tím, hệ thống thủy văn in màu đỏ.
+12. QUI TRÌNH HOÀN
+THIỆN VÀ GIAO NỘP SẢN PHẨM
+Sau khi hoàn thành kiểm tra nghiệm thu phải
+ghi bản đồ vào đĩa CD để lưu trữ theo cơ số 2 và giao nộp cho cơ quan quản lý,
+lưu trữ tư liệu.
+Mặt ngoài đĩa và vỏ hộp đĩa CD phải đánh số
+thứ tự đĩa, ghi tỉ lệ bản đồ, tên mảnh và phiên hiệu mảnh của các tờ bản đồ
+được số hóa theo đúng thứ tự ghi trên đĩa; tài liệu số hóa; đơn vị thực hiện số
+hóa; thời gian số hóa; ngày ghi đĩa CD (ví dụ: Đĩa số 1; Bản đồ địa hình tỉ lệ
+1:50000: 1. Cồn Ông F-48-117-A; 2. Yên Thủy F-48-117-B…, tài liệu dùng để số
+hóa: bản đồ địa hình tỉ lệ 1:50000- Tổng cục Địa chính, xuất bản năm 1996; Nhà
+Xuất bản Bản đồ số hóa tháng 4 năm 1999; Ghi đĩa CD ngày 20 tháng 6 năm 1999).
+Các tệp tin thành phần (7 tệp:_CS, _TH, _DH, _GT, _DC, _RG, _TV) và tệp lý lịch
+bản đồ *.DOC của mỗi mảnh bản đồ được lưu vào thư mục đặt tên theo phiên hiệu
+mảnh bản đồ (ví dụ: FA117A). Ngoài ra trong một bộ đĩa CD còn cần có 1 thư mục
+được đặt tên là \NGUON lưu giữ tất cả các tệp chuẩn cơ sở đã được sử dụng trong
+suốt quá trình số hóa và biên tập bản đồ như vn2D.dgn, vnfont.rsc, *.rsc, Color.tbl…
+để có thể mở được các tệp tin bản đồ trong mọi trường hợp.
+Đĩa CD phải là loại đảm bảo chất lượng lưu
+trữ lâu dài. Đĩa CD sau khi ghi phải được kiểm tra nghiệm thu trên máy tính
+100% và giao nộp theo quy định giao nộp sản phẩm hiện hành.
+Điều kiện lưu trữ đĩa CD phải được đảm bảo
+đầy đủ các yêu cầu kỹ thuật như lưu trữ phim ảnh. Sau thời gian lưu trữ 1 năm
+phải kiểm tra lại, trong trường hợp cần thiết phải ghi sao sang đĩa khác và hủy
+đĩa cũ. Trên mặt đĩa ghi sao cũng phải ghi rõ sao lần thứ mấy và ngày tháng năm
+sao (ví dụ, Đĩa số… sao lần thứ nhất 12/7/2000).
+Những bản đồ thuộc loại mật phải được lưu
+trữ, bảo quản theo đúng quy định hiện hành về bảo mật tài liệu trắc địa, bản
+đồ.
+ 
+PHỤ LỤC
+1
+TÊN
+VÀ SỐ HIỆU CÁC PHÔNG CHỮ TIẾNG VIỆT TRONG TỆP CHUẨN VNFONT.RSC
+<jsontable name="bang_4"> </jsontable>
+ 
+PHỤ LỤC
+2
+BẢNG
+QUY ĐỊNH PHÂN NHÓM LỚP, LỚP VÀ MÃ SỐ CỦA CÁC YẾU TỐ NỘI DUNG BẢN ĐỒ ĐỊA HÌNH TỪ
+TỈ LỆ 1:10000 ĐẾN 1:100000
+(Ô
+được tô màu xác định nội dung được áp dụng cho tỉ lệ ghi ở cột tương ứng)
+NHÓM
+LỚP: CƠ SỞ TOÁN HỌC
+Nội dung: Cơ sở toán học - Trình bày ngoài
+khung                                               Category:coso
+<jsontable name="bang_5"> </jsontable>
+ 
+NHÓM
+LỚP: THỦY VĂN
+Nội dung: Thủy văn - Thiết bị phụ thuộc                                                             Category:Thuyhe
+<jsontable name="bang_6"> </jsontable>
+ 
+NHÓM
+LỚP: ĐỊA HÌNH
+Nội dung: Dáng đất                                                                                         Category:Diahinh
+<jsontable name="bang_7"> </jsontable>
+ 
+NHÓM
+LỚP: GIAO THÔNG
+Nội dung: Giao thông- Thiết bị phụ thuộc                                                      Category:Giaothong
+<jsontable name="bang_8"> </jsontable>
+ 
+NHÓM
+LỚP: DÂN CƯ
+Nội dung: Dân cư - Địa vật độc lập                                                                    Category:Dancu
+<jsontable name="bang_9"> </jsontable>
+ 
+NHÓM
+LỚP: RANH GIỚI
+Nội dung: Ranh giới                                                                                            Category:Rgioi
+<jsontable name="bang_10"> </jsontable>
+ 
+NHÓM
+LỚP: THỰC VẬT
+Nội dung: Thực vật - chất đất                                                                               Category:thvat
+<jsontable name="bang_11"> </jsontable>
+ 
+
+
+
+
+PHỤ LỤC
+3-1
+BẢNG
+HƯỚNG DẪN SỬ DỤNG KÝ HIỆU BẢN ĐỒ ĐỊA HÌNH TỶ LỆ 1: 10000 - 1: 25000 TRONG MÔI
+TRƯỜNG MICROTATION
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PHỤ LỤC
+3-2
+BẢNG
+HƯỚNG DẪN SỬ DỤNG KÝ HIỆU BẢN ĐỒ ĐỊA HÌNH TỶ LỆ 1: 50000 - 1: 100000 TRONG MÔI
+TRƯỜNG MICROTATION
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+PHỤ LỤC
+4-1
+BẢNG
+HƯỚNG DẪN SỐ HÓA VÀ BIÊN TẬP BẢN ĐỒ ĐỊA HÌNH TỶ LỆ 1: 10000
+NHÓM
+LỚP: CƠ SỞ TOÁN HỌC
+Tên file: (Phiên
+hiệu)_CS.dgn                                            Tỷ lệ bản đồ quét:
+………………………
+Nội dung: Cơ sở toán học - Trình bày ngoài
+khung            Category:coso
+<jsontable name="bang_12"> </jsontable>
+ 
+NHÓM
+LỚP: THỦY VĂN
+Tên file: (Phiên hiệu)_TH.dgn ……………………………… Tỷ
+lệ bản đồ quét: ………………………
+Nội dung: Thủy văn - Thiết bị phụ
+thuộc                             Category:Thuyhe
+<jsontable name="bang_13"> </jsontable>
+ 
+<jsontable name="bang_14"> </jsontable>
+ 
+NHÓM
+LỚP: GIAO THÔNG 
+Tên file: (Phiên hiệu)_GT.dgn
+…………………………..      Tỷ lệ bản đồ quét: ………………………
+Nội dung: Giao thông - Thiết bị phụ thuộc                          Category:Giaothong
+<jsontable name="bang_15"> </jsontable>
+ 
+NHÓM
+LỚP: DÂN CƯ
+Tên file: (Phiên hiệu)_DC.dgn .................................          
+Tỷ lệ bản đồ quét: ………………………
+Nội dung: Dân cư - Địa vật độc
+lập                                    Category:Dancu
+<jsontable name="bang_16"> </jsontable>
+ 
+NHÓM
+LỚP: RANH GIỚI
+Tên file: (Phiên
+hiệu)_RG.dgn                             Tỷ lệ bản đồ quét: ………………………
+Nội dung: Ranh giới                                             Category:
+Rgioi
+<jsontable name="bang_17"> </jsontable>
+ 
+NHÓM
+LỚP: THỰC VẬT
+Tên file: (Phiên
+hiệu)_TV.dgn                             Tỷ lệ bản đồ quét: ………………………
+Nội dung: Thực vật - chất
+đất                             Category: thvat
+<jsontable name="bang_18"> </jsontable>
+GHI CHÚ:
+- Các ô lực nét, kiểu đường để trống là tương
+đương với giá trị bằng 0
+ 
+PHỤ LỤC
+4-2
+BẢNG
+HƯỚNG DẪN SỐ HÓA VÀ BIÊN TẬP BẢN ĐỒ ĐỊA HÌNH TỶ LỆ 1: 25000
+NHÓM
+LỚP: CƠ SỞ TOÁN HỌC
+Tên file: (Phiên
+hiệu)_CS.dgn                                            Tỷ lệ bản đồ quét:
+………………………
+Nội dung: Cơ sở toán học - Trình bày ngoài
+khung            Category:coso
+<jsontable name="bang_19"> </jsontable>
+ 
+NHÓM
+LỚP: THỦY VĂN
+Tên file: (Phiên hiệu)_TH.dgn ……………………………… Tỷ
+lệ bản đồ quét: ………………………
+Nội dung: Thủy văn - Thiết bị phụ
+thuộc                             Category:Thuyhe
+<jsontable name="bang_20"> </jsontable>

@@ -1,0 +1,313 @@
+Index: 169111
+Tiêu đề: Quyết định 318/QĐ-QLD năm 2021 về “Chuẩn kết nối dữ liệu phần mềm ứng dụng công nghệ thông tin kết nối liên thông cơ sở phân phối thuốc” do Cục Quản lý dược ban hành
+Loại văn bản: Quyết định
+Số hiệu: 318/QĐ-QLD
+Ngày ban hành: 04/06/2021
+Ngày hiệu lực: Đã biết
+Người ký: Vũ Tuấn Cường
+Nơi ban hành: Cục Quản lý dược
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC BAN HÀNH “CHUẨN KẾT NỐI DỮ LIỆU PHẦN
+MỀM ỨNG DỤNG CÔNG NGHỆ THÔNG TIN KẾT NỐI LIÊN THÔNG CƠ SỞ PHÂN PHỐI THUỐC”
+CỤC TRƯỞNG CỤC QUẢN LÝ DƯỢC
+Căn cứ Nghị
+định số 75/2017/NĐ-CP  ngày 20/6/2017 của Chính phủ quy định chức năng, nhiệm vụ,
+quyền hạn và cơ cấu tổ chức của Bộ Y tế;
+Căn cứ Quyết
+định số 7868/2018/QĐ-BYT ngày 28/12/2018 của Bộ Y tế quy định chức năng, nhiệm
+vụ, quyền hạn và cơ cấu tổ chức của Cục Quản lý Dược;
+Căn cứ Quyết
+định số 4041/QĐ-BYT  ngày 07/9/2017 của Bộ trưởng Bộ Y tế phê duyệt Đề án tăng
+cường kiểm soát kê đơn thuốc và bán thuốc kê đơn giai đoạn 2017-2020;
+Căn cứ Nghị
+quyết số 20-NQ/TW ngày 25/10/2017 của Ban Chấp hành Trung ương Đảng khóa XII về
+tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân trong tình
+hình mới;
+Căn cứ
+Thông tư 03/2018/TT-BYT  ngày 09/02/2018 của Bộ Y tế quy định về Thực hành tốt
+phân phối thuốc, nguyên liệu làm thuốc.
+Căn cứ
+Thông tư 09/2020/TT-BYT  ngày 10/06/2020 của Bộ Y tế sửa đổi, bổ sung Thông tư số
+03/2018/TT-BYT  ngày 09 tháng 02 năm 2018 của Bộ trưởng Bộ Y tế quy định về thực
+hành tốt phân phối thuốc, nguyên liệu làm thuốc.
+Căn cứ ý kiến
+góp ý của Cục Công nghệ thông tin - Bộ Y tế, các Sở Y tế tỉnh, thành phố trực
+thuộc Trung ương, cơ sở phân phối thuốc đối với Chuẩn kết nối dữ liệu phần mềm ứng
+dụng công nghệ thông tin kết nối liên thông cơ sở phân phối thuốc.
+Xét đề nghị
+của Trưởng phòng Pháp chế Thanh tra,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này “Chuẩn kết
+nối dữ liệu phần mềm ứng dụng công nghệ thông tin kết nối liên thông cơ sở phân
+phối thuốc” (Phụ lục
+ban hành kèm theo Quyết định này).
+Điều 2. Quyết định này có hiệu lực kể từ ngày ký
+ban hành.
+Quyết định này
+thay thế Quyết định số 330/QĐ-QLD  ngày 22/05/2019 của Cục Quản lý dược về việc
+ban hành “Chuẩn dữ liệu đầu ra phần mềm ứng dụng công nghệ thông tin kết nối
+liên thông cơ sở phân phối thuốc” phiên bản 1.0.
+Điều 3. Các Ông/Bà Chánh văn phòng, Trưởng phòng
+Pháp chế - Thanh tra, Lãnh đạo các phòng, đơn vị thuộc Cục Quản lý Dược và Thủ
+trưởng các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+PHỤ LỤC
+CHUẨN KẾT NỐI DỮ LIỆU PHẦN MỀM ỨNG DỤNG
+CÔNG NGHỆ THÔNG TIN KẾT NỐI LIÊN THÔNG CƠ SỞ PHÂN PHỐI THUỐC
+(Ban hành kèm theo Quyết định số 318/QĐ-QLD ngày 04/06/2021)
+1.API đăng nhập lấy phiên làm việc
+1.1. Mô
+tả
+<jsontable name="bang_2"> </jsontable>
+Phần mền quản
+lý của cơ sở gửi yêu cầu cấp phiên làm việc lên hệ thống Dược quốc gia. Hệ thống
+sẽ trả về Token tương ứng với phiên làm việc.
+1.2 Dữ
+liệu đầu vào
+<jsontable name="bang_3"> </jsontable>
+1.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_4"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_5"> </jsontable>
+2. Thêm mới thuốc
+2.1 Mô tả
+<jsontable name="bang_6"> </jsontable>
+2.2 Dữ
+liệu đầu vào
+<jsontable name="bang_7"> </jsontable>
+2.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_8"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_9"> </jsontable>
+3. Liên thông cập nhật thuốc
+3.1 Mô tả
+<jsontable name="bang_10"> </jsontable>
+3.2 Dữ
+liệu đầu vào
+<jsontable name="bang_11"> </jsontable>
+3.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_12"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_13"> </jsontable>
+4. Liên thông xem thuốc
+4.1. Mô
+tả
+<jsontable name="bang_14"> </jsontable>
+4.2. Dữ
+liệu đầu vào
+<jsontable name="bang_15"> </jsontable>
+4.3. Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_16"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_17"> </jsontable>
+5. Liên thông xóa thuốc
+5.1 Mô tả
+<jsontable name="bang_18"> </jsontable>
+5.2 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_19"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_20"> </jsontable>
+6. Liên thông phiếu nhập
+6.1 Mô tả
+<jsontable name="bang_21"> </jsontable>
+6.2 Dữ
+liệu đầu vào
+<jsontable name="bang_22"> </jsontable>
+6.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_23"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_24"> </jsontable>
+7. Liên thông cập nhật phiếu nhập
+7.1 Mô tả
+<jsontable name="bang_25"> </jsontable>
+7.2 Dữ liệu
+đầu vào
+- Xem chi tiết
+tại 6.2
+7.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_26"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_27"> </jsontable>
+8. Liên thông xóa phiếu nhập
+8.1 Mô tả
+<jsontable name="bang_28"> </jsontable>
+8.2 Dữ
+liệu trả về
+- Trường hợp lỗi:
+<jsontable name="bang_29"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_30"> </jsontable>
+9. Liên thông xem chi tiết phiếu nhập
+9.1 Mô tả
+<jsontable name="bang_31"> </jsontable>
+9.2 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_32"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_33"> </jsontable>
+10. Liên thông phiếu xuất
+10.1 Mô
+tả
+<jsontable name="bang_34"> </jsontable>
+10.2 Dữ
+liệu đầu vào
+<jsontable name="bang_35"> </jsontable>
+10.3 Dữ liệu
+trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_36"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_37"> </jsontable>
+11. Liên thông cập nhật phiếu xuất
+11.1 Mô
+tả
+<jsontable name="bang_38"> </jsontable>
+11.2 Dữ
+liệu đầu vào
+- Xem chi tiết
+tại mục 10.2
+11.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_39"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_40"> </jsontable>
+12. Liên thông xóa phiếu xuất
+12.1 Mô
+tả
+<jsontable name="bang_41"> </jsontable>
+12.2 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_42"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_43"> </jsontable>
+13. Liên thông xem chi tiết phiếu xuất
+13.1 Mô
+tả
+<jsontable name="bang_44"> </jsontable>
+13.2 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_45"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_46"> </jsontable>
+14. Liên thông hóa đơn
+14.1 Mô
+tả
+<jsontable name="bang_47"> </jsontable>
+14.2 Dữ
+liệu đầu vào
+<jsontable name="bang_48"> </jsontable>
+14.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_49"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_50"> </jsontable>
+15. Liên thông cập nhật hóa đơn
+15.1 Mô
+tả
+<jsontable name="bang_51"> </jsontable>
+15.2 Dữ
+liệu đầu vào
+- Chi tiết tại
+14.2
+15.3 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_52"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_53"> </jsontable>
+16. Liên thông xóa hóa đơn
+16.1 Mô
+tả
+<jsontable name="bang_54"> </jsontable>
+16.2 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_55"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_56"> </jsontable>
+17. Liên thông xem chi tiết hóa đơn
+17.1 Mô
+tả
+<jsontable name="bang_57"> </jsontable>
+17.2 Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_58"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_59"> </jsontable>
+18. Liên thông lấy thông báo nhà thuốc
+18.1. Mô
+tả
+<jsontable name="bang_60"> </jsontable>
+18.2. Dữ
+liệu đầu vào
+<jsontable name="bang_61"> </jsontable>
+18.3. Dữ
+liệu trả về
+- Trường hợp
+lỗi:
+<jsontable name="bang_62"> </jsontable>
+- Trường hợp
+thành công: Hệ thống trả về:
+<jsontable name="bang_63"> </jsontable>
+18.4. Mô
+tả dữ liệu trả về
+<jsontable name="bang_64"> </jsontable>

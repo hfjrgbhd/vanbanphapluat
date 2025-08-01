@@ -1,0 +1,544 @@
+Index: 216672
+Tiêu đề: Quyết định 2173/QĐ-TCHQ năm 2017 về Chuẩn thông điệp dữ liệu, quy trình trao đổi thông tin giữa Tổng cục Hải quan và doanh nghiệp kinh doanh cửa hàng miễn thuế do Tổng cục trưởng Tổng cục Hải quan ban hành
+Loại văn bản: Quyết định
+Số hiệu: 2173/QĐ-TCHQ
+Ngày ban hành: 29/06/2017
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Công Bình
+Nơi ban hành: Tổng cục Hải quan
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC BAN HÀNH CHUẨN THÔNG ĐIỆP DỮ LIỆU, QUY TRÌNH TRAO ĐỔI
+THÔNG TIN GIỮA TỔNG CỤC HẢI QUAN VÀ DOANH NGHIỆP KINH DOANH CỬA HÀNG MIỄN THUẾ.
+TỔNG CỤC TRƯỞNG
+TỔNG CỤC HẢI QUAN
+Căn cứ Luật Hải quan
+số 54/2014/QH13 ngày 23/6/2014
+của Quốc hội;
+Căn cứ Nghị định 83/2013/NĐ-CP 
+ngày 22/07/2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật
+quản lý thuế và Luật sửa đổi, bổ sung một số điều của Luật quản lý thuế;
+Căn cứ Nghị định số
+68/2016/NĐ-CP  ngày 01/07/2016 của Chính phủ quy định về điều kiện doanh hàng miễn
+thuế, kho bãi, địa điểm làm thủ tục Hải quan, tập kết, kiểm tra, giám sát Hải
+quan;
+Căn cứ Nghị định số
+167/2016/NĐ-CP  ngày 27/12/2016 của Chính phủ về quy định kinh doanh hàng miễn
+thuế;
+Căn cứ Quyết định số
+65/2015/QĐ-TTg  ngày 17/12/2015 quy định chức năng, nhiệm vụ và cơ cấu tổ chức của
+Tổng cục Hải quan trực thuộc Bộ Tài chính.
+Xét đề nghị của Cục
+trưởng Cục Công nghệ thông tin và Thống kê Hải quan.
+QUYẾT ĐỊNH:
+Điều
+1. Ban hành kèm theo quyết định này Quy định
+chuẩn thông điệp dữ liệu, quy trình trao đổi thông tin giữa Tổng cục Hải quan
+và doanh nghiệp kinh doanh cửa hàng miễn thuế.
+Điều
+2. Quyết định này có hiệu lực thi hành kể
+từ ngày ký.
+Điều
+3. Cục trưởng Cục Công nghệ thông tin và
+Thống kê Hải quan; Cục Giám sát quản lý, Cục trưởng Cục Hải quan tỉnh, thành phố
+có cửa hàng kinh doanh miễn thuế chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+CHUẨN THÔNG ĐIỆP DỮ LIỆU, QUY TRÌNH TRAO ĐỔI THÔNG TIN GIỮA TỔNG
+CỤC HẢI QUAN VÀ DOANH NGHIỆP KINH DOANH CỬA HÀNG MIỄN THUẾ
+(Ban hành kèm theo Quyết định số
+2173/QĐ-TCHQ ngày 29/6/2017
+của Tổng cục trưởng Tổng cục Hải quan)
+Chương
+1.
+QUY ĐỊNH CHUNG
+Điều
+1. Phạm vi điều chỉnh
+Quy định này quy định
+về Chuẩn thông điệp dữ liệu, quy trình trao đổi thông tin giữa Tổng cục Hải
+quan và doanh nghiệp kinh doanh cửa hàng miễn thuế.
+Điều
+2. Đối tượng áp dụng
+Chuẩn thông điệp dữ
+liệu và quy trình trao đổi thông tin được áp dụng thống nhất trong việc trao đổi
+thông tin giữa hệ thống quản lý cửa hàng kinh doanh miễn thuế của cơ quan Hải
+quan với hệ thống thông tin của doanh nghiệp kinh doanh cửa hàng miễn thuế.
+Điều
+3. Giải thích các thuật ngữ và khái niệm
+1. Giải thích từ ngữ
+viết tắt:
+- CNTT-HQ:
+Công nghệ thông tin của cơ quan Hải quan;
+- CNTT-KDCHMT:
+Công nghệ thông tin của doanh nghiệp kinh doanh cửa hàng miễn thuế;
+- TCHQ:
+Tổng cục Hải quan.
+2. Các loại thông điệp
+dữ liệu:
+- Theo mẫu tại phụ lục
+03 của Quy định này
+3. Định dạng dữ liệu
+trao đổi thông tin:
+Ngôn ngữ XML được áp
+dụng để trao đổi thông tin giữa hệ thống CNTT-HQ và hệ thống CNTT-KDCHMT.
+XML (eXtensible
+Markup Language - Ngôn ngữ đánh dấu mở rộng): là một bộ quy luật về cách chia một
+tài liệu ra làm nhiều phần, rồi đánh dấu và ráp các phần khác nhau lại để dễ nhận
+diện.
+Thành phần của một
+thông điệp XML: Là một khối tạo thành thông điệp XML bắt đầu bằng 1 thẻ mở, và
+kết thúc bằng thẻ đóng cùng tên, theo công thức.
+Thuộc tính của 1
+thành phần: Cung cấp thông tin bổ sung về thành phần đó và luôn được đặt bên
+trong thẻ của thành phần đó.
+Một thông điệp XML
+trao đổi dữ liệu điện tử giữa hệ thống CNTT-HQ và hệ thống CNTT-KDCHMT
+được gọi là hoàn chỉnh và hợp lệ nếu nó không vi phạm các quy tắc về cú pháp và
+cấu trúc các thông điệp dữ liệu tại quy định này.
+Chương
+2.
+QUY TRÌNH TRAO ĐỔI THÔNG TIN
+Điều
+4. Các phân hệ của hệ thống
+Hệ thống quản lý cửa
+hàng kinh doanh miễn thuế bao gồm các phân hệ phần mềm sau:
+1. Phân hệ CNTT-KDCHMT:
+Phân hệ này do doanh nghiệp tự phát triển và quản lý nội bộ.
+2. Phân hệ CNTT-HQ
+của cơ quan hải quan: Dùng cho cán bộ Hải quan có nhiệm vụ quản lý hàng hóa
+kinh doanh miễn thuế. Phân hệ này tiếp nhận thông tin với doanh nghiệp kinh
+doanh cửa hàng miễn thuế gửi đến phục vụ cho công tác quản lý hàng hóa kinh
+doanh miễn thuế.
+Điều
+5. Mô hình và quy trình trao đổi dữ liệu trên hệ thống quản lý cửa hàng kinh
+doanh miễn thuế
+Hệ thống CNTT-HQ
+được xây dựng theo mô hình tập trung tại Tổng cục hải quan (TCHQ). Trong mô
+hình tập trung, dữ liệu được lưu trữ, xử lý tập trung tại Tổng cục bởi các máy
+chủ, được phân thành nhiều lớp với các vai trò khác nhau: Máy chủ Cơ sở dữ liệu,
+máy chủ ứng dụng, máy chủ web. Các cán bộ Hải quan sử dụng ứng dụng khách
+(trình duyệt) kết nối với hệ thống tập trung để thực hiện các tác vụ. Các hệ thống
+CNTT-KDCHMT do doanh nghiệp tự phát triển và trao đổi thông tin với
+hệ thống tập trung tại TCHQ. Quy trình thực hiện như sau:
+- Bước 1: Hệ thống CNTT-KDCHMT
+gửi thông tin lên Hệ thống CNTT-HQ qua cổng giao dịch điện tử
+(Web Service) của hải quan tại địa chỉ URL: http:// 103.248.160.22:8081/CHMT_Service.asmx.
+Các thông tin báo cáo này được
+chuẩn hóa theo các chuẩn thông điệp được ban hành theo quyết định của Tổng cục
+Hải quan và có đính kèm chữ ký số của doanh nghiệp kinh doanh miễn thuế. Cổng
+giao dịch điện tử này sẽ trả phản hồi kết quả khi doanh nghiệp kinh doanh miễn
+thuế gửi thông tin đến và nếu không được chấp nhận sẽ trả về lỗi dữ liệu để
+doanh nghiệp kinh doanh miễn thuế kiểm tra. Việc gửi thông tin từ doanh nghiệp
+lên Hệ thống được thực hiện theo đúng quy định tại Mục C Khoản 3
+Điều 36 Nghị định số 68/2016/NĐ-CP ngày 01/07/2016 của Chính phủ và Nghị định
+số 167/2016NĐ-CP ngày 27/12/2016 của Chính phủ
+- Bước 2: Các cán bộ
+Hải quan sử dụng Hệ thống quản lý cửa hàng kinh doanh miễn thuế của ngành Hải
+quan để thực hiện các nghiệp vụ
++ Tra cứu, tìm kiếm
+thông tin. Giám sát các nghiệp vụ.
++ Kết xuất các báo
+cáo.
++ Phê duyệt các nghiệp
+vụ như gia hạn tờ khai, xác nhận sổ giao hàng, duyệt phiếu xuất kho,..
+- Bước 3: Khi cần thiết,
+cán bộ Hải quan yêu cầu doanh nghiệp giải trình, gửi lại dữ liệu để đối chiếu
+so sánh trước khi Phê duyệt các nghiệp vụ.
+Chương
+3.
+HỆ THỐNG THÔNG TIN
+Điều
+6. Điều kiện kết nối, trao đổi thông tin
+Việc kết nối, trao đổi
+thông tin giữa hệ thống thông tin của cơ quan hải quan và hệ thống thông tin của
+các doanh nghiệp kinh doanh cửa hàng miễn thuế được thực hiện theo Mục C Khoản 3 Điều 36 Nghị định số 68/2016/NĐ-CP ngày 01/07/2016
+của Chính phủ và Nghị định số 167/2016NĐ-CP ngày 27/12/2016 của Chính phủ.
+Điều
+7. Kết nối và dừng kết nối, trao đổi thông tin
+Trong trường hợp
+doanh nghiệp không còn kinh doanh miễn thuế, đề nghị doanh nghiệp
+có văn bản gửi Tổng cục Hải quan để báo cáo dừng việc kết nối trao đổi thông
+tin tới TCHQ (theo mẫu tại phụ lục 02 của
+Quy định này).
+Điều
+8. Thông điệp dữ liệu
+1. Các thông điệp dữ
+liệu trao đổi giữa hệ thống thông tin của cơ quan hải quan và hệ thống thông
+tin của các doanh nghiệp kinh doanh cửa hàng miễn thuế dưới dạng XML. Chuẩn dữ
+liệu cho các chỉ tiêu thông tin trong thông điệp dữ liệu trao đổi được quy định
+tại phụ lục 03 của Quy định này.
+2. Các thông điệp dữ
+liệu trao đổi giữa TCHQ và các doanh nghiệp kinh doanh cửa hàng miễn thuế phải
+được ký số.
+3. Thời gian trễ của
+mỗi giao dịch truyền nhận thông điệp dữ liệu được tham số hóa để có thể điều chỉnh
+cho phù hợp với yêu cầu giao dịch. Nếu quá thời gian trễ mà không có phản hồi
+thì thông điệp dữ liệu đó sẽ được hủy và thực hiện gửi lại.
+Điều
+9. Gửi, nhận lại thông điệp dữ liệu
+Thông điệp dữ liệu được
+gửi, nhận lại trong các trường hợp:
+- Do sự cố kỹ thuật
+hoặc lần gửi, nhận trước chưa thành
+công;
+- Gửi lại theo yêu cầu
+của bên nhận (được xác nhận bằng thông điệp có chữ ký số của người có thẩm quyền).
+Ghi nhật ký các thông điệp dữ liệu.
+Quá trình xử lý các
+thông điệp dữ liệu được hệ thống thông tin của cơ quan Hải quan tự động ghi lại
+trong cơ sở dữ liệu của TCHQ. Định kỳ, các dữ liệu này được lưu trữ ra các thiết
+bị lưu trữ (băng từ, SAN, ...) và được bảo quản theo chế độ quy định như đối với
+việc bảo quản chứng từ điện tử.
+Điều
+10. Bảo quản, lưu trữ dữ liệu điện tử
+Việc lưu trữ dữ liệu
+về hàng hóa kinh doanh miễn thuế bằng phương thức điện tử phải đảm bảo:
+1. Tính an toàn bảo mật,
+toàn vẹn, đầy đủ, không bị thay đổi, sai lệch, kịp thời và hợp pháp của chứng từ
+điện tử trong suốt thời gian lưu trữ;
+2. Lưu trữ đúng và đủ
+thời hạn đối với từng loại chứng từ theo các quy định của pháp luật.
+3. In được ra giấy hoặc
+tra cứu được khi có yêu cầu.
+Điều
+11. Giải pháp bảo mật
+Giải pháp bảo mật về
+đường truyền, thông điệp dữ liệu, cặp khóa giữa hệ thống thông tin của cơ quan
+hải quan và hệ thống thông tin của các doanh nghiệp kinh doanh cửa hàng miễn
+thuế được thực hiện theo các quy định hiện hành về an ninh an toàn thông tin và
+thỏa thuận hợp tác giữa TCHQ và doanh nghiệp kinh doanh cửa hàng miễn thuế.
+Chương
+4.
+TỔ CHỨC THỰC HIỆN
+Điều
+12: Trách nhiệm của Cục Giám sát quản lý Hải quan
+1. Tham mưu trong việc
+cải tiến, hoàn thiện các quy định về chính sách hàng hóa
+kinh doanh miễn thuế phù hợp với xu hướng cải cách áp dụng công nghệ thông tin.
+2. Sử dụng hệ thống
+quản lý cửa hàng kinh doanh miễn thuế phục vụ công tác thống kê, quản lý, chỉ đạo,
+điều hành.
+4. Phối hợp với Cục
+CNTT & Thống kê HQ xử lý những vấn đề vướng mắc phát sinh về nghiệp vụ
+trong quá trình vận hành hệ thống.
+Điều
+13. Trách nhiệm của Cục CNTT & Thống kê HQ
+1. Chủ trì trong xây
+dựng, nâng cấp, vận hành hệ thống quản lý cửa hàng kinh doanh miễn thuế.
+2. Trực tiếp đảm bảo
+kỹ thuật, hoạt động của hệ thống quản lý cửa hàng kinh doanh miễn thuế.
+3. Xây dựng, thiết kế,
+kết xuất dữ liệu theo các biểu mẫu theo đề nghị của Cục Giám sát quản lý Hải
+quan.
+4. Chủ trì hướng dẫn
+các đơn vị khai thác và sử dụng dữ liệu trên hệ thống quản lý cửa hàng kinh
+doanh miễn thuế.
+Điều
+14. Trách nhiệm của Cục Hải quan các tỉnh, thành phố có cửa hàng kinh doanh miễn
+thuế
+1. Tổ chức thực hiện
+vận hành hệ thống quản lý cửa hàng kinh doanh miễn thuế triển khai tại đơn vị
+đúng quy định.
+2. Đảm bảo tính chính
+xác, đầy đủ, kịp thời các thông tin đã cung cấp và xử lý trong quá trình trao đổi
+với hệ thống thông tin của các Doanh nghiệp kinh doanh cửa hàng miễn thuế.
+Điều
+15. Điều khoản thi hành
+Trong quá trình thực
+hiện nếu có khó khăn, vướng mắc, các đơn vị kịp thời báo cáo về Tổng cục Hải
+quan (qua Cục CNTT & Thống kê HQ) để được hướng dẫn, chỉ đạo./.
+ 
+PHỤ
+LỤC I
+VĂN BẢN ĐỀ NGHỊ KẾT NỐI TRAO ĐỔI THÔNG TIN TỚI HỆ THỐNG QUẢN
+LÝ CỬA HÀNG KINH DOANH MIỄN THUẾ CỦA TỔNG CỤC HẢI QUAN
+(Ban hành kèm theo Quyết định số: 2173/QĐ-TCHQ
+ngày 29/6/2017
+của Tổng cục Hải
+quan)
+ 
+<jsontable name="bang_2"> </jsontable>
+ 
+Kính
+gửi: Tổng cục Hải quan
+Tên ngân hàng thương
+mại:
+Địa chỉ:
+Điện thoại:                                          
+ Fax:
+Đề nghị được kết nối,
+trao đổi thông tin tới hệ thống quản lý cửa hàng kinh doanh miễn thuế của Tổng
+cục Hải quan
+Ngày dự kiến kiểm thử
+kết nối:
+Ngày dự kiến kiểm
+kết nối chính thức:
+ 
+<jsontable name="bang_3"> </jsontable>
+ 
+PHỤ LỤC II
+VĂN BẢN ĐỀ NGHỊ DỪNG KẾT NỐI TRAO ĐỔI THÔNG TIN TỚI HỆ THỐNG
+QUẢN LÝ CỬA HÀNG KINH DOANH MIỄN THUẾ CỦA TỔNG CỤC HẢI QUAN
+(Ban
+hành kèm theo Quyết định số: 2173/QĐ-TCHQ
+ngày 29/6/2017
+của Tổng cục Hải
+quan)
+ 
+<jsontable name="bang_4"> </jsontable>
+ 
+Kính
+gửi: Tổng cục Hải quan
+Tên ngân hàng thương
+mại..
+Địa chỉ:
+Điện thoại:                                           
+ Fax:
+Đề nghị được dừng kết
+nối, trao đổi thông tin với hệ thống quản lý cửa
+hàng kinh doanh miễn thuế của Tổng cục Hải quan.
+Ngày dự kiến dừng kết
+nối:
+Lý do:
+ 
+<jsontable name="bang_5"> </jsontable>
+ 
+PHỤ LỤC III
+CHUẨN THÔNG ĐIỆP DỮ LIỆU TRAO ĐỔI GIỮA TỔNG CỤC HẢI QUAN VÀ
+DOANH NGHIỆP KINH DOANH CỬA HÀNG MIỄN THUẾ
+(Ban hành kèm theo Quyết định số: 2173/QĐ-TCHQ
+ngày 29/6/2017
+của Tổng cục Hải
+quan)
+Danh
+mục loại phiếu gửi
+<jsontable name="bang_6"> </jsontable>
+ 
+<jsontable name="bang_7"> </jsontable>
+ 
+<jsontable name="bang_8"> </jsontable>
+
+
+
+
+ 
+<jsontable name="bang_9"> </jsontable>
+ 
+<jsontable name="bang_10"> </jsontable>
+ 
+<jsontable name="bang_11"> </jsontable>
+ 
+<jsontable name="bang_12"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_13"> </jsontable>
+ 
+<jsontable name="bang_14"> </jsontable>
+ 
+<jsontable name="bang_15"> </jsontable>
+Chú thích:
+<jsontable name="bang_16"> </jsontable>
+ 
+<jsontable name="bang_17"> </jsontable>
+ 
+<jsontable name="bang_18"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_19"> </jsontable>
+ 
+<jsontable name="bang_20"> </jsontable>
+ 
+<jsontable name="bang_21"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_22"> </jsontable>
+ 
+<jsontable name="bang_23"> </jsontable>
+ 
+<jsontable name="bang_24"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_25"> </jsontable>
+ 
+<jsontable name="bang_26"> </jsontable>
+ 
+<jsontable name="bang_27"> </jsontable>
+Chú thích:
+<jsontable name="bang_28"> </jsontable>
+ 
+<jsontable name="bang_29"> </jsontable>
+ 
+<jsontable name="bang_30"> </jsontable>
+Chú thích:
+<jsontable name="bang_31"> </jsontable>
+ 
+<jsontable name="bang_32"> </jsontable>
+ 
+<jsontable name="bang_33"> </jsontable>
+Chú thích:
+<jsontable name="bang_34"> </jsontable>
+ 
+<jsontable name="bang_35"> </jsontable>
+ 
+<jsontable name="bang_36"> </jsontable>
+Chú thích:
+<jsontable name="bang_37"> </jsontable>
+ 
+<jsontable name="bang_38"> </jsontable>
+ 
+<jsontable name="bang_39"> </jsontable>
+Chú thích:
+<jsontable name="bang_40"> </jsontable>
+ 
+<jsontable name="bang_41"> </jsontable>
+ 
+<jsontable name="bang_42"> </jsontable>
+Chú thích:
+<jsontable name="bang_43"> </jsontable>
+ 
+<jsontable name="bang_44"> </jsontable>
+ 
+<jsontable name="bang_45"> </jsontable>
+Chú thích:
+<jsontable name="bang_46"> </jsontable>
+ 
+<jsontable name="bang_47"> </jsontable>
+ 
+<jsontable name="bang_48"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_49"> </jsontable>
+ 
+<jsontable name="bang_50"> </jsontable>
+ 
+<jsontable name="bang_51"> </jsontable>
+Chú thích:
+<jsontable name="bang_52"> </jsontable>
+ 
+<jsontable name="bang_53"> </jsontable>
+ 
+<jsontable name="bang_54"> </jsontable>
+Chú thích:
+<jsontable name="bang_55"> </jsontable>
+ 
+<jsontable name="bang_56"> </jsontable>
+ 
+<jsontable name="bang_57"> </jsontable>
+Chú thích:
+<jsontable name="bang_58"> </jsontable>
+ 
+<jsontable name="bang_59"> </jsontable>
+ 
+<jsontable name="bang_60"> </jsontable>
+Chú thích:
+<jsontable name="bang_61"> </jsontable>
+ 
+<jsontable name="bang_62"> </jsontable>
+ 
+<jsontable name="bang_63"> </jsontable>
+Chú thích:
+<jsontable name="bang_64"> </jsontable>
+ 
+<jsontable name="bang_65"> </jsontable>
+ 
+<jsontable name="bang_66"> </jsontable>
+Chú thích:
+<jsontable name="bang_67"> </jsontable>
+ 
+<jsontable name="bang_68"> </jsontable>
+ 
+<jsontable name="bang_69"> </jsontable>
+Chú thích:
+<jsontable name="bang_70"> </jsontable>
+ 
+<jsontable name="bang_71"> </jsontable>
+ 
+<jsontable name="bang_72"> </jsontable>
+Chú thích:
+<jsontable name="bang_73"> </jsontable>
+ 
+ 
+<jsontable name="bang_74"> </jsontable>
+ 
+<jsontable name="bang_75"> </jsontable>
+Chú thích:
+<jsontable name="bang_76"> </jsontable>
+ 
+<jsontable name="bang_77"> </jsontable>
+ 
+<jsontable name="bang_78"> </jsontable>
+Chú thích:
+<jsontable name="bang_79"> </jsontable>
+ 
+<jsontable name="bang_80"> </jsontable>
+ 
+<jsontable name="bang_81"> </jsontable>
+Chú thích:
+<jsontable name="bang_82"> </jsontable>
+ 
+<jsontable name="bang_83"> </jsontable>
+ 
+<jsontable name="bang_84"> </jsontable>
+Chú thích:
+<jsontable name="bang_85"> </jsontable>
+ 
+<jsontable name="bang_86"> </jsontable>
+ 
+<jsontable name="bang_87"> </jsontable>
+Chú thích:
+<jsontable name="bang_88"> </jsontable>
+ 
+<jsontable name="bang_89"> </jsontable>
+ 
+<jsontable name="bang_90"> </jsontable>
+ 
+<jsontable name="bang_91"> </jsontable>
+ 
+<jsontable name="bang_92"> </jsontable>
+ 
+<jsontable name="bang_93"> </jsontable>
+ 
+<jsontable name="bang_94"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_95"> </jsontable>
+ 
+<jsontable name="bang_96"> </jsontable>
+ 
+<jsontable name="bang_97"> </jsontable>
+ 
+Chú thích:
+<jsontable name="bang_98"> </jsontable>
+ 
+<jsontable name="bang_99"> </jsontable>
+ 
+<jsontable name="bang_100"> </jsontable>
+Chú thích:
+<jsontable name="bang_101"> </jsontable>
+ 
+<jsontable name="bang_102"> </jsontable>
+ 
+<jsontable name="bang_103"> </jsontable>
+Chú thích:
+<jsontable name="bang_104"> </jsontable>
+ 
+<jsontable name="bang_105"> </jsontable>
+ 
+<jsontable name="bang_106"> </jsontable>
+ 
+<jsontable name="bang_107"> </jsontable>
+ 
+<jsontable name="bang_108"> </jsontable>
+ 
+<jsontable name="bang_109"> </jsontable>
+ 
+<jsontable name="bang_110"> </jsontable>
+ 
+<jsontable name="bang_111"> </jsontable>
+ 
+<jsontable name="bang_112"> </jsontable>

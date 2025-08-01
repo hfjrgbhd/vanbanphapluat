@@ -1,0 +1,58 @@
+Index: 143787
+Tiêu đề: Quyết định 112/2005/QĐ-UB Ban hành Quy định về địa chỉ IP và tên miền cho Hệ thống mạng tin học của tỉnh Lào Cai
+Loại văn bản: Quyết định
+Số hiệu: 112/2005/QĐ-UB
+Ngày ban hành: 17/03/2005
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Ngọc Kim
+Nơi ban hành: Tỉnh Lào Cai
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC BAN HÀNH QUY ĐỊNH VỀ ĐỊA CHỈ IP VÀ TÊN MIỀN CHO HỆ
+THỐNG MẠNG TIN HỌC CỦA TỈNH LÀO CAI
+ỦY BAN NHÂN DÂN TỈNH LÀO CAI
+Căn cứ luật tổ chức
+HĐND và UBND ngày 26 tháng 11 năm 2003;
+Căn cứ vào Quyết
+định số: 112/2001/QĐ-TTg ngày 25/7/2001 của Thủ tướng Chính Phủ về việc phê
+duyệt Đê án tin học hóa quản lý hành chính Nhà nước giai đoạn 2001-2005;
+Căn cứ vào Công văn
+số: 309/CV-BĐH112 của Ban điều hành Đề án 112 Chính phủ về việc quy định địa
+chỉ IP và tên miền dùng trong hệ thống mạng tin học của tỉnh Lào Cai;
+Theo đề nghị của
+ông Chánh Văn phòng UBND tỉnh Lào Cai;
+QUYẾT ĐỊNH:
+Điều 1. Nay ban hành kèm theo Quyết định này bản "Quy định về
+sử dụng địa chỉ IP và tên miền cho Hệ thống mạng tin học của tỉnh Lào Cai".
+Điều 2. Các ông Chánh Văn phòng UBND tỉnh, Giám đốc các Sở, ban,
+ngành trên địa bàn tỉnh; Chủ tịch UBND các huyện, thành phố; Giám đốc Trung tâm
+Lưu trữ và Tích hợp dữ liệu tỉnh căn cứ Quyết định thi hành.
+Quyết định này có hiệu
+lực kể từ ngày ký.
+ 
+
+<jsontable name="bang_1"> </jsontable>
+
+ 
+QUY ĐỊNH
+VỀ SỬ DỤNG ĐỊA CHỈ IP VÀ TÊN MIỀN CHO HỆ THỐNG MẠNG TIN HỌC
+CỦA TỈNH LÀO CAI
+(Ban hành kèm theo Quyết định số:112/2005/QĐ-UB ngày 17/3/2005 của UBND tỉnh
+Lào Cai)
+I. QUY ĐỊNH VỀ ĐỊA CHỈ
+IP:
+1.1. Các vùng địa chỉ
+truy cập mạng:
+Bao gồm: Lớp mạng dành
+cho truy cập từ xa, lớp mạng dành cho việc kết nối tới các đơn vị khác qua DSLAM,
+hoặc qua Switch L3 3550:
+<jsontable name="bang_2"> </jsontable>
+1.2. Các
+địa chỉ máy tính chủ và Firewall:
+<jsontable name="bang_3"> </jsontable>
+1.3. Địa
+chỉ IP dành cho các đơn vị:
+<jsontable name="bang_4"> </jsontable>

@@ -1,0 +1,96 @@
+Index: 209102
+Tiêu đề: Quyết định 314/QĐ-UBND năm 2018 về Mã định danh các cơ quan, đơn vị tham gia trao đổi văn bản điện tử qua Hệ thống Quản lý văn bản và điều hành của tỉnh Bình Phước
+Loại văn bản: Quyết định
+Số hiệu: 314/QĐ-UBND
+Ngày ban hành: 05/02/2018
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Tiến Dũng
+Nơi ban hành: Tỉnh Bình Phước
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+BAN HÀNH MÃ ĐỊNH DANH CÁC CƠ QUAN, ĐƠN VỊ THAM GIA TRAO ĐỔI VĂN BẢN ĐIỆN
+TỬ QUA HỆ THỐNG QUẢN LÝ VĂN BẢN VÀ ĐIỀU HÀNH CỦA TỈNH BÌNH PHƯỚC
+ỦY BAN NHÂN DÂN TỈNH
+Căn cứ Luật Tổ chức Chính quyền địa
+phương ngày 19/6/2015;
+Căn cứ Luật Công nghệ thông tin ngày
+29/6/2006;
+Căn cứ Thông tư số
+10/2016/TT-BTTTT ngày 01/4/2016 của Bộ Thông tin và Truyền thông ban hành Quy
+chuẩn kỹ thuật quốc gia về cấu trúc Mã định danh và định dạng dữ liệu gói tin
+phục vụ kết nối các hệ thống quản lý văn bản và điều
+hành;
+Xét đề nghị của Sở Thông tin và Truyền thông tại Tờ trình số 50/TTr-STTTT ngày
+25/9/2017,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này Mã định danh
+các cơ quan, đơn vị tham gia trao đổi văn bản điện tử qua Hệ thống Quản lý văn
+bản và điều hành của tỉnh, gồm các Phụ lục I, II, III, IV.
+Mỗi cơ quan, đơn vị được cấp phát một
+Mã định danh như sau:
+V1V2V3.Z1Z2.Y1Y2.H10
+Trong đó:
+1. H10 là mã của
+Ủy ban nhân dân (UBND) tỉnh Bình Phước theo quy định tại
+Thông tư số 10/2016/TT-BTTTT ngày 01/4/2016 của Bộ Thông tin và Truyền thông.
+2. Y1Y2
+xác định các đơn vị cấp 2 là các cơ quan, đơn vị thuộc/trực thuộc UBND tỉnh, bao gồm các sở, ban, ngành; UBND các huyện, thị xã, Y1, Y2 nhận giá trị là một trong các chữ số từ 0 đến 9.
+3. Z1Z2
+xác định các đơn vị cấp 3 là các cơ quan, đơn vị thuộc/trực thuộc UBND các huyện, thị xã và các cơ quan tương đương (cấp phường/xã/thị trấn);
+các cơ quan thuộc/trực thuộc các sở, ban, ngành. Z1, Z2 nhận giá trị là một trong các chữ số từ 0 đến 9.
+4. V1V2V3
+xác định các đơn vị cấp 4 là các cơ quan, đơn vị thuộc/trực thuộc các đơn vị cấp
+3. V1,V2,V3 nhận giá trị
+là một trong các chữ số từ 0 đến 9.
+Điều 2. Mã định danh theo Điều 1 Quyết định này phục vụ
+trao đổi văn bản điện tử giữa các cơ quan, đơn vị thông qua hệ thống Quản lý
+văn bản và điều hành của tỉnh. Trong trường hợp chia tách hoặc sáp nhập đơn vị,
+các cơ quan, đơn vị báo cáo về Sở Thông tin và Truyền thông để tổng hợp, đề xuất
+UBND tỉnh xem xét, cấp mã định danh theo quy định.
+Điều 3. Các ông (bà): Chánh Văn phòng UBND tỉnh; Giám đốc
+Sở Thông tin và Truyền thông; Thủ trưởng các cơ quan, đơn vị, Chủ tịch UBND các
+huyện, thị xã và các đơn vị tại Điều 1 chịu trách nhiệm thi hành Quyết định
+này./.
+(Kèm theo Phụ lục I, II, III, IV)
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+PHỤ LỤC I
+DANH SÁCH MÃ ĐỊNH DANH ĐỐI VỚI CÁC CƠ QUAN,
+ĐƠN VỊ THUỘC/TRỰC THUỘC UBND TỈNH (CƠ QUAN, ĐƠN VỊ CẤP 2)
+(Kèm theo Quyết định số 314/QĐ-UBND
+ngày 05/02/2018 của UBND tỉnh)
+<jsontable name="bang_2"> </jsontable>
+ 
+PHỤ LỤC II
+DANH SÁCH MÃ ĐỊNH DANH ĐỐI VỚI CÁC CƠ
+QUAN, ĐƠN VỊ THUỘC/TRỰC THUỘC SỞ, BAN, NGÀNH (CƠ QUAN, ĐƠN VỊ CẤP 3 THUỘC/TRỰC
+THUỘC CÁC SỞ, BAN, NGÀNH)
+(Kèm theo Quyết định số 314/QĐ-UBND
+ngày 05/02/2018 của UBND tỉnh)
+<jsontable name="bang_3"> </jsontable>
+ 
+PHỤ LỤC III
+DANH SÁCH MÃ ĐỊNH DANH ĐỐI VỚI CÁC CƠ
+QUAN, ĐƠN VỊ THUỘC/TRỰC THUỘC UBND CÁC HUYỆN, THỊ XÃ (CƠ QUAN, ĐƠN VỊ CẤP 3 THUỘC/TRỰC
+THUỘC UBND CÁC HUYỆN, THỊ XÃ)
+(Kèm theo Quyết định số 314/QĐ-UBND
+ngày 05/02/2018 của UBND tỉnh)
+<jsontable name="bang_4"> </jsontable>
+ 
+PHỤ LỤC IV
+DANH SÁCH MÃ ĐỊNH DANH ĐỐI VỚI CÁC CƠ
+QUAN, ĐƠN VỊ THUỘC/TRỰC THUỘC CÁC CƠ QUAN, ĐƠN VỊ CẤP 3 CỦA CÁC SỞ, BAN, NGÀNH
+VÀ UBND CÁC HUYỆN, THỊ XÃ (CƠ QUAN, ĐƠN VỊ CẤP 4)
+(Kèm theo Quyết định số 314/QĐ-UBND
+ngày 05/02/2018 của UBND
+tỉnh)
+<jsontable name="bang_5"> </jsontable>
+Chú thích:
+- Các mã định danh còn lại mà chưa được
+cấp phát có dạng từ 000.xx.xx.H10 đến 999.xx.xx.H10 dùng dự trữ cho các cơ
+quan, đơn vị thuộc/trực thuộc các cơ quan, đơn vị cấp 3 của các Sở, Ban, Ngành
+và UBND huyện, thị xã (cơ quan, đơn vị cấp 4) sau này.

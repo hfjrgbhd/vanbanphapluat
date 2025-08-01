@@ -1,0 +1,204 @@
+Index: 204162
+Tiêu đề: Quyết định 2270/QĐ-TCHQ năm 2018 quy định về định dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp gia công, sản xuất xuất khẩu, chế xuất do Tổng cục trưởng Tổng cục Hải quan ban hành
+Loại văn bản: Quyết định
+Số hiệu: 2270/QĐ-TCHQ
+Ngày ban hành: 09/08/2018
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Công Bình
+Nơi ban hành: Tổng cục Hải quan
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC BAN HÀNH QUY ĐỊNH VỀ ĐỊNH DẠNG THÔNG ĐIỆP DỮ LIỆU TRAO ĐỔI GIỮA
+CƠ QUAN HẢI QUAN VÀ DOANH NGHIỆP GIA CÔNG, SẢN XUẤT XUẤT KHẨU, CHẾ XUẤT
+TỔNG CỤC TRƯỞNG TỔNG CỤC HẢI QUAN
+Căn cứ Luật Giao dịch điện tử số
+51/2005/QH11;
+Căn cứ Luật Công nghệ thông tin số
+67/2006/QH11 ngày 29/06/2006;
+Căn cứ Luật Hải quan số
+54/2014/QH13 ngày 23/6/2014 của Quốc hội;
+Căn cứ Nghị định số 08/2015/NĐ-CP ngày 21/01/2015 của Chính phủ quy định chi tiết
+và biện pháp thi hành Luật Hải quan về thủ tục hải quan,
+kiểm tra, giám sát kiểm
+soát hải quan;
+Căn cứ Nghị định số 59/2018/NĐ-CP ngày 20/04/2018 sửa đổi, bổ
+sung một số điều của Nghị định số 08/2015/NĐ-CP
+ngày 21/01/2015 của Chính phủ quy định chi tiết và biện
+pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát
+hải quan;
+Căn cứ Thông tư số 38/2015/TT-BTC
+ngày 25/3/2015 của Bộ Tài chính Quy định về thủ tục hải quan; kiểm tra, giám
+sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa
+xuất khẩu, nhập khẩu;
+Căn cứ Thông tư số 39/2018/TT-BTC
+ngày 20/04/2018 sửa đổi, bổ sung một số điều tại Thông tư số 38/2015/TT-BTC
+ngày 25/03/2015 của Bộ trưởng Bộ Tài chính quy định về thủ tục hải quan; kiểm
+tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với
+hàng hóa xuất khẩu, nhập khẩu;
+Căn cứ Quyết định số
+65/2015/QĐ-TTg ngày 17/12/2015 quy định chức năng, nhiệm vụ và cơ cấu tổ chức của
+Tổng cục Hải quan trực thuộc Bộ Tài chính;
+Xét đề nghị của Cục trưởng Cục
+Công nghệ thông tin và Thống kê Hải quan,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo quyết định này “Quy định về định
+dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp gia
+công, sản xuất xuất khẩu, chế xuất”.
+Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày
+ký và thay thế Quyết định số 2228/QĐ-TCHQ ngày 05/07/2017 của Tổng cục Hải quan
+về định dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp
+gia công, sản xuất xuất khẩu, chế xuất.
+Điều 3. Cục trưởng Cục Công nghệ thông tin và Thống kê Hải
+quan; Cục trưởng Cục Hải quan tỉnh, thành phố chịu trách nhiệm thi hành Quyết định
+này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+VỀ ĐỊNH DẠNG THÔNG ĐIỆP DỮ LIỆU TRAO ĐỔI GIỮA CƠ QUAN HẢI QUAN VÀ DOANH
+NGHIỆP GIA CÔNG, SẢN XUẤT XUẤT KHẨU, CHẾ XUẤT
+(Ban hành kèm theo Quyết định số 2270/QĐ-TCHQ ngày 09 tháng 8 năm 2018 của Tổng
+cục trưởng Tổng cục Hải quan)
+Chương I
+QUY ĐỊNH CHUNG
+Điều 1. Phạm vi
+điều chỉnh
+Quy định này quy định về định dạng
+thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp gia công, sản
+xuất xuất khẩu, chế xuất.
+Điều 2. Đối tượng
+áp dụng
+Định dạng thông điệp dữ liệu được áp dụng thống nhất trong việc xây dựng hệ thống thông
+tin của cơ quan Hải quan với hệ thống thông tin của doanh
+nghiệp gia công, sản xuất xuất khẩu, chế xuất.
+Điều 3. Định dạng
+dữ liệu trao đổi thông tin
+Ngôn ngữ XML được áp dụng để trao đổi thông tin giữa hệ thống thông tin của cơ quan hải quan và
+hệ thống thông tin của doanh nghiệp gia công, sản xuất xuất khẩu,
+chế xuất.
+XML (eXtensible Markup Language - Ngôn ngữ đánh dấu mở rộng): là một bộ quy luật về cách, chia một tài liệu ra làm nhiều phần, rồi
+đánh dấu và ráp các phần khác nhau lại để dễ nhận diện.
+Thành phần của một thông điệp XML: là một khối tạo thành thông điệp XML bắt đầu bằng một
+thẻ mở và kết thúc bằng thẻ đóng cùng tên.
+Thuộc tính của một thành phần: cung cấp thông tin bổ sung về thành phần đó và luôn
+được đặt bên trong thẻ của thành phần đó.
+Một thông điệp XML trao đổi dữ liệu
+điện tử giữa hệ thống thông tin của cơ quan Hải quan và hệ thống thông tin của
+doanh nghiệp được gọi là hoàn chỉnh và hợp lệ nếu nó không vi phạm các quy tắc
+về cú pháp và cấu trúc các thông điệp dữ liệu tại Phụ lục của Quy định này.
+Chương II
+TỔ CHỨC THỰC HIỆN
+Điều 4. Trách nhiệm
+của Cục CNTT và Thống kê Hải quan
+- Chủ trì trong xây dựng, nâng cấp, vận
+hành hệ thống thông tin cho phép tổ chức, cá nhân có hoạt động gia công, sản xuất
+hàng hóa xuất khẩu, chế xuất;
+- Trực tiếp đảm bảo kỹ thuật, hoạt động
+của hệ thống thông tin triển khai tại Tổng cục Hải quan;
+- Tuyên truyền, phổ biến đến các
+doanh nghiệp gia công, sản xuất xuất khẩu, chế xuất, xây dựng phần mềm đáp ứng
+quy định về định dạng thông điệp dữ liệu để thực hiện truyền nhận, xử lý dữ liệu
+với cơ quan Hải quan.
+Điều 5. Các quy định
+khác
+Các cục Hải quan tỉnh, thành phố, căn
+cứ vào điều kiện thực tế tại đơn vị mình:
+- Tuyên truyền, phổ biến quy định tạm
+thời về định dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh
+nghiệp;
+- Chủ động áp dụng các biện pháp khuyến
+khích, tạo thuận lợi cho các doanh nghiệp trong việc xây dựng phần mềm kết nối,
+trao đổi xử lý dữ liệu với hệ thống thông tin hải quan.
+Các vấn đề vướng mắc phát sinh khi thực
+hiện đề nghị phản ánh về Cục CNTT và Thống kê Hải quan - Tổng cục Hải quan để
+được hướng dẫn./.
+ 
+PHỤ LỤC
+CHUẨN KẾT NỐI TRAO ĐỔI THÔNG TIN GIỮA HỆ
+THỐNG CỦA CƠ QUAN HẢI QUAN VÀ HỆ THỐNG CỦA DOANH NGHIỆP GIA CÔNG, SẢN XUẤT XUẤT
+KHẨU VÀ CHẾ XUẤT
+(Ban hành kèm theo Quyết định số 2270/QĐ-TCHQ ngày 09/8/2018 của
+Tổng cục Hải quan)
+1. Tiêu chuẩn
+chung
+- Phương thức kết nối: Doanh
+nghiệp thực hiện trao đổi thông tin (Request, Response) qua địa chỉ Web Service
+được cơ quan Hải quan công bố trên mạng internet.
+- Kiểu thông điệp trao đổi:
+XML DataFormat.
+- Phương thức mã hóa dữ liệu thông điệp: Base 64 Encoding
+2. Chuẩn thông
+điệp
+<jsontable name="bang_2"> </jsontable>
+2.1. Quy định
+mã Phụ kiện hợp đồng gia công
+<jsontable name="bang_3"> </jsontable>
+2.2. Chuẩn XML
+khi trao đổi với Hải quan
+<jsontable name="bang_4"> </jsontable>
+2.3. Chuẩn XML
+khi Doanh nghiệp hỏi phản hồi
+<jsontable name="bang_5"> </jsontable>
+2.4. Chuẩn XML
+khi Hải quan trả phản hồi
+<jsontable name="bang_6"> </jsontable>
+2.5. Thông báo
+cơ sở sản xuất, nơi lưu giữ NL, VT, Máy móc thiết bị và SP xuất khẩu
+<jsontable name="bang_7"> </jsontable>
+2.6. Hợp Đồng
+Gia Công
+<jsontable name="bang_8"> </jsontable>
+2.7. Định mức
+gia công
+<jsontable name="bang_9"> </jsontable>
+2.8. Phụ kiện
+hợp đồng gia công
+<jsontable name="bang_10"> </jsontable>
+2.9. Thông tin
+tiêu hủy gia công
+<jsontable name="bang_11"> </jsontable>
+2.10. Danh mục
+nguyên liệu SXXK
+<jsontable name="bang_12"> </jsontable>
+2.11. Danh mục
+sản phẩm SXXK
+<jsontable name="bang_13"> </jsontable>
+2.12. Định mức
+SXXK
+<jsontable name="bang_14"> </jsontable>
+2.13. Thông
+tin tiêu hủy SXXK
+<jsontable name="bang_15"> </jsontable>
+2.14. Danh mục
+hàng hóa đưa vào
+<jsontable name="bang_16"> </jsontable>
+2.15. Danh mục
+hàng hóa đưa ra
+<jsontable name="bang_17"> </jsontable>
+2.16. Định mức
+chế xuất
+<jsontable name="bang_18"> </jsontable>
+2.17. Phiếu nhập
+kho
+<jsontable name="bang_19"> </jsontable>
+2.18. Phiếu xuất
+kho
+<jsontable name="bang_20"> </jsontable>
+2.19. Báo cáo
+quyết toán SXXK
+<jsontable name="bang_21"> </jsontable>
+2.20. Báo cáo
+chốt tồn SXXK
+<jsontable name="bang_22"> </jsontable>
+2.21. Báo cáo
+chốt tồn Gia công
+<jsontable name="bang_23"> </jsontable>
+2.22. Báo cáo
+quyết toán gia công
+<jsontable name="bang_24"> </jsontable>
+2.23. Báo cáo
+máy móc thiết bị
+<jsontable name="bang_25"> </jsontable>

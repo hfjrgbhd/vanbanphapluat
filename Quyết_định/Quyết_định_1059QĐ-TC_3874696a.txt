@@ -1,0 +1,409 @@
+Index: 219680
+Tiêu đề: Quyết định 1059/QĐ-TCHQ năm 2017 Quy định tạm thời về định dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp kinh doanh cảng, kho, bãi đối với Quản lý hàng hóa tại cảng biển do Tổng cục trưởng Tổng cục Hải quan ban hành
+Loại văn bản: Quyết định
+Số hiệu: 1059/QĐ-TCHQ
+Ngày ban hành: 29/03/2017
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Công Bình
+Nơi ban hành: Tổng cục Hải quan
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ
+VIỆC BAN HÀNH QUY ĐỊNH TẠM THỜI VỀ ĐỊNH DẠNG THÔNG ĐIỆP DỮ LIỆU TRAO ĐỔI GIỮA
+CƠ QUAN HẢI QUAN VÀ DOANH NGHIỆP KINH DOANH CẢNG, KHO, BÃI ĐỐI VỚI QUẢN LÝ HÀNG
+HÓA TẠI CẢNG BIỂN
+TỔNG CỤC TRƯỞNG TỔNG CỤC HẢI QUAN
+Căn cứ Luật Giao dịch điện tử số 51/2005/QH11
+ngày 29/11/2005 của Quốc hội;
+Căn cứ Luật Công nghệ thông tin số 67/2006/QH11
+ngày 29/06/2006 của Quốc hội;
+Căn cứ Luật Hải quan số 54/2014/QH13
+ngày 23/6/2014 của Quốc hội;
+Căn cứ Nghị định số 08/2015/NĐ-CP ngày
+21/01/2015 của Chính phủ quy định chi tiết và biện pháp thi hành Luật Hải quan
+về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan;
+Căn cứ Thông tư số 38/2015/TT-BTC ngày
+25/3/2015 của Bộ Tài chính Quy định về thủ tục hải quan; kiểm tra, giám sát hải
+quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa xuất khẩu,
+nhập khẩu;
+Căn cứ Quyết định số 65/2015/QĐ-TTg
+ngày 17/12/2015 quy định chức năng, nhiệm vụ và cơ cấu tổ chức của Tổng cục Hải
+quan trực thuộc Bộ Tài chính;
+Xét đề nghị của Cục trưởng Cục Công nghệ
+thông tin và Thống kê Hải quan,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo quyết định này “Quy định tạm thời về định
+dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp kinh
+doanh cảng, kho, bãi đối với Quản lý hàng hóa tại cảng biển”.
+Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.
+Điều 3. Cục trưởng Cục Công nghệ thông tin và Thống kê Hải quan; Cục
+trưởng Cục Hải quan tỉnh, thành phố chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+VỀ
+VIỆC BAN HÀNH QUY ĐỊNH TẠM THỜI VỀ ĐỊNH DẠNG THÔNG ĐIỆP DỮ LIỆU TRAO ĐỔI GIỮA
+CƠ QUAN HẢI QUAN VÀ DOANH NGHIỆP KINH DOANH CẢNG, KHO, BÃI ĐỐI VỚI QUẢN LÝ HÀNG
+HÓA TẠI CẢNG BIỂN
+(Ban
+hành kèm theo Quyết định số 1059/QĐ-TCHQ ngày 29 tháng 2
+năm 2017 của Tổng cục trưởng Tổng cục Hải quan)
+Chương 1.
+QUY
+ĐỊNH CHUNG
+Điều 1. Phạm
+vi điều chỉnh
+Quy định này quy định tạm thời về định
+dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp kinh
+doanh cảng, kho, bãi phục vụ quản lý hàng hóa tại cảng biển.
+Điều 2. Quy định
+áp dụng
+Định dạng thông điệp dữ liệu được áp dụng
+thống nhất trong việc xây dựng hệ thống thông tin của cơ quan Hải
+quan với hệ thống thông tin của doanh nghiệp kinh doanh cảng, kho, bãi.
+Điều 3. Định
+dạng dữ liệu trao đổi thông tin
+Ngôn ngữ XML được áp dụng để trao đổi
+thông tin giữa hệ thống thông tin của cơ quan hải quan và hệ thống thông tin của
+doanh nghiệp kinh doanh cảng.
+XML (eXtensible Markup Language - Ngôn
+ngữ đánh dấu mở rộng): là một bộ quy luật về cách chia một tài liệu ra làm nhiều
+phần, rồi đánh dấu và ráp các phần khác nhau lại để dễ nhận diện.
+Thành phần của một thông điệp XML: Là
+một khối tạo thành thông điệp XML bắt đầu bằng 1 thẻ mở, và kết thúc bằng thẻ
+đóng cùng tên, theo công thức.
+Thuộc tính của 1 thành phần: cung cấp thông tin
+bổ sung về thành phần đó và luôn được đặt bên trong thẻ của thành phần đó.
+Một thông điệp XML trao đổi dữ liệu điện
+tử hệ thống thông tin của cơ quan hải quan và hệ thống thông tin của doanh nghiệp
+kinh doanh cảng được gọi là hoàn chỉnh và hợp lệ nếu nó không vi phạm
+các quy tắc về cú pháp và cấu trúc các thông điệp dữ liệu tại quy định này.
+Chi tiết về chuẩn kết nối trao đổi
+thông tin giữa hệ thống Hải quan với Hệ thống của doanh nghiệp kinh doanh cảng,
+kho, bãi được quy định tại Phụ lục kèm theo Quy định này.
+Chương 2.
+TỔ
+CHỨC THỰC HIỆN
+Điều 4. Trách nhiệm của
+Tổng cục Hải quan (Cục CNTT & Thống kê HQ)
+- Phối hợp với các Cục hải quan địa
+phương, doanh nghiệp kinh doanh cảng, kho, bãi trong việc xây dựng phần mềm tiếp
+nhận và tổ chức vận hành hệ thống truyền nhận, xử lý dữ liệu của hệ thống
+này với các định dạng thông điệp dữ liệu tạm thời.
+- Tuyên truyền, phổ biến đến các doanh
+nghiệp kinh doanh cảng xây dựng phần mềm có đủ năng lực công nghệ thông tin về
+các định dạng thông điệp dữ liệu để thực hiện truyền nhận, xử lý dữ liệu với cơ
+quan hải quan;
+- Thông báo các phiên bản cập nhật mới
+của định dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh nghiệp
+kinh doanh cảng, kho, bãi khi có phát sinh thay đổi;
+- Xây dựng phần mềm tiếp nhận, tổ chức
+vận hành hệ thống truyền nhận, xử lý dữ liệu của cơ quan Hải quan.
+Điều 5. Trách nhiệm của
+Cục Hải quan tỉnh, thành phố
+Các Cục Hải quan tỉnh, thành phố có
+trách nhiệm thông báo cho doanh nghiệp kinh doanh cảng, kho, bãi trên địa bàn về
+việc:
+- Bảo đảm bí mật về tên, mật khẩu và các thông
+tin có liên quan đến việc trao đổi, xử lý thông tin được cơ quan Hải quan cấp;
+- Không sử dụng các phần mềm bất hợp
+pháp và các hành vi xâm hại khác làm hư hỏng hệ thống máy tính và dữ liệu của
+cơ quan Hải quan;
+- Xây dựng phần mềm tiếp nhận, tổ chức
+vận hành hệ thống truyền nhận, xử lý dữ liệu của doanh nghiệp kinh doanh cảng.
+Điều 6. Các quy định
+khác
+Các cục Hải quan tỉnh, thành phố, căn cứ vào điều
+kiện thực tế tại đơn vị mình:
+- Tuyên truyền, phổ biến quy định tạm
+thời về định dạng thông điệp dữ liệu trao đổi giữa cơ quan Hải quan và doanh
+nghiệp kinh doanh cảng;
+- Chủ động áp dụng các biện pháp khuyến
+khích, tạo thuận lợi cho các doanh nghiệp kinh doanh cảng trong việc xây dựng
+phần mềm kết nối, trao đổi xử lý dữ liệu với hệ thống thông tin Hải quan.
+Các vấn đề vướng mắc phát sinh khi thực
+hiện đề nghị phản ánh về Cục Công nghệ thông tin và Thống kê Hải quan - Tổng cục
+Hải quan để được hướng dẫn./.
+ 
+
+
+
+
+PHỤ
+LỤC 
+CHUẨN KẾT NỐI TRAO ĐỔI THÔNG TIN GIỮA HỆ THỐNG HẢI QUAN VỚI
+HỆ THỐNG CỦA DOANH NGHIỆP KINH DOANH CẢNG, KHO, BÃI
+(Ban
+hành kèm theo Quyết định số 1059/QĐ-TCHQ ngày 29 tháng 3 năm
+2017 của Tổng cục trưởng
+Tổng cục Hải
+quan)
+Phần I
+PHƯƠNG
+THỨC KẾT NỐI TRAO ĐỔI THEO GÓI DỮ LIỆU
+1. Tiêu chuẩn
+chung
+- Phương thức kết nối: Hải
+quan thực hiện trao đổi thông tin (Request, Response) qua
+địa chỉ Web Service được doanh nghiệp kinh doanh cảng publish ra
+Internet.
+- Phương thức xác thực
+thông điệp: XML Signature (Doanh nghiệp cảng/kho/bãi phải cung cấp
+thông tin chữ ký số sử dụng để thực hiện các nghiệp vụ xác thực, bảo mật).
+- Kiểu thông điệp trao đổi: XML
+DataFormat.
+- Phương thức nén dữ liệu thông điệp: Base 64
+Encoding.
+- Yêu cầu kỹ thuật về cơ chế trao đổi:
+o Yêu cầu về giao thức kết nối trao đổi
+thông tin: đóng gói SOAP trao đổi qua https.
+o Yêu cầu về thời gian response khi nhận
+được request từ hệ thống của cơ quan Hải quan: 5 giây, sau khoảng
+thời gian này nếu hệ thống của cơ quan Hải quan không nhận được phản hồi sẽ tiếp
+tục request thêm 2 lần nữa, nếu 2 lần này vẫn không nhận được response
+trong khoảng thời gian nêu trên sẽ tiến hành các biện pháp cảnh báo và ngăn chặn
+thao tác nghiệp vụ đối với các thông tin liên quan đến cảng.
+o Yêu cầu tiếp nhận được thông điệp của
+cơ quan Hải quan với kích thước dữ liệu tối đa: 4Mb.
+- Yêu cầu cơ sở dữ liệu lưu trữ dữ liệu: Oracle
+2.
+Chuẩn thông điệp
+<jsontable name="bang_2"> </jsontable>
+2.1. Chuẩn XML khi Hải
+quan gửi thông tin cho Doanh nghiệp cảng/kho/bãi/kho/bãi
+<jsontable name="bang_3"> </jsontable>
+2.2. Chuẩn XML khi
+Doanh nghiệp cảng/kho/bãi/kho/bãi trả phản hồi cho Hải quan
+<jsontable name="bang_4"> </jsontable>
+2.3. Thông tin Hải
+quan gửi Doanh nghiệp cảng/kho/bãi/kho/bãi danh sách container (nhập/xuất) đủ điều
+kiện qua KVGS
+<jsontable name="bang_5"> </jsontable>
+2.4. Thông tin Hải
+quan gửi thông tin thay đổi trạng thái tờ khai đủ điều kiện qua KVGS
+<jsontable name="bang_6"> </jsontable>
+2.5. Thông tin Hải
+quan gửi thông tin thay đổi container đủ điều kiện qua KVGS
+<jsontable name="bang_7"> </jsontable>
+2.6. Doanh nghiệp cảng/kho/bãi/kho/bãi
+trả phản hồi cho Hải quan
+<jsontable name="bang_8"> </jsontable>
+3. Quy trình
+trao đổi thông điệp
+- Thông điệp sử dụng chuẩn XML.
+- Chuẩn thông điệp gửi được hệ thống hải
+quan gửi đến các webservice nhận của các cảng. Chuẩn thông điệp gửi được chia
+thành các loại theo từng nội dung dữ liệu gửi.
+- Chuẩn thông điệp phản hồi được hệ thống
+các webservice nhận của cảng phản hồi cho hệ thống hải quan khi nhận được thông
+điệp gửi. Chuẩn thông điệp phản hồi chứa các thông tin đã nhận thành công hoặc
+có lỗi.
+3.1. Sơ đồ
+
+3.2. Mô tả
+● Hệ thống hải quan:
+o Có nhiệm vụ lấy thông tin nghiệp vụ hải quan
+đóng gói thành các thông điệp theo chuẩn được mô tả ở mục trên.
+o Trong thông điệp đóng gói đã điền các thông
+tin header và thông tin nghiệp vụ hải quan.
+o Sau khi đóng gói xong thông điệp thì tiến
+hành ký bằng chữ ký số.
+o Kết quả ký được mã hóa Base64 và tiến
+hành gửi thông điệp đến địa chỉ web service tiếp nhận cảng.
+● Web service tiếp nhận
+cảng:
+o Tiến hành tiếp nhận thông điệp của hệ thống hải
+quan gửi đến. 
+o Giải mã Base 64. 
+o Kiểm tra chuẩn XML. 
+o Lấy các thông tin header, thông tin chữ ký số.
+
+o Kiểm tra chữ ký số. 
+o Kiểm tra thông tin.
+■ Nếu không có lỗi thì
+tiến hành cập nhật thông tin vào trong database thông điệp, tiến hành ký thông
+điệp và đóng thông điệp trả lời là đã nhận thành công.
+■ Nếu có lỗi thì sẽ
+đóng thông điệp báo lỗi theo chuẩn ở trên rồi tiến hành ký thông điệp và gửi phản
+hồi về hệ thống hải quan.
+Lưu ý: Việc nhận thông điệp của Hải
+quan và gửi thông điệp phản hồi cho Hải quan phải thực hiện trong một phiên làm
+việc.
+● Cơ sở lưu trữ thông điệp:
+o Chứa các thông tin thông điệp tiếp nhận, trả
+lời và các thông tin về hệ thống như kiểu, loại thông điệp...
+o Bảng lưu trữ thông điệp tiếp nhận (MSG_INBOX).
+<jsontable name="bang_9"> </jsontable>
+o Bảng lưu trữ thông điệp trả lời (MSG_OUTBOX).
+<jsontable name="bang_10"> </jsontable>
+● Database nghiệp
+vụ:
+o Chứa các bảng thông tin nghiệp vụ của cảng. 
+● Phần mềm nghiệp vụ
+o Các chức năng khai thác nghiệp vụ của cảng.
+4. Mô tả webservice
+
+Phần II
+PHƯƠNG
+THỨC KẾT NỐI TRAO ĐỔI THEO LÔ HÀNG
+1. Tiêu chuẩn
+chung
+- Phương thức kết nối: Doanh
+nghiệp cảng/kho/bãi thực hiện trao đổi thông tin (Request, Response) qua địa chỉ
+Web Service được Hải quan publish ra Internet.
+- Phương thức xác thực thông điệp: XML
+Signature.
+- Kiểu thông điệp trao đổi: XML
+DataFormat.
+- Phương thức nén dữ liệu thông điệp:
+Base 64 Encoding.
+2. Chuẩn
+thông điệp
+<jsontable name="bang_11"> </jsontable>
+2.1.
+Chuẩn XML khi trao đổi với Hải quan
+<jsontable name="bang_12"> </jsontable>
+2.2.
+Chuẩn XML khi Doanh nghiệp cảng/kho/bãi/kho/bãi hỏi phản hồi
+<jsontable name="bang_13"> </jsontable>
+2.3.
+Chuẩn XML khi Hải quan trả phản hồi 
+<jsontable name="bang_14"> </jsontable>
+2.4.
+Thông tin Sơ đồ vị trí xếp dỡ (Do Cảng/Kho/Bãi gửi thông tin đến HQ)
+<jsontable name="bang_15"> </jsontable>
+2.5.
+Thông tin Hàng hóa xếp dỡ xuống cảng/kho/bãi (Cảng/kho/bãi truyền yêu cầu lấy
+thông tin)
+<jsontable name="bang_16"> </jsontable>
+2.6.
+Thông tin Hàng hóa xếp dỡ xuống cảng/kho/bãi (Phản hồi trả về cho Cảng/Kho/Bãi
+danh sách container)
+<jsontable name="bang_17"> </jsontable>
+2.7. Thông tin Hàng
+hóa xếp dỡ xuống cảng/kho/bãi (Phản hồi trả về cho Cảng/Kho/Bãi danh sách hàng
+kiện)
+<jsontable name="bang_18"> </jsontable>
+2.8.
+Thông tin Hàng hóa xếp dỡ xuống cảng/kho/bãi (Phản hồi trả về cho Cảng/Kho/Bãi
+danh sách hàng rời)
+<jsontable name="bang_19"> </jsontable>
+2.9.
+Thông tin Hàng hóa soi chiếu trước (Cảng/kho/bãi truyền yêu cầu lấy thông tin)
+<jsontable name="bang_20"> </jsontable>
+2.10.
+Thông tin Hàng hóa soi chiếu (Phản hồi trả về cho Cảng/Kho/Bãi danh sách container)
+<jsontable name="bang_21"> </jsontable>
+2.11.
+Thông tin Danh sách container hạ bãi/vào cảng (Do Cảng/Kho/Bãi gửi thông tin
+đến HQ)
+<jsontable name="bang_22"> </jsontable>
+2.12.
+Thông tin Danh sách hàng kiện hạ bãi/vào cảng (Do Cảng/Kho/Bãi gửi thông tin
+đến HQ)
+<jsontable name="bang_23"> </jsontable>
+2.13.
+Thông tin Danh sách hàng rời hạ bãi/vào cảng (Do Cảng/Kho/Bãi gửi thông tin đến
+HQ)
+<jsontable name="bang_24"> </jsontable>
+ 
+2.14.
+Thông tin Sửa Danh sách container/hàng rời/hàng kiện hạ bãi/vào cảng (Do Cảng/Kho/Bãi
+gửi thông tin đến HQ)
+<jsontable name="bang_25"> </jsontable>
+2.15.
+Thông tin Hủy Danh sách container hạ bãi/vào cảng (Do Cảng/Kho/Bãi gửi thông
+tin đến HQ)
+<jsontable name="bang_26"> </jsontable>
+2.16.
+Thông tin Hủy Danh sách hàng kiện/hàng rời hạ bãi/vào cảng (Do Cảng/Kho/Bãi gửi
+thông tin đến HQ)
+<jsontable name="bang_27"> </jsontable>
+2.17.
+Thông tin Danh sách container sai khác (Do Cảng/Kho/Bãi gửi thông tin đến HQ)
+<jsontable name="bang_28"> </jsontable>
+2.18.
+Thông tin Danh sách hàng kiện/hàng rời sai khác (Do Cảng/Kho/Bãi gửi thông tin
+đến HQ)
+<jsontable name="bang_29"> </jsontable>
+2.19.
+Thông tin thay đổi trạng thái hàng hóa (container rút hàng/đóng hàng vào container)
+(Do Cảng/Kho/Bãi gửi thông tin đến HQ)
+<jsontable name="bang_30"> </jsontable>
+2.20.
+Thông tin Container (nhập/xuất) qua KVGS (Do Cảng/Kho/Bãi gửi thông tin đến HQ)
+<jsontable name="bang_31"> </jsontable>
+2.21.
+Thông tin Container (nhập/xuất) qua KVGS không cần chứng từ HQ (Do Cảng/Kho/Bãi
+gửi thông tin đến HQ) 
+<jsontable name="bang_32"> </jsontable>
+2.22.
+Thông tin hàng hóa (hàng kiện) (nhập/xuất) qua KVGS (Do Cảng/Kho/Bãi gửi thông
+tin đến HQ)
+<jsontable name="bang_33"> </jsontable>
+2.23.
+Thông tin hàng hóa (hàng rời) (nhập/xuất) qua KVGS (Do Cảng/Kho/Bãi gửi thông
+tin đến HQ)
+<jsontable name="bang_34"> </jsontable>
+2.24.
+Thông tin (nhập/xuất) đủ điều kiện qua KVGS (Truyền yêu cầu lấy thông tin theo
+số tờ khai) (Do Cảng/Kho/Bãi gửi thông tin yêu cầu đến HQ)
+<jsontable name="bang_35"> </jsontable>
+2.25.
+Thông tin (nhập/xuất) đủ điều kiện qua KVGS (Truyền yêu cầu lấy thông tin theo
+số container) (Do Cảng/Kho/Bãi gửi thông tin yêu cầu đến HQ)
+<jsontable name="bang_36"> </jsontable>
+2.26.
+Thông tin (nhập/xuất) đủ điều kiện qua KVGS (Truyền yêu cầu lấy thông tin theo
+số vận đơn/số định danh hàng hóa) (Do Cảng/Kho/Bãi gửi thông tin yêu cầu đến
+HQ)
+<jsontable name="bang_37"> </jsontable>
+2.27.
+Thông tin HQ trả về cho DN danh sách container (nhập/xuất) đủ điều kiện qua
+KVGS
+<jsontable name="bang_38"> </jsontable>
+2.28.
+Thông tin HQ trả về cho DN kiểm tra trạng thái của tờ khai (nhập/xuất) lần cuối
+trước khi ra khỏi cổng
+<jsontable name="bang_39"> </jsontable>
+2.29.
+Thông tin HQ trả về cho DN thông tin hàng kiện (nhập/xuất) đủ điều kiện qua
+KVGS 
+<jsontable name="bang_40"> </jsontable>
+2.30.
+Thông tin HQ trả về cho DN thông tin hàng rời (nhập/xuất) đủ điều kiện qua KVGS
+
+<jsontable name="bang_41"> </jsontable>
+2.31.
+Thông tin tàu nhập cảnh/xuất cảnh (Cảng/Kho/Bãi gửi thông tin hỏi HQ)
+<jsontable name="bang_42"> </jsontable>
+2.32.
+Thông tin HQ trả về cho DN thông tin tàu nhập cảnh/xuất cảnh 
+<jsontable name="bang_43"> </jsontable>
+2.33.
+Thông tin hỏi kết quả thông điệp đã gửi thành công tới hệ thống HQ (Cảng/Kho/Bãi
+gửi thông tin hỏi HQ)
+<jsontable name="bang_44"> </jsontable>
+2.34.
+Thông tin HQ trả về cho DN thông tin đã gửi thành công
+<jsontable name="bang_45"> </jsontable>
+2.35.
+Thông tin tách ghép đơn vị tính hàng hóa theo số vận đơn cho hàng kiện
+<jsontable name="bang_46"> </jsontable>
+2.36.
+Danh mục hình thức getin và getout hàng nhập/xuất
+<jsontable name="bang_47"> </jsontable>
+3. Quy trình
+trao đổi thông điệp
+- Thông điệp sử dụng chuẩn XML.
+- Chuẩn thông điệp gửi, được Doanh
+nghiệp cảng/kho/bãi gửi đến webservice nhận của Hải quan. Chuẩn thông điệp gửi,
+được chia thành các loại theo từng nội dung dữ liệu gửi.
+- Chuẩn thông điệp phản hồi, được hệ
+thống webservice nhận của Hải quan phản hồi cho Doanh nghiệp cảng/kho/bãi khi
+nhận được thông điệp gửi. Chuẩn thông điệp phản hồi, chứa các thông tin đã nhận
+thành công hoặc có lỗi.

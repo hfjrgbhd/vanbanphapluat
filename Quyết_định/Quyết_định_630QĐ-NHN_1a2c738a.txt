@@ -1,0 +1,121 @@
+Index: 219566
+Tiêu đề: Quyết định 630/QĐ-NHNN năm 2017 về Kế hoạch áp dụng giải pháp về an toàn bảo mật trong thanh toán trực tuyến và thanh toán thẻ ngân hàng do Ngân hàng Nhà nước Việt Nam ban hành
+Loại văn bản: Quyết định
+Số hiệu: 630/QĐ-NHNN
+Ngày ban hành: 31/03/2017
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Kim Anh
+Nơi ban hành: Ngân hàng Nhà nước Việt Nam
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+BAN HÀNH KẾ HOẠCH ÁP DỤNG CÁC GIẢI PHÁP VỀ AN TOÀN BẢO MẬT TRONG THANH
+TOÁN TRỰC TUYẾN VÀ THANH TOÁN THẺ NGÂN HÀNG
+THỐNG ĐỐC NGÂN HÀNG NHÀ NƯỚC
+Căn cứ Luật Ngân hàng Nhà nước Việt
+Nam số 46/2010/QH12 ngày 16 tháng 6 năm 2010;
+Căn cứ Nghị định số 16/2017/NĐ-CP
+ngày 17 tháng 02 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn
+và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam;
+Căn cứ Thông tư số 35/2016/TT-NHNN
+ngày 29 tháng 12 năm 2016 của Ngân hàng Nhà nước quy định an toàn, bảo mật cho
+việc cung cấp dịch vụ ngân hàng trên Internet;
+Xét đề nghị của Cục trưởng Cục
+Công nghệ thông tin,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này Kế hoạch áp dụng
+giải pháp về an toàn bảo mật trong thanh toán trực tuyến và thanh toán thẻ ngân
+hàng.
+Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày
+ký ban hành.
+Điều 3. Chánh Văn phòng, Cục trưởng Cục Công nghệ thông
+tin và Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân
+hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng
+quản trị, Chủ tịch Hội đồng thành viên, Tổng giám đốc (Giám đốc) các tổ chức
+tín dụng, chi nhánh ngân hàng nước ngoài, các tổ chức cung ứng dịch vụ trung
+gian thanh toán chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+KẾ HOẠCH
+ÁP
+DỤNG CÁC GIẢI PHÁP VỀ AN TOÀN BẢO MẬT TRONG THANH TOÁN TRỰC TUYẾN VÀ THANH TOÁN
+THẺ NGÀNH NGÂN HÀNG
+(Ban hành kèm theo Quyết định số 630/QĐ-NHNN ngày 31 tháng 03 năm 2017 của Thống đốc Ngân hàng Nhà nước)
+A. MỤC TIÊU
+- Tăng cường vai trò quản lý nhà nước
+của Ngân hàng Nhà nước đối với công tác an ninh CNTT và dịch vụ, tiện ích thanh
+toán trực tuyến, thanh toán thẻ.
+- Nâng cao chất lượng quản lý rủi ro
+CNTT và tăng cường an ninh bảo mật các dịch vụ ngân hàng trực tuyến và thanh
+toán thẻ của các tổ chức tín dụng, chi nhánh ngân hàng nước
+ngoài và tổ chức cung ứng dịch vụ trung gian thanh toán.
+B. NHIỆM VỤ VÀ LỘ
+TRÌNH
+I. Đối với các tổ chức tín
+dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ trung gian thanh toán
+1. Triển khai áp dụng các giải pháp công nghệ xác thực mới trong thanh toán trực tuyến
+trên Internet (Internet Banking, Mobile Banking)
+Căn cứ phân loại giao dịch theo hạn mức
+tại Phụ lục 01 đính kèm, từ 01/01/2019 các tổ chức cung ứng dịch vụ
+thanh toán, trung gian thanh toán trên mạng Internet phải triển khai áp dụng
+các giải pháp xác thực tối thiểu như sau:
+<jsontable name="bang_2"> </jsontable>
+Ghi chú:
+- Biện pháp xác thực giao dịch loại D
+có thể xác thực giao dịch loại A, B, C.
+- Biện pháp xác thực giao dịch loại C
+có thể xác thực giao dịch loại A, B.
+- Biện pháp xác thực giao dịch loại B
+có thể xác thực giao dịch loại A.
+- Trường hợp các đơn vị sử dụng các
+biện pháp xác thực khác các loại trên thì báo cáo Ngân hàng Nhà nước (qua Cục
+Công nghệ thông tin) trước khi áp dụng.
+2. Triển khai áp dụng các giải pháp giảm thiểu rủi ro trong thanh toán
+Các tổ chức cung ứng dịch vụ thanh
+toán thẻ phải triển khai các giải pháp giảm thiểu rủi ro theo lộ trình như sau:
+<jsontable name="bang_3"> </jsontable>
+3. Trong quá trình triển khai, nếu có
+khó khăn, vướng mắc, các đơn vị báo cáo về Ngân hàng Nhà nước (qua Cục Công nghệ
+thông tin) để phối hợp xử lý.
+II. Đối với các đơn vị Ngân hàng
+Nhà nước
+1. Vụ Truyền thông phối hợp với các đơn vị liên quan thực hiện công tác truyền thông đến người
+dân, doanh nghiệp hỗ trợ hiệu quả cho việc áp dụng các tiêu chuẩn, các giải
+pháp xác thực trong thanh toán trực tuyến và thanh toán thẻ.
+2. Vụ Thanh toán có trách nhiệm phối
+hợp với Cục Công nghệ thông tin theo dõi, giám sát và kiểm tra việc triển khai
+Kế hoạch này.
+3. Cục Công nghệ thông tin có trách
+nhiệm theo dõi, đôn đốc thực hiện việc áp dụng. Định kỳ hằng năm hoặc đột xuất (khi cần thiết) tổng hợp tình hình báo cáo Thống đốc NHNN.
+ 
+<jsontable name="bang_4"> </jsontable>
+ 
+
+PHỤ LỤC 01:
+PHÂN LOẠI GIAO DỊCH
+<jsontable name="bang_5"> </jsontable>
+ 
+PHỤ LỤC 02:
+CÁC GIẢI PHÁP XÁC THỰC GIAO DỊCH TRỰC TUYẾN
+<jsontable name="bang_6"> </jsontable>
+ 
+
+
+
+
+
+
+
+
+
+
+
+1
+Phân loại giao dịch tham khảo tại Phụ lục 01.
+
+
+2
+Chi tiết về các giải pháp xác thực tham khảo tại Phụ lục 02.

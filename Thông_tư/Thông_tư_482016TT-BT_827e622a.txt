@@ -1,0 +1,1343 @@
+Index: 221974
+Tiêu đề: Thông tư 48/2016/TT-BTNMT quy định kỹ thuật cơ sở dữ liệu địa lý tỷ lệ 1:250.000 do Bộ Tài nguyên và Môi trường ban hành
+Loại văn bản: Thông tư
+Số hiệu: 48/2016/TT-BTNMT
+Ngày ban hành: 28/12/2016
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Thị Phương Hoa
+Nơi ban hành: Bộ Tài nguyên và Môi trường
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG
+TƯ
+QUY
+ĐỊNH KỸ THUẬT CƠ SỞ DỮ LIỆU ĐỊA LÝ TỶ LỆ 1:250.000
+Căn cứ Nghị định số 21/2013/NĐ-CP ngày
+04 tháng 3 năm 2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu
+tổ chức của Bộ Tài nguyên và Môi trường;
+Căn cứ Nghị định số 45/2015/NĐ-CP ngày
+06 tháng 5 năm 2015 của Chính phủ về hoạt động đo đạc và bản đồ;
+Theo đề nghị của Cục trưởng Cục Đo đạc
+và Bản đồ Việt Nam, Vụ trưởng Vụ Khoa học và Công nghệ, Vụ trưởng Vụ Pháp chế;
+Bộ trưởng Bộ Tài nguyên và Môi trường
+ban hành Thông tư quy định kỹ thuật cơ sở dữ liệu địa lý tỷ lệ 1:250.000.
+Điều 1. Phạm vi điều
+chỉnh
+Thông tư này quy định các chỉ tiêu kỹ
+thuật cơ sở dữ liệu địa lý tỷ lệ 1:250.000, bao gồm: hệ quy chiếu tọa độ, cấu
+trúc nội dung, yêu cầu về trình bày dữ liệu, lược đồ GML trong phân phối dữ liệu.
+Điều 2. Đối tượng áp
+dụng
+Thông tư này áp dụng đối với cơ quan nhà
+nước, tổ chức, cá nhân liên quan đến việc xây dựng, cập nhật, sử dụng cơ sở dữ
+liệu địa lý tỷ lệ 1:250.000.
+Điều 3. Hệ quy chiếu
+tọa độ
+Hệ quy chiếu tọa độ cơ sở dữ liệu địa
+lý tỷ lệ 1:250.000 quy định tại Phụ lục 7 Quy chuẩn kỹ thuật quốc gia về chuẩn
+thông tin địa lý cơ sở ban hành kèm theo Thông tư số 02/2012/TT-BTNMT ngày 19
+tháng 3 năm 2012 của Bộ trưởng Bộ Tài nguyên và Môi trường (QCVN 42:2012/BTNMT)
+và Thông tư số 973/2001/TT-TCĐC ngày 20 tháng 6 năm 2001 của Tổng cục trưởng Tổng
+cục Địa chính (nay là Bộ Tài nguyên và Môi trường) về hướng dẫn áp dụng Hệ quy
+chiếu và Hệ tọa độ quốc gia VN-2000.
+Điều 4. Cấu trúc nội
+dung
+1. Mô hình cấu trúc nội dung
+dữ liệu không gian và thuộc tính dữ liệu địa lý tỷ lệ 1:250.000 quy định tại Phụ
+lục 1 ban hành kèm theo Thông tư này.
+2. Chỉ tiêu nội dung dữ liệu không
+gian và thuộc tính dữ liệu địa lý tỷ lệ 1:250.000 quy định tại Phụ lục 2 ban
+hành kèm theo Thông tư này.
+3. Siêu dữ liệu địa lý tỷ lệ 1:250.000
+được lập thành tệp cho từng kiểu đối tượng địa lý, lớp đối tượng địa lý trừ những
+lớp rỗng và gói dữ liệu cơ sở dữ liệu địa lý tỷ lệ 1:250.000. Cấu trúc và tiêu
+chí thu nhận thông tin siêu dữ liệu được quy định tại Phụ lục 8 ban hành kèm
+theo QCVN 42: 2012/BTNMT.
+4. Chất lượng và hướng dẫn xây dựng chất
+lượng dữ liệu địa lý tỷ lệ 1:250.000 quy định tại Phụ lục 3 ban hành kèm theo Thông
+tư này.
+5. Mô hình khái niệm dữ liệu không
+gian, mô hình khái niệm dữ liệu thời gian quy định tại các Phụ lục 3, 4 và 5 của
+QCVN 42: 2012/BTNMT.
+Điều 5. Yêu cầu về
+trình bày dữ liệu
+1. Lược đồ, danh mục, chỉ thị trình
+bày đối tượng địa lý quy định tại Phụ lục 10 ban hành kèm theo QCVN 42:2012/BTNMT.
+2. Màu sắc và ký hiệu trình bày đối tượng
+địa lý ở tỷ lệ 1:250.000 phải đảm bảo thống nhất với trình bày các đối tượng địa
+lý cùng loại trong hệ thống cơ sở dữ liệu quốc gia.
+Điều 6. Lược đồ GML
+trong phân phối dữ liệu
+Lược đồ GML trong phân phối dữ liệu địa
+lý tỷ lệ 1:250.000 quy định tại Phụ lục 4 ban hành kèm theo Thông tư này.
+Điều 7. Hiệu lực thi
+hành
+Thông tư này có hiệu lực thi hành kể từ
+ngày 15 tháng 02 năm 2017.
+Điều 8. Tổ chức thực
+hiện
+1. Các Bộ, cơ quan ngang Bộ, cơ quan
+thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và
+các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+2. Cục Đo đạc và Bản đồ Việt Nam, Bộ
+Tài nguyên và Môi trường có trách nhiệm hướng dẫn và kiểm tra việc thực hiện Thông
+tư này.
+Trong quá trình thực hiện nếu có vướng
+mắc, các cơ quan nhà nước, tổ chức, cá nhân kịp thời phản ánh về Bộ Tài nguyên
+và Môi trường để xem xét, quyết định./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+PHỤ
+LỤC 1
+MÔ HÌNH CẤU TRÚC NỘI DUNG DỮ LIỆU KHÔNG GIAN VÀ THUỘC
+TÍNH DỮ LIỆU ĐỊA LÝ TỶ LỆ 1:250.000
+(Ban
+hành kèm theo Thông tư số 48/2016/TT-BTNMT ngày 28 tháng 12 năm 2016 của Bộ trưởng
+Bộ Tài nguyên và Môi trường)
+1. Dữ liệu địa lý tỷ lệ 1:250.000
+(NenDiaLy250N)
+
+Hình 1
+<jsontable name="bang_2"> </jsontable>
+ 
+<jsontable name="bang_3"> </jsontable>
+2. Cơ sở đo đạc (CoSoDoDac)
+
+Hình 2
+<jsontable name="bang_4"> </jsontable>
+ 
+<jsontable name="bang_5"> </jsontable>
+3. Biên giới quốc gia-Địa giới hành
+chính (BienGioiDiaGioi)
+
+Hình 3.1
+
+Hình 3.2
+
+Hình 3.3
+<jsontable name="bang_6"> </jsontable>
+ 
+<jsontable name="bang_7"> </jsontable>
+ 
+<jsontable name="bang_8"> </jsontable>
+ 
+<jsontable name="bang_9"> </jsontable>
+4. Địa hình (DiaHinh)
+
+Hình 4
+<jsontable name="bang_10"> </jsontable>
+ 
+<jsontable name="bang_11"> </jsontable>
+5. Thủy hệ
+
+Hình 5.1
+
+Hình 5.2
+<jsontable name="bang_12"> </jsontable>
+
+Hình 5.3
+<jsontable name="bang_13"> </jsontable>
+ 
+<jsontable name="bang_14"> </jsontable>
+
+Hình 5.4
+<jsontable name="bang_15"> </jsontable>
+ 
+<jsontable name="bang_16"> </jsontable>
+ 
+<jsontable name="bang_17"> </jsontable>
+ 
+<jsontable name="bang_18"> </jsontable>
+
+Hình 5.5
+<jsontable name="bang_19"> </jsontable>
+ 
+<jsontable name="bang_20"> </jsontable>
+ 
+<jsontable name="bang_21"> </jsontable>
+6. Giao Thông (GiaoThong)
+
+Hình 6.1
+ 
+
+Hình 6.2
+<jsontable name="bang_22"> </jsontable>
+ 
+<jsontable name="bang_23"> </jsontable>
+
+Hình 6.3
+<jsontable name="bang_24"> </jsontable>
+ 
+<jsontable name="bang_25"> </jsontable>
+ 
+<jsontable name="bang_26"> </jsontable>
+ 
+<jsontable name="bang_27"> </jsontable>
+
+Hình 6.4
+<jsontable name="bang_28"> </jsontable>
+7. Dân cư-Công trình hạ tầng
+(DanCuCoSoHaTang)
+
+Hình 7.1
+<jsontable name="bang_29"> </jsontable>
+
+Hình 7.2
+
+Hình 7.3
+<jsontable name="bang_30"> </jsontable>
+
+Hình 7.4
+<jsontable name="bang_31"> </jsontable>
+ 
+<jsontable name="bang_32"> </jsontable>
+
+Hình 7.5
+<jsontable name="bang_33"> </jsontable>
+
+Hình 7.6
+<jsontable name="bang_34"> </jsontable>
+8. Phủ bề mặt
+
+Hình 8
+<jsontable name="bang_35"> </jsontable>
+ 
+<jsontable name="bang_36"> </jsontable>
+ 
+PHỤ
+LỤC 2
+CHỈ TIÊU NỘI DUNG DỮ LIỆU KHÔNG GIAN VÀ THUỘC TÍNH DỮ LIỆU
+ĐỊA LÝ TỶ LỆ 1:250.000
+(Ban
+hành kèm theo Thông tư số 48/2016/TT-BTNMT ngày 28
+tháng 12 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường)
+I. Quy định chung
+1. Nguyên tắc thu nhận đối tượng không
+gian
+a) Thu nhận từ các dữ liệu địa lý, bản đồ
+địa hình và các dữ liệu bản đồ khác mới nhất tính đến thời điểm thi công; có độ
+chính xác bằng hoặc cao hơn dữ liệu địa
+lý tỷ lệ 1:250.000.
+b) Trong trường hợp cập nhật mới có thể sử
+dụng ảnh máy bay, ảnh vệ tinh có độ phân giải phù hợp hoặc đo vẽ trực tiếp.
+c) Nguyên tắc chọn bỏ và khái quát đối tượng
+không gian:
+- Đảm bảo tính đầy đủ, độ chính xác theo quy định
+tại Khoản 3, 4 Mục này và quy định chi tiết tại Mục II Phụ lục này cho từng đối
+tượng.
+- Ưu tiên chọn các đối tượng có tính đặc trưng,
+tiêu biểu, có ý nghĩa quan trọng, có độ chính xác cao hơn; đảm bảo phản
+ánh đúng sự phân bố, trạng thái và các quan hệ của các đối tượng địa lý khác
+nhau.
+- Các chỉ tiêu lựa chọn theo diện tích, chiều
+dài, chiều rộng, mật độ cho từng đối tượng địa lý quy định tại Mục II Phụ lục
+này.
+- Khi khái quát hình dạng các đối tượng hình
+tuyến cần giữ lại các khúc uốn có đường kính ≥75m; các đối tượng
+vùng có chiều dài cạnh góc ≥75m.
+- Đường giao thông cũng như các đối tượng hình
+tuyến khác không được trùng vào đường bờ nước hoặc Tim dòng chảy. Trong trường
+hợp chúng quá gần có thể xê dịch cách Tim dòng chảy hoặc Đường bờ nước 50m.
+d) Kiểu hình học (geo) của từng kiểu đối
+tượng địa lý tuân theo quy định mô hình cấu trúc dữ liệu địa lý tỷ lệ 1:250.000
+tại Phụ lục 1; trong Phụ lục 1, mục “geo” nếu quy định 2 hoặc 3 kiểu dữ liệu GM_Point, GM_Curve,
+GM_Surface thì thuộc tính từng kiểu đối tượng trong danh sách giá trị được quy định
+cụ thể tại Mục II Phụ lục này.
+2. Nguyên tắc thu nhận
+thuộc tính
+a) Thuộc tính và các quan hệ gán cho mỗi
+kiểu đối tượng địa lý được quy định cụ thể tại Phụ lục 1 và chỉ tiêu nội dung
+quy định tại Mục II của Phụ lục này.
+b) Các thông tin thuộc tính đảm bảo mô tả
+đúng đặc trưng, phân loại các đối tượng địa lý; đảm bảo mới nhất, chính xác và
+có nguồn gốc rõ ràng.
+c) Thuộc tính “ten” của đối tượng địa lý
+bao gồm cả yếu tố chung và riêng của địa danh. Địa danh không được viết tắt.
+d) Thuộc tính “ten” của tất cả các đối tượng
+địa lý được thu nhận và chuẩn hóa theo các tài liệu và thứ tự ưu tiên sau:
+- Các văn bản quy phạm pháp luật quy định về
+thành lập, giải thể, gia nhập hoặc điều chỉnh địa giới hành chính các cấp.
+- Các Danh mục địa danh hành chính; Danh mục
+dân cư, sơn văn, thủy văn, kinh tế - xã hội; Danh mục địa danh biển đảo; Danh mục
+sông liên tỉnh, ngoại tỉnh do Bộ Tài nguyên và Môi trường ban hành.
+- Các Danh mục khác do cơ quan Nhà nước có thẩm
+quyền ban hành (nếu có).
+- Trường hợp không thể thu thập đủ tài liệu nêu
+trên thì cho phép thu nhận từ tài liệu khác do các Sở, ngành ở địa phương cung
+cấp, Niên giám thống kê mới nhất. Khi đó, địa
+danh phải được chuẩn hóa theo Thông tư số 23/2011/TT-BTNMT ngày 06 tháng 7 năm
+2011 của Bộ trưởng Bộ Tài nguyên và Môi trường ban hành Quy chuẩn kỹ thuật quốc
+gia về chuẩn hóa địa danh phục vụ công tác thành lập bản đồ (QCVN 37:
+2011/BTNMT).
+- Trường hợp các địa danh không thống nhất giữa
+các tài liệu trên phải chuẩn hóa theo QCVN 37:2011/BTNMT.
+đ) Thuộc tính ten đường giao
+thông:
+- Thuộc tính ten cho từng tuyến đường bộ
+theo quyết định đặt tên và Danh mục tên đường do Bộ Giao thông Vận tải, UBND, Hội
+đồng nhân dân cấp tỉnh, huyện ban hành.
+- Đoạn đường tim đường bộ có nhiều loại đường bộ
+trùng nhau (ví dụ: một đường phố đồng thời là đường quốc lộ, đường tỉnh...) thì
+thu nhận các thuộc tính: Ten, tenTuyen1, tenTuyen2,
+tenTuyen3. Trong đó:
+thuộc tính ten là tên phố hoặc tên đường do địa phương quản lý; thuộc
+tính tenTuyen1 là tên đường
+quốc lộ; thuộc tính tenTuyen2 là tên đường tỉnh; thuộc tính tenTuyen3 là tên đường
+huyện.
+3. Nguyên tắc thu nhận biên
+giới quốc gia và
+địa giới hành chính
+a) Thu nhận tất cả các đối tượng địa lý
+liên quan đến đường biên giới quốc gia và địa giới hành chính đảm bảo tính trọn
+vẹn lãnh thổ quốc gia và đơn vị hành chính các cấp.
+b) Các đối tượng không gian và thuộc tính
+của đường biên giới quốc gia và địa giới hành chính phải được thu nhận theo
+pháp luật hiện hành.
+4. Nguyên tắc thu nhận đối
+tượng Đoạn tim đường bộ
+a) Thu nhận tất cả Đoạn tim đường bộ có
+chiều dài ≥2,5km. Không
+thu nhận thuộc tính Đoạn tim đường bộ khi có chiều dài <2,5km và thuộc tính
+khi đó được khái quát vào Đoạn tim đường bộ liền kề.
+b) Các Đoạn tim đường bộ cùng thuộc tính
+phải liên tục kể cả đoạn qua sông có mặt nước, qua cầu, điểm dân cư và các đối
+tượng độc lập khác.
+c) Chỗ giao nhau của các Đoạn tim đường bộ
+(ngã ba, ngã tư..) được phép chồng ký hiệu để đảm bảo tính liên tục của đường
+giao thông. Tại các điểm này có một đỉnh.
+d) Thuộc tính loaiDuongBo: được phân loại
+theo mục đích sử dụng. Chỉ tiêu cụ thể quy định tại Mục II Phụ lục này.
+d) Thuộc tính DoRong: là độ rộng của Nền
+đường và lề đường tương ứng với Đoạn tim đường bộ; giá trị độ rộng lấy chẵn mét và
+theo số liệu do Bộ Giao thông Vận tải công bố hoặc theo kết quả đo đạc thực tế tại thời điểm
+thi công; Độ rộng của Đoạn tim đường bộ qua cầu, hầm, đập tổng hợp vào độ rộng
+của đường bộ đi qua.
+đ) Thuộc tính loaiChatLieuTraiMat
+- Thuộc tính loaiChatLieuTraiMat được xác định
+cho từng đoạn đường bộ đang sử dụng khi có chiều dài ≥2,5km; Trường
+hợp chất liệu trải mặt thay đổi trên đoạn < 2,5km được khái quát vào đoạn Tim
+đường bộ liền kề có chiều dài lớn hơn; thông tin chất liệu trải mặt theo tài liệu
+của Bộ Giao thông Vận tải hoặc Sở Giao thông Vận tải ở địa phương; nếu không có
+phải điều tra thực địa.
+- Chất liệu trải mặt không xác định cho các đoạn
+đường bộ đang xây dựng.
+e) Thuộc tính loaiHienTrangSuDung bao gồm:
+đang sử dụng và đang xây dựng.
+g) Thuộc tính loaiKetCau: thu nhận đoạn
+đường vừa đê (thuộc tính Trên đê); đoạn đường trên cao là đường không cùng mức
+với các đường trên mặt đất, còn lại là thuộc tính loại Khác.
+5. Nguyên tắc thu nhận Tim dòng chảy
+a) Thu nhận đường trung tuyến giữa 2 đường
+bờ nước của sông, suối, kênh, mương có chiều dài ≥2,5km. Sông, suối,
+kênh, mương phải là đối tượng đường liên tục, không đứt đoạn. Mỗi nhánh sông,
+suối, kênh mương có tên riêng phải là đối tượng riêng biệt.
+b) Tim dòng chảy phải bắt liền vào Đường
+bờ nước. Tại các điểm bắt nối phải có một nude.
+c) Đoạn Tim dòng chảy đi qua Hồ chứa phải
+vẽ liên tục không ngắt để đảm bảo tính liên tục của dòng chảy sông, suối. Phân
+biệt đoạn qua hồ chứa bằng nude.
+d) Thu nhận hướng Tim dòng chảy theo đúng
+hiện trạng dòng chảy tự nhiên.
+II. Chỉ tiêu nội dung
+1. Cơ sở đo đạc
+<jsontable name="bang_37"> </jsontable>
+2. Biên giới quốc gia và địa giới hành
+chính
+<jsontable name="bang_38"> </jsontable>
+3. Địa hình
+<jsontable name="bang_39"> </jsontable>
+
+- Áp dụng kiểu dữ liệu không gian GM_Curve.
+
+
+
+
+Miệng núi lửa
+
+
+EB12
+
+
+- Thu nhận vị trí trung tâm
+  toàn bộ đối tượng này và thu nhận độ cao, tên gọi nếu có.
+- Áp dụng kiểu dữ liệu không gian GM_Point.
+
+
+
+
+Địa hình
+  núi đá
+
+
+EB13
+
+
+- Thu nhận vùng là có bề mặt địa hình
+  chủ yếu là núi
+  đá. Chỉ thu nhận khu vực có diện tích ≥1.5km2.
+- Áp dụng kiểu dữ liệu không gian
+  GM_Surface.
+
+
+
+
+Sườn đứt
+  gãy
+
+
+EB15
+
+
+- Thu nhận vị trí địa hình bị đứt gãy
+  không theo quy luật của dáng đất tự nhiên có độ dài ≥1km.
+- Áp dụng kiểu dữ liệu không gian GM_Curve.
+
+
+
+
+Vách đứng
+
+
+EB18
+
+
+- Thu nhận vị trí của địa hình, nơi đỉnh
+  vách đá dựng đứng, không thể biểu thị được bằng đường bình độ, có độ dài ≥1km.
+- Áp dụng kiểu dữ liệu không gian GM_Curve và
+  không thu nhận tỷ cao.
+
+
+
+
+Địa hình cắt
+  xẻ nhân tạo
+
+
+EB21
+
+
+- Thu nhận vị trí nơi địa hình bị cắt
+  xẻ nhân tạo thành vách, tầng bậc do xây dựng các công trình (trừ công trình
+  giao thông, thủy lợi) có độ dài ≥1km.
+- Áp dụng kiểu dữ liệu không gian GM_Curve.
+
+
+
+
+Đường bình
+  độ
+
+
+ 
+
+
+- Lựa chọn khoảng cao đều trên cơ sở
+  phân vùng địa hình Việt Nam như sau:
+. Vùng đồng bằng là địa hình có độ dốc
+  không quá 3° Đồng bằng Bắc bộ và đồng bằng Nam bộ có độ cao không quá 25m, đồng
+  bằng ven biển miền trung có độ cao 45 đến 50m, đồng bằng vùng Đông Nam bộ có
+  độ cao 120 đến 150m.
+. Vùng đồi là vùng phần lớn địa hình
+  có độ dốc khoảng 3° đến 15°, độ cao không quá 200m.
+. Vùng núi thấp là vùng địa hình có
+  độ dốc từ 15° đến 20°, độ cao từ 200-800m.
+. Vùng núi trung bình là vùng địa
+  hình có độ dốc từ 20° đến
+  30°, độ cao từ 800-2500m.
+. Cao nguyên là địa hình vùng núi có
+  bề mặt tương đối bằng phẳng hoặc gợn sóng đôi khi có đồi. Diện tích rộng có độ
+  cao 500m trở lên.
+. Vùng núi cao là vùng có độ dốc
+  trên 30°, độ cao trên 2500m.
+
+
+
+
+Đường bình
+  độ
+
+
+EA03
+
+
+- Thu nhận chỏm bình độ có đường kính ≥125m; các
+  chỏm bình độ có đường kính <125m và cách nhau 7m có cùng độ cao được phép
+  gộp; những đỉnh núi quan trọng có đường kính <125m phải thu nhận
+  điểm độ cao.
+- Khái quát đường bình độ giữ lại các
+  khe chính, các khe không được chọn phải nhập vào địa hình dương. Giữ lại các
+  khe có chiều rộng ≥125m. Trường
+  hợp cần thiết để mô tả đúng địa hình cho phép thu nhận khe có chiều rộng
+  ≤125m và được
+  phép xê dịch lên phía địa hình dương để mô tả đúng đặc trưng của địa hình
+  nhưng không được quá ½ khoảng cao đều.
+- Đường bình độ không được cắt nhau,
+  Đường bình độ phải thể hiện phù hợp
+  với Tim dòng chảy. Phản ánh mức độ chia cắt loại địa hình. Đường bình độ khi
+  đi qua sông suối phải có 1 đỉnh vào sông suối và điểm đó phải là điểm nhọn nhất
+  của đường bình độ tại đó.
+- Khoảng cao đều đường bình độ cơ bản
+  được quy định như sau trên cơ sở phân vùng địa hình Việt Nam:
+
+<jsontable name="bang_40"> </jsontable>
+
+
+
+
+
+
+Cơ bản
+
+
+ 
+
+
+Đường bình độ có các độ cao 20m,
+  40m, 100 m. Chỉ tiêu cụ thể cần được chỉ ra cho từng khu vực trong Dự án hoặc
+  Thiết kế kỹ thuật - Dự toán (TKKT-DT).
+
+
+
+
+Nửa khoảng
+  cao đều
+
+
+ 
+
+
+Đường bình độ có giá trị tương ứng bằng
+  ½ khoảng cao đều cơ bản; dùng để thể hiện khu vực địa hình mà đường bình độ
+  cơ bản chưa thể hiện hết được dáng đất. Thường là những nơi mà khoảng cách giữa
+  2 bình độ cơ bản cách xa nhau hoặc nơi địa hình cắt xẻ phức tạp. Chỉ tiêu này
+  cần được chỉ ra cụ thể cho từng khu vực trong TKKT-DT.
+
+
+
+
+Phụ
+
+
+ 
+
+
+Đường bình độ có giá trị bằng ¼ khoảng
+  cao đều cơ bản. Áp dụng trường
+  hợp đường bình độ cơ bản và đường bình độ nửa khoảng cao đều chưa mô tả đủ
+  chi tiết đặc trưng bề mặt địa hình. Chỉ tiêu này cần được chỉ ra cụ thể cho từng
+  khu vực trong TKKT-DT.
+
+
+
+
+Nháp
+
+
+ 
+
+
+Đường bình độ vẽ có tính chất mô tả
+  khái quát dáng đất ở các địa hình khu vực khai thác, địa hình cát khô, khu vực
+  cửa sông, lạch...). Chỉ tiêu này cần được chỉ ra cụ thể cho từng khu vực
+  trong TKKT-DT.
+
+
+
+
+Đường bình độ sâu
+
+
+EA04
+
+
+- Thu nhận các đường bình độ sâu như
+  sau: 5, 10, 20, 50, 100, 200, 300, 400, 500, 700, 1000, 1500, 2500, 3000, 4000 mét.
+- Thu nhận chỏm bình độ sâu có đường
+  kính ≥125m; các
+  chỏm bình độ có đường kính <125m cách nhau 75m được phép gộp; cách nhau xa
+  hơn thì thu nhận điểm độ sâu.
+
+
+
+
+4. Thủy hệ
+
+
+
+
+Biển
+
+
+Đối tượng trừu tượng bao gồm: Biển,
+  Vịnh - vũng
+
+
+
+
+Biển
+
+
+LC03
+
+
+- Thu nhận vị trí điểm trung tâm và
+  gán tên cho các đối tượng này. Vị trí điểm trung tâm của biển, vũng, vịnh được xác
+  định trên cơ sở phạm vi tương đối của biển, vũng, vịnh dựa vào các tài liệu bản
+  đồ và mô tả từ các tài liệu địa lý có nguồn gốc rõ ràng.
+- Áp dụng kiểu dữ liệu không gian GM_Point.
+
+
+
+
+Vịnh - vũng
+
+
+LC06
+
+
+
+
+Đảo
+
+
+LC 04
+
+
+- Thu nhận tất cả các đảo có diện tích
+  ≥0.03km2
+  áp dụng kiểu dữ liệu không gian GM_Surface. Thu nhận vùng trên cơ sở xác định
+  đường bờ nước các đảo, cồn, cù lao, hòn, đá, đảo san hô (gọi chung là đảo)
+  như sau: trường hợp có vết đường bờ thì xác định vị trí vết đường bờ; Trường
+  hợp không có vết đường bờ
+  được xác định là mép nước thủy triều cao nhất tại thời điểm thu nhận.
+- Trường hợp các đảo có diện tích
+  <0.03km2 áp dụng kiểu dữ liệu không gian GM_Point. Chỉ
+  thu nhận khi đảo làm biên giới quốc gia, địa giới hành chính, đảo có tính định
+  hướng và khu vực có nhiều đảo; khu vực có nhiều đảo, đá nhỏ có mật độ dày cho
+  phép chọn bỏ nhưng phải đảm bảo phạm vi và mật độ phân bố; không được gộp,
+  ghép các đảo.
+
+
+
+
+Quần đảo
+
+
+LC09
+
+
+Khoanh vùng tất cả các quần đảo có
+  tên, bao gồm: tổng thể các đảo thành phần kể cả các bộ phận của đảo, các vùng
+  nước tiếp liền và các thành phần tự nhiên khác có liên quan với nhau đến mức
+  tạo thành về thực thể thống nhất về địa lí, kinh tế và chính trị, hay được
+  coi như thế về mặt lịch sử. Thu nhận thuộc tính “tên” theo Danh mục địa danh biển
+  đảo do Bộ Tài nguyên và Môi trường ban hành.
+Áp dụng kiểu dữ liệu GM_Surface.
+
+
+
+
+Cửa sông
+
+
+LC08
+
+
+- Trường hợp sông đổ ra biển: thu nhận
+  vị trí giao điểm của đường nối giữa 2 điểm tiếp giáp giữa đường bờ biển và đường
+  bờ sông suối nơi đổ ra biển với Tim dòng chảy tương ứng.
+- Trường hợp cửa sông đổ vào hồ: thu
+  nhận vị trí giao điểm của đường nối giữa 2 điểm tiếp giáp giữa đường bờ hồ và
+  đường bờ sông suối nơi đổ vào hồ với Tim dòng chảy sông tương ứng.
+- Trường hợp cửa biển: thu nhận vị trí
+  trung tâm khu vực cửa biển.
+- Thuộc tính “ten” bao gồm cả danh từ
+  chung đi kèm (nếu có).
+- Áp dụng kiểu dữ liệu không gian
+  không gian GM_Point.
+
+
+
+
+Bãi dưới nước
+
+
+ 
+
+
+Đối tượng trìu tường gồm: Bãi đá dưới
+  nước, Rạn san hô, Bãi cỏ rong.
+
+
+
+
+Bãi đá dưới
+  nước
+
+
+LC01
+
+
+- Khu vực hình thành từ các đá độc lập,
+  bãi đá ngoài biển. Thu nhận vùng từ đường khoanh bao ranh giới ngoài cùng phạm
+  vi phân bố có diện
+  tích ≥1,5km2.
+- Các Bãi đá dưới nước <1,5km2
+  thu nhận khi có liên quan đến chủ quyền lãnh thổ, biên giới quốc gia, địa giới
+  hành chính.
+- Phân biệt loại hiện trạng: nổi,
+  chìm, nửa chìm nửa nổi.
+- Áp dụng kiểu dữ liệu không gian
+  không gian GM_Surface.
+
+
+
+
+Rạn san hô
+
+
+LC07
+
+
+- Khu vực có các quần thể san hô. Thu
+  nhận vùng theo ranh giới ngoài cùng phạm vi phân bố san hô có diện tích ≥ 1,5km2.
+- Các Rạn san hô <1,5km2
+  thu nhận khi có liên quan đến chủ quyền lãnh thổ, biên giới quốc gia, địa giới
+  hành chính.
+- Phân biệt loại hiện trạng: nổi,
+  chìm, nửa chìm nửa nổi.
+- Áp dụng kiểu dữ liệu không gian
+  không gian GM_Surface.
+
+
+
+
+Bãi cỏ rong,
+  tảo
+
+
+LC10
+
+
+- Khu vực có Bãi cỏ rong, tảo ngoài biển.
+  Thu nhận theo ranh giới ngoài cùng phạm vi phân bố cỏ rong, tảo
+  có diện tích ≥1,5km2.
+- Các Bãi cỏ rong, tảo <1,5km2
+  thu nhận khi có liên quan đến chủ quyền lãnh thổ, biên giới quốc gia, địa giới
+  hành chính.
+- Áp dụng kiểu dữ liệu không gian
+  GM_Surface.
+
+
+
+
+Bãi bồi
+
+
+LD01
+
+
+- Bãi bồi bao gồm bãi bồi ven sông, cù
+  lao trên sông, bãi bồi ven biển và cù lao trên biển. Thu nhận trên cơ sở phân
+  loại và tài liệu do Tổng cục Quản lý đất đai cung cấp. Thu nhận các cù lao
+  trên sông, cù lao trên biển theo chỉ tiêu thu nhận Đảo;
+- Thu nhận ranh giới giới hạn các bãi
+  bồi ven sông, ven biển có diện tích ≥1,5km2.
+- Các bãi bồi, cù lao trên sông
+  <1,5km2
+  thu nhận khi có liên quan đến biên giới quốc gia, địa giới hành chính.
+- Thu nhận thuộc tính Loại bãi bồi:
+  cát, bùn, sỏi, đá sỏi và khác; Thu nhận tên các bãi bồi ven sông, biển và cù
+  lao trên sông, biển.
+- Áp dụng kiểu dữ liệu không gian
+  GM_Surface.
+
+
+
+
+Biến đổi dòng chảy
+
+
+ 
+
+
+Đối tượng trừu tượng bao gồm: Ghềnh,
+  Thác.
+
+
+
+
+Ghềnh
+
+
+LD02
+
+
+- Thu nhận Ghềnh nổi tiếng có giá trị
+  kinh tế cấp tỉnh, quốc gia; là địa vật xác định biên giới quốc gia, địa giới
+  hành chính các cấp.
+- Áp dụng kiểu dữ liệu không gian GM_Curve khi
+  ghềnh dài ≥500m. Thu
+  nhận tại vị trí bắt đầu và kết thúc của đoạn ghềnh và phải trùng với Tim dòng
+  chảy.
+- Áp dụng kiểu dữ liệu không gian GM_Point khi đoạn
+  sông có ghềnh dài <500m.
+
+
+
+
+Thác
+
+
+LD03
+
+
+- Thu nhận đường nối 2 bờ sông, suối tại
+  vị trí cao nhất nơi nước đổ xuống khi thay đổi độ cao đột ngột;
+- Thác trên sông có độ rộng ≥125m áp dụng
+  kiểu dữ liệu không gian GM_Curve.
+- Thu nhận Thác trên sông có độ rộng
+  nhỏ hơn <125m là danh lam thắng cảnh nổi tiếng có giá trị kinh tế cấp tỉnh,
+  quốc gia; là địa vật xác định biên giới quốc gia, địa giới hành chính các cấp.
+  Áp dụng kiểu dữ liệu không gian GM_Point.
+- Không thu nhận thuộc tính chiều cao
+  thác, ghềnh.
+- Thu nhận tên của Thác đã lựa chọn nếu
+  có.
+
+
+
+
+Mạch nước
+
+
+LA05
+
+
+- Thu nhận điểm trung tâm của nguồn nước
+  khoáng, nước nóng có tính định hướng, có giá trị kinh tế hoặc chữa bệnh.
+- Thu nhận thuộc tính Loại nguồn nước
+  bao gồm: khoáng, nóng theo tài liệu thu nhận được ở sở chuyên ngành tỉnh,
+  thành phố.
+
+
+
+
+Đường bờ nước
+
+
+LG01
+
+
+- Thu nhận và phân biệt đường bờ biển;
+  đường bờ nước của sông, suối, ngòi, rạch, kênh, mương có độ rộng ≥125m và có
+  chiều dài ≥2,5km; đường
+  bờ nước của hồ, ao, hồ chứa có diện tích ≥0.03km2.
+- Thu nhận chính xác các loại đường bờ
+  biển của Việt Nam và những đặc điểm địa mạo của chúng.
+- Đối với các đối tượng hồ
+  chứa, kênh mương: đường bờ nước được xác định thông qua vết cắt xẻ địa hình
+  (đào, đắp) rõ ràng trên
+  thực địa.
+- Đối với các đối tượng sông suối, hồ,
+  đầm lớn tự nhiên: là đường giới hạn của mức nước cao nhất trung bình nhiều
+  năm được tạo thành bởi hoạt động của nước. Loại bờ này thường có vết hàn do
+  ngấn nước hoặc chỗ thay đổi độ dốc đột ngột.
+- Khu vực có nhiều hồ, ao, hồ chứa thì
+  được chọn lọc; Khu vực có ít nguồn nước cho phép chọn thêm hồ, ao ngoài chỉ
+  tiêu. Tuy nhiên, cả 2 trường hợp phải đảm bảo mật độ và hình dạng
+  phạm vi phân bố.
+- Đường bờ nước phải là đối tượng liên
+  tục, đảm bảo quan hệ hình học (Topology) với đối tượng nước mặt tương ứng.
+- Khi khái quát đường bờ nước giữ lại
+  các khúc uốn có đường kính ≥75m; các khúc uốn nhỏ hơn nhưng mô tả đặc
+  trưng các dạng bờ biển, sông già, sông trẻ, có địa vật độc lập
+  thì phải thu nhận.
+- Thuộc tính loaiTrangThaiDuongBoNuoc
+  được thu nhận như sau:
+. Rõ ràng: nhận dạng được chính xác
+  thông qua đường xẻ sâu, bờ lở đất hoặc bờ đắp cao để hình thành lòng chứa của
+  ao, hồ, sông, suối, kênh, mương...
+  trên thực địa.
+. Không rõ ràng: những khu vực bề mặt
+  địa hình ven bờ phức tạp hoặc đã chịu tác động nhân tạo (xây dựng, canh tác,
+  đào bới)... hoặc không có dấu hiệu để nhận dạng đoạn đường bờ nước, đôi khi
+  phải nội suy từ các đối tượng địa hình có liên quan để đảm bảo tính liên tục trên toàn tuyến.
+- Áp dụng kiểu dữ liệu không gian GM_Curve.
+
+
+
+
+Tim dòng chảy
+
+
+LA08
+
+
+- Là đường trung tuyến của tất cả sông
+  suối, kênh mương có độ rộng ≥125m và sông, suối, kênh mương có độ rộng
+  <125m. Phân biệt 2 loại Tim dòng chảy: sông suối, kênh mương.
+- Thu nhận tim kênh, mương, sông, suối
+  có chiều dài ≥2,5km; khi
+  chiều dài <2,5km chỉ thu nhận kênh mương, sông suối làm biên giới quốc
+  gia, địa giới hành chính, nhánh duy nhất đổ ra biển, nhánh duy nhất đổ vào hồ.
+- Đối với khu vực có mật độ kênh
+  mương, sông suối quá dày đặc
+  cho phép chọn bỏ sao cho dãn cách tối thiểu là 0.8km.
+- Mỗi nhánh kênh mương, sông suối cùng
+  tên phải là một đối tượng riêng biệt và liên tục. Tại các ngã ba, tư sông nơi
+  sông có cấp cao hơn đổ vào sông chính hoặc sông cấp nhỏ hơn phải tạo đỉnh.
+- Trường hợp sông suối chảy vào hồ sau
+  đó chảy tiếp (sông có Hồ chứa), Tim dòng chảy phải liên tục. Tại nơi Tim dòng
+  chảy cắt đường bờ nước của hồ tạo đỉnh.
+- Sông có nhiều nhánh đổ ra biển: mỗi
+  nhánh có một Tim dòng chảy.
+- Trường hợp sông có cù lao, bãi bồi
+  trên sông, suối cho phép Tim dòng chảy phân chia và phù hợp với đặc trưng phân
+  bố của bãi bồi.
+- Khi thu nhận Tim dòng chảy giữ lại
+  các khúc uốn có đường kính lớn hơn 75m.
+- Thu nhận tên sông suối, kênh mương nếu
+  có theo quy định tại Mục I.
+- Xem hướng dẫn thu nhận Tim
+  dòng chảy tại Mục II.8 Phụ lục này.
+
+
+
+
+Nút mạng dòng chảy
+
+
+LA06
+
+
+Nút được tạo tại điểm đầu và cuối của
+  mỗi nhánh sông có tên. Tại nơi sông, suối gặp nhau: Tim dòng chảy của sông
+  chính được vẽ liên tục; các sông là phụ lưu phải bắt liền vào đối tượng đường
+  bờ nước (nếu có) và có đỉnh tại đó, tạo nút cho Tim dòng chảy của sông phụ
+  lưu tại ngã ba.
+Hướng dẫn tạo nút tại Mục II.8 Phụ lục
+  này.
+
+
+
+
+Nước mặt
+
+
+ 
+
+
+Đối tượng trìu tượng
+  bao gồm: mặt nước tĩnh (Hồ, ao; đầm phá; Hồ chứa) và đối tượng sông suối,
+  kênh mương.
+
+
+
+
+Sông suối
+
+
+LA07
+
+
+- Thu nhận vùng theo đường bờ nước
+  tương ứng của kênh mương, sông suối có độ rộng ≥125m.
+- Trường hợp kênh mương, sông suối có
+  độ rộng ≤125m không
+  thu nhận do trùng với Tim dòng
+  chảy.
+- Xác định loại mặt nước: thường
+  xuyên, theo mùa, khó xác định.
+- Áp dụng kiểu dữ liệu không gian
+  GM_Surface.
+
+
+
+
+Kênh mương
+
+
+LA04
+
+
+
+
+Mặt nước tĩnh
+
+
+ 
+
+
+Mặt nước tĩnh là đối tượng trìu tượng
+  bao gồm kiểu đối tượng: Hồ ao, Đầm phá, Hồ chứa.
+Hồ ao, đầm phá, hồ chứa được thu nhận
+  vùng tạo từ đối tượng Đường bờ nước của đối tượng địa lý tương ứng và đảm bảo
+  quan hệ topology với đối tượng
+  này.
+
+
+
+
+Ao, hồ
+
+
+LB01
+
+
+
+
+Đầm, phá
+
+
+LB02
+
+
+
+
+Hồ chứa
+
+
+LB03
+
+
+
+
+Đập
+
+
+LE04
+
+
+- Thu nhận vị trí đường tâm bề mặt của
+  đập. Thu nhận các đập có chiều dài ≥250m, áp dụng kiểu dữ
+  liệu GM_Curve.
+- Các đập có chiều dài <250m nhưng
+  có ý nghĩa thủy điện, kinh tế đối với đơn vị hành chính cấp tỉnh trở lên, áp
+  dụng kiểu dữ liệu GM_Point. Thu
+  nhận loại đập: chắn sóng, dâng, tràn.
+
+
+
+
+Đê
+
+
+LE05
+
+
+- Thu nhận vị trí đường tâm mặt đê
+  (tương tự như thu nhận Tim đường bộ) các đê có chiều dài ≥1,5km.
+- Phân biệt tuyến đê được dùng làm đường
+  giao thông có chiều dài ≥1,5km, các đê làm giao thông có chiều
+  dài ngắn hơn tổng quát hóa vào đê không làm giao thông. Không thu nhận giá trị
+  tỷ cao.
+
+
+
+
+Đầm lầy
+
+
+LH01
+
+
+- Thu nhận vùng theo đường giới hạn phạm
+  vi các đầm lầy có diện tích ≥1,5km2;
+- Khu vực đầm lầy có thực vật có diện
+  tích ≥12km2
+  thì thu nhận tên loại thực vật theo chỉ tiêu nội dung tương ứng ở gói dữ liệu
+  Phủ bề mặt.
+
+
+
+5. Giao Thông
+<jsontable name="bang_41"> </jsontable>
+6. Dân cư - Công trình hạ tầng
+(danCuCoSoHatang)
+<jsontable name="bang_42"> </jsontable>
+7. PhuBeMat
+<jsontable name="bang_43"> </jsontable>
+8. Minh họa cách thu nhận Đoạn tim đường bộ, Tim
+dòng chảy, đối tượng cửa sông
+<jsontable name="bang_44"> </jsontable>
+ 
+PHỤ
+LỤC 3
+CHẤT LƯỢNG VÀ HƯỚNG DẪN XÂY DỰNG CHẤT LƯỢNG DỮ LIỆU ĐỊA
+LÝ TỶ LỆ 1:250.000
+(Ban
+hành kèm theo Thông tư số 48/2016/TT-BTNMT ngày 28 tháng 12 năm 2016 của
+Bộ trưởng Bộ Tài nguyên và Môi trường)
+1. Tiêu chí đánh giá chất lượng lượng dữ liệu
+địa lý
+<jsontable name="bang_45"> </jsontable>
+2. Phép đo chất lượng
+2.1. Phép đo chất lượng cơ bản
+<jsontable name="bang_46"> </jsontable>
+2.2. Xác định tỷ lệ thông tin dư thừa
+<jsontable name="bang_47"> </jsontable>
+2.3. Xác định số phần tử thông tin dư
+thừa
+<jsontable name="bang_48"> </jsontable>
+2.4. Tính phần trăm thông tin dư thừa
+<jsontable name="bang_49"> </jsontable>
+2.5. Xác định tỷ lệ thông tin thiếu
+<jsontable name="bang_50"> </jsontable>
+2.6. Xác định số phần tử thông tin thiếu
+<jsontable name="bang_51"> </jsontable>
+2.7. Tính phần trăm thông tin thiếu
+<jsontable name="bang_52"> </jsontable>
+2.8. Xác định số phần tử thông tin
+không tuân thủ theo mô cấu trúc dữ liệu khái niệm
+<jsontable name="bang_53"> </jsontable>
+2.9. Xác định số thuộc tính của đối tượng
+không tuân thủ miền giá trị
+<jsontable name="bang_54"> </jsontable>
+2.10. Xác định tỷ lệ đối tượng được
+lưu trữ không tuân thủ mô hình cấu
+trúc dữ liệu vật lý
+<jsontable name="bang_55"> </jsontable>
+2.11. Xác định số đối tượng trùng lặp
+<jsontable name="bang_56"> </jsontable>
+2.12. Xác định số lỗi tự chồng đè của
+cung
+<jsontable name="bang_57"> </jsontable>
+2.13. Xác định các cung tự chồng đè
+<jsontable name="bang_58"> </jsontable>
+2.14. Xác định số lỗi tự cắt nhau của
+cung
+<jsontable name="bang_59"> </jsontable>
+2.15. Xác định các
+cung tự cắt
+<jsontable name="bang_60"> </jsontable>
+2.16. Xác định số lỗi đỉnh treo của
+cung
+<jsontable name="bang_61"> </jsontable>
+2.17. Xác định các cung có đỉnh treo
+<jsontable name="bang_62"> </jsontable>
+2.18. Xác định tỷ lệ lỗi vùng nhỏ
+<jsontable name="bang_63"> </jsontable>
+2.19. Xác định có lỗi vùng nhỏ
+<jsontable name="bang_64"> </jsontable>
+2.20. Xác định số bề mặt chồng xếp
+không hợp lệ
+<jsontable name="bang_65"> </jsontable>
+2.21. Xác định lỗi chồng xếp bề mặt
+<jsontable name="bang_66"> </jsontable>
+2.22. Xác định số khoảng hở giữa các bề
+mặt
+<jsontable name="bang_67"> </jsontable>
+2.23. Xác định khoảng hở giữa các bề mặt
+<jsontable name="bang_68"> </jsontable>
+2.24. Xác định số lỗi bề mặt tự giao
+không hợp lệ
+<jsontable name="bang_69"> </jsontable>
+ 
+<jsontable name="bang_70"> </jsontable>
+2.25. Điểm không nằm tại vị trí đầu,
+cuối cung
+<jsontable name="bang_71"> </jsontable>
+2.26. Xác định lỗi đầu, cuối cung
+không trùng với vị trí của điểm.
+<jsontable name="bang_72"> </jsontable>
+2.27. Xác định cung không trùng với
+cung
+<jsontable name="bang_73"> </jsontable>
+2.28. Xác định số lỗi chồng xếp không
+hợp lệ giữa cung và bề mặt
+<jsontable name="bang_74"> </jsontable>
+2.29. Xác định số lỗi quan hệ giữa đường
+biên và bề mặt
+<jsontable name="bang_75"> </jsontable>
+2.30. Xác định số lỗi quan hệ giữa
+bề mặt và đường biên
+<jsontable name="bang_76"> </jsontable>
+2.31. Xác định độ chính xác vị trí mặt
+phẳng
+<jsontable name="bang_77"> </jsontable>
+2.32. Xác định độ chính xác độ cao
+<jsontable name="bang_78"> </jsontable>
+2.33. Xác định độ chính xác thời gian
+<jsontable name="bang_79"> </jsontable>
+2.34. Xác định tỷ lệ thông tin phân loại
+sai
+<jsontable name="bang_80"> </jsontable>
+2.35. Xác định số thông tin phân loại
+sai
+<jsontable name="bang_81"> </jsontable>
+2.36. Tính phần trăm thông tin phân loại
+đúng
+<jsontable name="bang_82"> </jsontable>
+3.37. Tính phần trăm thuộc tính nhận
+giá trị đúng
+<jsontable name="bang_83"> </jsontable>
+2.38. Xác định độ chính xác thuộc tính
+định lượng
+<jsontable name="bang_84"> </jsontable>
+3. Phương pháp đánh giá chất lượng
+3.1. Tập dữ liệu kiểm tra
+Chọn tập dữ liệu kiểm tra theo một
+trong hai cách sau:
+- Sử dụng tập dữ liệu hiện thời làm tập dữ liệu
+kiểm tra.
+- Sử dụng tập dữ liệu độc lập có độ chính xác
+cao hơn tập dữ liệu
+kiểm tra.
+3.2. Phạm vi kiểm tra
+Chọn phạm vi kiểm tra theo một trong
+hai cách sau:
+- Kiểm tra toàn bộ tập dữ liệu.
+- Lấy mẫu kiểm tra (xem mục phương
+pháp lấy mẫu).
+3.3. Cách kiểm tra
+- Kiểm tra thủ công: Người kiểm tra sử dụng
+phương pháp so sánh trực tiếp để đưa ra kết luận về chất lượng của tập dữ liệu
+được kiểm tra.
+- Kiểm tra tự động: Người kiểm tra sử dụng các
+công cụ, phần mềm hỗ trợ đưa ra kết luận về chất lượng của tập dữ liệu được kiểm
+tra.
+3.4. Các phương pháp kiểm tra
+<jsontable name="bang_85"> </jsontable>
+Trong đó:
+I - Tập dữ liệu kiểm tra là tập dữ liệu
+hiện thời.
+E - Tập dữ liệu kiểm tra là tập dữ
+liệu độc lập.
+A - Sử dụng công cụ, phần mềm hỗ trợ kiểm
+tra tự động.
+M - Kiểm tra thủ công.
+F - Kiểm tra toàn bộ tập
+dữ liệu.
+S - Kiểm tra theo mẫu được chọn.
+4. Chỉ tiêu chất lượng đối
+tượng địa lý
+4.1. Chỉ tiêu chất lượng dữ liệu chung cho
+các đối tượng địa lý
+<jsontable name="bang_86"> </jsontable>
+4.2. Chất lượng dữ liệu thuộc chủ đề Cơ sở đo đạc
+<jsontable name="bang_87"> </jsontable>
+4.3. Chỉ tiêu chất lượng dữ liệu thuộc chủ đề
+biên giới quốc gia - địa giới hành chính
+<jsontable name="bang_88"> </jsontable>
+ 
+<jsontable name="bang_89"> </jsontable>
+4.4. Chất lượng dữ liệu thuộc chủ đề Địa hình
+<jsontable name="bang_90"> </jsontable>
+
+c) Sai số trung bình độ sâu của đường
+  bình độ sâu cơ bản so với mốc “0” của trạm nghiệm triều gần nhất:
+
+<jsontable name="bang_91"> </jsontable>
+
+
+
+
+ 
+
+
+
+
+Tính phần trăm thông tin phân loại đúng
+  (đối tượng, thuộc tính đối tượng)
+
+
+95%
+
+
+ 
+
+
+
+
+Tính phần trăm thuộc tính nhận giá
+  trị đúng
+
+
+95%
+
+
+ 
+
+
+
+
+Xác định độ chính xác thuộc tính định
+  lượng (áp dụng cho các đối tượng có thuộc tính định lượng, đơn vị tính theo
+  đơn vị đo của thuộc tính định lượng tương ứng)
+
+
+0 m
+
+
+ 
+
+
+
+ 
+<jsontable name="bang_92"> </jsontable>
+4.5. Chất lượng dữ liệu thuộc chủ đề Giao thông
+<jsontable name="bang_93"> </jsontable>
+ 
+<jsontable name="bang_94"> </jsontable>
+4.6. Quy định chất lượng đối với dữ liệu
+thuộc chủ đề Thủy hệ
+<jsontable name="bang_95"> </jsontable>
+ 
+<jsontable name="bang_96"> </jsontable>
+4.7. Chất lượng dữ liệu thuộc chủ đề Dân cư - cơ
+sở hạ tầng
+<jsontable name="bang_97"> </jsontable>
+ 
+<jsontable name="bang_98"> </jsontable>
+4.8. Chất lượng dữ liệu thuộc chủ đề Phủ bề mặt
+<jsontable name="bang_99"> </jsontable>
+ 
+<jsontable name="bang_100"> </jsontable>
+5. Phương pháp lấy mẫu kiểm tra
+5.1. Kích thước mẫu
+Để đánh giá độ chính xác của tập dữ liệu thì
+kích thước mẫu dữ liệu được kiểm tra phải thỏa mãn các điều kiện sau:
+<jsontable name="bang_101"> </jsontable>
+Đối với trường hợp lấy mẫu kiểm tra độ
+chính xác vị trí của tập dữ liệu thì phải thỏa mãn thêm các yêu cầu sau:
+- Phạm vi không gian lấy mẫu phải tương ứng với
+phạm vi không gian của tập dữ liệu kiểm tra.
+- Khi phạm vi của tập dữ liệu cần đánh giá độ
+chính xác có dạng hình chữ nhật thì phân bố của tập điểm kiểm tra phải thỏa mãn 2 điều
+kiện sau:
++ Khoảng cách giữa các điểm kiểm tra
+không được vượt quá 1/10 khoảng cách của đường chéo hình chữ nhật.
++ Mật độ của các điểm kiểm tra trong mỗi
+một ¼ hình chữ nhật không được nhỏ hơn 20% tập điểm kiểm tra.
+
+5.2. Xác định mẫu
+- Lấy mẫu ngẫu nhiên theo các lô dữ liệu. Chọn
+ngẫu nhiên một hoặc nhiều lô dữ liệu trong phạm vi tập dữ liệu kiểm tra. Tổng hợp
+các lô dữ liệu trong mẫu phải thỏa mãn các yêu cầu về kích thước mẫu.
+
+Lấy mẫu ngẫu
+nhiên từ các dữ liệu
+- Lấy mẫu ngẫu nhiên từ các dữ liệu chia
+sẵn. Phân chia tập dữ liệu cần kiểm tra thành các lô dữ liệu, sau đó chọn
+mẫu từ một số lô dữ liệu sao cho thỏa mãn điều kiện về kích thước mẫu: 
+
+Lấy mẫu ngẫu
+nhiên từ những lô dữ liệu chia sẵn
+ 
+PHỤ
+LỤC 4
+LƯỢC ĐỒ GML TRONG PHÂN PHỐI DỮ LIỆU ĐỊA LÝ TỶ LỆ
+1:250.000
+(Ban
+hành kèm theo Thông tư số 48/2016/TT-BTNMT ngày 28 tháng 12 năm 2016 của
+Bộ trưởng Bộ Tài nguyên và Môi trường)
+1. Lược đồ ứng dụng GML và cấu trúc dữ
+liệu Shapefile dạng rút gọn
+1.1. Danh mục thẻ GML, tên tệp Shapefile
+<jsontable name="bang_102"> </jsontable>
+1.2. Danh mục thuộc tính
+<jsontable name="bang_103"> </jsontable>

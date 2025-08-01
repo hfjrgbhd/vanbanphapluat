@@ -1,0 +1,508 @@
+Index: 170471
+Tiêu đề: Quyết định 2029/QĐ-BTTTT năm 2023 về "Mô hình đánh giá mức độ trưởng thành của đội ứng cứu sự cố an toàn thông tin mạng" do Bộ trưởng Bộ Thông tin và Truyền thông ban hành
+Loại văn bản: Quyết định
+Số hiệu: 2029/QĐ-BTTTT
+Ngày ban hành: 23/10/2023
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Huy Dũng
+Nơi ban hành: Bộ Thông tin và Truyền thông
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+BAN
+HÀNH “MÔ HÌNH ĐÁNH GIÁ MỨC ĐỘ TRƯỞNG THÀNH CỦA ĐỘI ỨNG CỨU SỰ CỐ AN TOÀN THÔNG
+TIN MẠNG”
+BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+Căn cứ Luật An toàn thông tin mạng ngày 19 tháng
+11 năm 2015;
+Căn cứ Nghị định số 48/2022/NĐ-CP  ngày 26 tháng
+07 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ
+chức của Bộ Thông tin và Truyền thông;
+Căn cứ Quyết định số 05/2017/QĐ-TTg  ngày 16
+tháng 3 năm 2017 của Thủ tướng Chính phủ ban hành quy định về hệ thống phương
+án ứng cứu khẩn cấp bảo đảm an toàn thông tin mạng quốc gia;
+Căn cứ Chỉ thị số 18/CT-TTg  ngày 13 tháng 10 năm
+2022 của Thủ tướng Chính phủ về đẩy mạnh triển khai các hoạt động ứng cứu sự cố
+an toàn thông tin mạng tại Việt Nam;
+Theo đề nghị của Cục trưởng Cục An toàn thông
+tin.
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này “Mô hình đánh giá mức độ
+trưởng thành của đội ứng cứu sự cố an toàn thông tin mạng” (sau đây gọi tắt là
+“Mô hình đánh giá”).
+Điều 2. Mô hình đánh giá là công cụ để thực hiện khảo sát, đánh giá
+mức độ trưởng thành của đội ứng cứu sự cố an toàn thông tin mạng tại Việt Nam
+theo từng giai đoạn; đồng thời là bộ tài liệu hướng dẫn hoạt động về ứng cứu sự
+cố an toàn thông tin mạng cho các thành viên Mạng lưới ứng cứu sự cố an toàn
+thông tin mạng quốc gia và các đội ứng cứu sự cố an toàn thông tin mạng có liên
+quan khác.
+Điều 3. Giao Cục An toàn thông tin xây dựng và ban hành tài liệu hướng
+dẫn; chủ trì, phối hợp với các cơ quan, tổ chức liên quan tổ chức triển khai,
+áp dụng, đánh giá, công bố kết quả đánh giá đối với các thành viên Mạng lưới Ứng
+cứu sự cố an toàn thông tin mạng quốc gia và các đơn vị liên quan khác theo Mô
+hình này.
+Điều 4. Quyết định này có hiệu lực thi hành kể từ ngày ký.
+Điều 5. Chánh Văn phòng, Cục trưởng Cục An toàn thông tin, thành
+viên Mạng lưới ứng cứu sự cố an toàn thông tin mạng quốc gia và các tổ chức, cá
+nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+MÔ
+HÌNH ĐÁNH GIÁ MỨC ĐỘ TRƯỞNG THÀNH CỦA ĐỘI ỨNG CỨU SỰ CỐ AN TOÀN THÔNG TIN MẠNG
+(Kèm theo Quyết định
+số 2029/QĐ-BTTTT ngày là 23/10/2023 của Bộ trưởng Bộ Thông tin và Truyền thông)
+I. THÔNG TIN CHUNG
+1. Mục đích ban hành
+Sự trưởng thành của đội ứng cứu sự cố an toàn thông
+tin mạng (gọi tắt là CSIRT) là cách gọi thể hiện mức độ phát triển của CSIRT
+khi triển khai đồng bộ các công tác tổ chức, quản trị, xây dựng hồ sơ, văn bản,
+tài liệu, hoạt động thực thi và đo lường chức năng, nhiệm vụ của CSIRT đó.
+Tại Việt Nam hiện chưa có tài liệu hướng dẫn, thiếu
+công cụ đánh giá để giúp các tổ chức có định hướng phát triển và tổ chức hiệu
+quả hoạt động của CSIRT một cách toàn diện. “Mô hình đánh giá mức độ trưởng
+thành của CSIRT” (sau đây gọi tắt là “Mô hình” hoặc “Mô hình đánh giá”) được
+xây dựng nhằm mục đích giải quyết vấn đề nêu trên, giúp các tổ chức đánh giá
+đúng thực trạng hiện tại của CSIRT và xác định được những việc cần làm, các
+khuôn khổ, nền tảng cần xây dựng để đạt được mục tiêu đề ra theo các mức độ trưởng
+thành.
+Mô hình đánh giá này cùng là một tài liệu hướng dẫn
+cho các CSIRT triển khai các hoạt động theo quy định của Quyết định số
+05/2017/QĐ-TTg  ngày 16/3/2017 của Thủ tướng Chính phủ ban hành quy định về hệ
+thống phương án ứng cứu khẩn cấp bảo đảm an toàn thông tin mạng quốc gia; theo
+Chỉ thị số 18/CT-TTg  ngày 13/10/2022 của Thủ tướng Chính phủ về đẩy mạnh triển
+khai các hoạt động ứng cứu sự cố an toàn thông tin mạng tại Việt Nam; và Chỉ thị
+số 60 CT-BTTTT ngày 16/9/2021 của Bộ Thông tin và Truyền thông về việc tổ chức
+triển khai diễn tập thực chiến bảo đảm an toàn thông tin mạng.
+Việc đánh giá CSIRT sẽ được triển khai theo 3 giai
+đoạn chính (phụ lục kèm theo). Tùy vào năng lực CSIRT hiện tụi,
+các cơ quan, tổ chức lựa chọn giai đoạn phù hợp để bắt đầu áp dụng. Tuy nhiên,
+khuyến khích các cơ quan, tổ chức nên lựa chọn giai đoạn 3 để thực hiện xuyên
+suốt việc đánh giá mức độ trưởng thành đội ứng cứu sự cố an toàn thông tin mạng.
+2. Phạm vi áp dụng
+Tài liệu này có thể áp dụng cho tất cả các đội ứng
+cứu sự cố an toàn thông tin mạng tại Việt Nam. Các chỉ số đánh giá mức độ trưởng
+thành của CSIRT trong tài liệu đề cập toàn diện về mô hình tổ chức và phương
+pháp thực hiện đảm bảo an toàn thông tin mạng, bao gồm các nhóm chỉ số: chỉ số
+về tổ chức, chỉ số về con người, chỉ số về công cụ, chỉ số về quy trình và chỉ
+số về hoạt động thường xuyên.
+3. Đối tượng áp dụng
+Mô hình đánh giá này áp dụng đối với các cơ quan, tổ
+chức, doanh nghiệp là thành viên Mạng lưới ứng cứu sự cố an toàn thông tin mạng
+quốc gia, đồng thời khuyến khích các tổ chức thực hiện ứng cứu sự cố an toàn
+thông tin mạng khác tham khảo áp dụng.
+4. Từ viết tắt:
+- VNCERT/CC: Trung tâm Ứng cứu khẩn cấp không gian
+mạng Việt Nam trực thuộc Cục An toàn thông tin (Bộ Thông tin và Truyền thông).
+- CSIRT: Đội ứng cứu sự cố an toàn thông tin mạng.
+- Mạng lưới: Mạng lưới Ứng cứu sự cố an toàn thông
+tin mạng quốc gia.
+- Cơ quan điều phối quốc gia: Cơ quan điều phối quốc
+gia về ứng cứu sự cố an toàn thông tin mạng.
+- CNTT: công nghệ thông tin.
+- VNO: chỉ số về tổ chức.
+- VNH: chỉ số về con người.
+- VNT: chỉ số về công cụ.
+- VNP: chỉ số về quy trình.
+- VNA: chỉ số về hoạt động thường xuyên.
+II. MÔ HÌNH ĐÁNH GIÁ VÀ PHƯƠNG
+PHÁP ĐÁNH GIÁ
+1. Danh sách các chỉ số đánh
+giá:
+Mô hình đánh giá mức độ trưởng thành của đội ứng cứu
+sự cố bao gồm 05 nhóm chỉ số lớn với 44 chỉ số thành phần, cụ thể như sau:
+<jsontable name="bang_2"> </jsontable>
+2. Thang điểm và phương pháp
+đánh giá
+2.1. Thang điểm 
+Mỗi chỉ số đều có 5 mức đánh giá và số điểm được
+cho tương ứng với các mức này. Bảng điểm cụ thể được ghi rõ ở mỗi chỉ số.
+Các điểm được tính từ 0 đến 4, qua mỗi điểm tăng
+lên thể hiện từng bước trưởng thành của CSIRT bằng các hành động cụ thể. Đó là:
+Mức 1 là điểm “0” dành cho CSIRT hoàn toàn
+không có khái niệm gì về các hoạt động được nêu trong chỉ số đưa ra, chưa ai thảo
+luận về hoạt động này.
+Mức 2 là điểm “1” dành cho CSIRT đã có bước
+tiến về nhận thức, đã biết về hoạt động, có thể đã thực hiện thực tế, nhưng hoạt
+động này chưa được ghi lại thành văn bản, do đó, không có chứng cứ để chứng
+minh cho việc đã nhận thức hay đã làm này.
+Mức 3 là điểm “2” dành cho CSIRT đã có hoạt
+động và đã ghi chép lại thành tài liệu, nhưng đây mới là hành động tự phát, hoặc
+mới trong giai đoạn dự thảo, chưa được phê duyệt.
+Mức 4 là điểm “3” dành cho CSIRT đã bắt đầu
+hoạt động chuyên nghiệp khi đã triển khai hoạt động, có xây dựng tài liệu chính
+thức, thành các quy định, quy trình vận hành của tổ chức và đã được lãnh đạo
+phê duyệt.
+Mức 5 là điểm “4” dành cho CSIRT đã vận hành
+tốt, hoạt động được lập thành tài liệu chính thức, được phê duyệt, được công bố.
+Và CSIRT đã đạt đến bước có hoạt động đánh giá định kỳ để thực hiện cải tiến và
+phát triển.
+2.2. Các mức độ trưởng thành
+Thang điểm đánh giá tổng thể về mức độ trưởng thành
+của CSIRT trong Mô hình này có 5 mức: Ý tưởng (E), Sơ khởi (D), Cơ bản (C),
+Hoàn thiện (B), Tối ưu (A).
+Chi tiết thang điểm đánh giá các mức độ trưởng
+thành CSIRT được trình bày cụ thể như sau:
+<jsontable name="bang_3"> </jsontable>
+2.3. Phương pháp đánh giá
+Khi thực hiện đánh giá một CSIRT, mỗi chỉ số được
+cho số điểm tương ứng. Số điểm này được dùng để sơ đồ hóa cho thấy Mô hình và mức
+độ phát triển từng mặt cụ thể của CSIRT.
+Cục An toàn thông tin, Bộ Thông tin và Truyền thông
+xây dựng nền tảng mở dành cho các CSIRT tự đánh giá theo 3 phần hiển thị gồm:
+(1) Biểu đồ mạng nhện/Hiển thị câu hỏi giúp so sánh kết quả từ các câu hỏi khác
+nhau và trực quan hóa phần hiển thị kết quả bằng hình đồ họa; (2) Bảng kết quả
+liệt kê đầy đủ các điểm số của từng chỉ số và có đánh giá ngắn gọn về mức độ đạt
+yêu cầu hay không với mỗi chỉ số; và (3) Tư vấn mở cho biết các chỉ số nào cần
+được cải thiện và các hành động cụ thể cần thực hiện.
+Quá trình triển khai đánh giá mức độ trưởng thành của
+các đội CSIRT được triển khai như sau:
+- Cục An toàn thông tin đưa ra bảng điều tra khảo
+sát (mỗi giai đoạn triển khai sẽ có các bảng điều tra tương ứng) bao gồm các
+câu hỏi cụ thể theo từng chỉ số và gửi cho các thành viên Mạng lưới, muộn nhất
+vào ngày 25/7 hàng năm.
+- Các đơn vị được đánh giá trả lời các câu hỏi
+trong bảng câu hỏi, kèm theo các tài liệu chứng minh và gửi về Cục An toàn
+thông tin, muộn nhất vào ngày 25 tháng 9 hàng năm.
+- Cục An toàn thông tin xác minh, kiểm chứng thông
+tin trả lời của các đơn vị và đưa ra kết luận đánh giá, muộn nhất vào ngày 25
+tháng 11 hàng năm.
+- Cục An toàn thông tin thực hiện báo cáo Bộ Thông
+tin và Truyền thông và đưa ra thông báo công khai kết quả đánh giá, xếp hạng
+các đơn vị muộn nhất vào ngày 25 tháng 12 hàng năm.
+Ưu tiên phương án điều tra khảo sát, trả lời câu hỏi,
+xác minh, kiểm chứng thông tin, đánh giá, xếp hạng thông qua phương pháp trực
+tuyến trên nền tảng số do Cục An toàn thông tin triển khai.
+3. Nội dung các chỉ số và bảng
+điểm đánh giá cụ thể
+3.1. Nhóm chỉ số đánh giá về
+tổ chức (Organization)
+VNO-1: Chức năng, nhiệm vụ
+Trong đảm bảo an toàn thông tin mạng, đội ứng cứu sự
+cố an toàn thông tin mạng (CSIRT) có vai trò là lực lượng nòng cốt triển khai
+các biện pháp phòng và chống các tấn công mạng. Các tổ chức cần xây dựng và
+phát triển lực lượng này. Để CSIRT hoạt động hiệu quả, bộ máy tổ chức của CSIRT
+cần được tổ chức bài bản và chuyên nghiệp, có chức năng, nhiệm vụ rõ ràng, cụ
+thể.
+<jsontable name="bang_4"> </jsontable>
+VNO-2: Đối tượng phục vụ
+Một CSIRT có thể chỉ chịu trách nhiệm ứng cứu sự cố
+an toàn thông tin mạng cho nội bộ tổ chức, hoặc có thể đảm bảo an toàn thông
+tin cho các cá nhân, tổ chức bên ngoài: như bảo vệ hệ thống thông tin cho các
+cơ quan Chính phủ, hoặc cung cấp các dịch vụ thương mại về ứng cứu sự cố cho cộng
+đồng.
+Các cá nhân, tổ chức, các hệ thống, thiết bị mà
+CSIRT có trách nhiệm, có cam kết hỗ trợ, có cung cấp dịch vụ ứng cứu sự cố đó
+được gọi là "đối tượng phục vụ". Một CSIRT hoạt động phải xác định rõ
+các đối tượng phục vụ.
+<jsontable name="bang_5"> </jsontable>
+VNO-3: Quyền hạn
+CSIRT phải có quyền hạn nhất định để CSIRT hoạt động
+và phát triển. Tùy theo chức năng, nhiệm vụ, đối tượng, phạm vi, lĩnh vực của
+CSIRT mà quyền hạn đó được các cấp quản lý cao hơn quy định phù hợp.
+<jsontable name="bang_6"> </jsontable>
+VNO-4: Trách nhiệm
+Trách nhiệm của CSIRT là những hoạt động mà CSIRT cần
+thực hiện để triển khai chức năng, nhiệm vụ của mình và đạt được các mục tiêu đảm
+bảo ứng cứu kịp thời sự cố an toàn thông tin mạng cho các đối tượng mình phục vụ.
+Các CSIRT có quyết định thành lập chính thức thì trách nhiệm của CSIRT thường
+được nêu rõ trong quyết định này.
+<jsontable name="bang_7"> </jsontable>
+VNO-5: Danh mục các hoạt động nghiệp vụ
+Hoạt động của CSIRT được triển khai theo các nhiệm
+vụ cụ thể, có phạm vi, mục tiêu rõ ràng. Các nhiệm vụ này cần được lập danh
+sách và mô tả nội dung đầy đủ để trở thành danh mục hoạt động nghiệp vụ của đơn
+vị. Trong số các hoạt động đó có phân tích mã độc, rà quét lỗ hổng, ứng cứu sự
+cố, giám sát, đào tạo, diễn tập, kiểm tra, đánh giá...
+<jsontable name="bang_8"> </jsontable>
+VNO-6: Phân loại sự cố
+Phân loại sự cố là việc làm bắt buộc của CSIRT. Các
+thông tin CSIRT thu thập và chia sẻ cần được phân loại theo kiểu loại thông
+tin, mức độ nghiêm trọng, mức độ ưu tiên để CSIRT có phương án xử lý hiệu quả
+khi có số lượng lớn các sự cố xảy ra đồng thời.
+<jsontable name="bang_9"> </jsontable>
+VNO-7: Quy chế hoạt động
+CSIRT cần có quy chế hoạt động, hoặc điều lệ hoạt động,
+hoặc văn bản tương đương để bảo đảm việc vận hành đúng quy định, định hướng nhằm
+đạt được những mục tiêu đề ra.
+<jsontable name="bang_10"> </jsontable>
+VNO-8: Chính sách bảo mật
+Bảo mật thông tin là chính sách quan trọng của
+CSIRT. Các CSIRT thực hiện phân cấp, phân quyền về bảo vệ bí mật thông tin, bảo
+vệ bí mật nội bộ phù hợp Luật Bảo vệ bí mật nhà nước số 29/2018/QH14 ngày 15
+tháng 11 năm 2018 và tuân thủ theo quy chế bảo vệ bí mật của đơn vị.
+<jsontable name="bang_11"> </jsontable>
+3.2. Nhóm chỉ số đánh giá về
+con người (Human)
+VNH-1: Quy tắc ứng xử
+Tham gia đội ngũ CSIRT, các thành viên cần có những
+kiến thức, kỹ năng, thái độ làm việc tương ứng. Tài liệu hướng dẫn hoặc bộ quy
+tắc về cách ứng xử chuyên nghiệp, thực hiện đạo đức nghề nghiệp, tuân thủ bảo mật
+thông tin là yêu cầu đầu tiên mà CSIRT nên hoàn thành.
+<jsontable name="bang_12"> </jsontable>
+VNH-2: Phương án dự phòng nhân sự
+Ứng cứu sự cố luôn yêu cầu có kế hoạch dự phòng về
+nhân sự ở tất cả các vị trí của CSIRT, nhằm giảm thiểu các rủi ro khi nhân sự
+nghỉ việc, bỏ việc, luân chuyển vị trí việc làm hoặc vì các lý do bất khả kháng
+khác. Kế hoạch dự phòng này đảm bảo tính liên tục hoạt động của CSIRT. Các nhân
+sự dự phòng cần đảm bảo có kỹ năng đầy đủ để đảm đương được nhiệm vụ được giao.
+<jsontable name="bang_13"> </jsontable>
+VNH-3: Yêu cầu về kỹ năng
+Mỗi vị trí việc làm tại CSIRT cần có bản mô tả rõ
+ràng về trình độ, kỹ năng cần có. Bản mô tả này phục vụ cho công tác tuyển dụng,
+bố trí công việc và đào tạo tại CSIRT.
+<jsontable name="bang_14"> </jsontable>
+VNH-4: Phát triển đội ngũ
+CSIRT cần phát triển đội ngũ nhân sự, đặc biệt về
+chuyên môn, nghiệp vụ. Hàng năm CSIRT có kế hoạch đào tạo nhân sự phù hợp thực
+tế, đó là các hoạt động đào tạo nội bộ, đào tạo bên ngoài, các hoạt động nhóm,
+các hoạt động tập thể (team building) và lộ trình phát triển cho từng cá nhân.
+<jsontable name="bang_15"> </jsontable>
+VNH-5: Đào tạo kỹ thuật
+CSIRT là tổ chức chuyên sâu về kỹ thuật, do vậy
+ngoài việc tự đào tạo kỹ thuật trong nội bộ, đội ngũ kỹ thuật của CSIRT cần được
+tham gia các khóa đào tạo bên ngoài, thi các chứng chỉ quốc gia và quốc tế để cập
+nhật kiến thức, công nghệ mới. Các thành viên CSIRT cần tham gia đầy đủ các hoạt
+động diễn tập quốc tế và diễn tập trong nước (bao gồm các diễn tập thực chiến
+do Bộ Thông tin và Truyền thông (Cục An toàn thông tin) tổ chức. CSIRT có thể tự
+triển khai hoặc lựa chọn tổ chức, doanh nghiệp có đủ năng lực để triển khai diễn
+tập thực chiến nhằm thực hành và cải thiện năng lực phòng thủ của đội ứng cứu sự
+cố.
+<jsontable name="bang_16"> </jsontable>
+VNH-6: Đào tạo kỹ năng mềm
+Các thành viên CSIRT cần được đào tạo bài bản,
+chuyên nghiệp để biết cách hành xử, tương tác với xung quanh đúng đắn khi có sự
+cố xảy ra, như cung cấp thông tin cho báo chí; viết email, gọi điện thoại thực
+hiện báo cáo xử lý sự cố; tư vấn trực tiếp cho các khách hàng, đối tác về hoạt
+động ứng cứu sự cố; trình bày báo cáo trước tập thể.
+<jsontable name="bang_17"> </jsontable>
+VNH-7: Kết nối - hợp tác
+Các thành viên của CSIRT tích cực tham gia vào các
+sự kiện, mở rộng quan hệ kết nối. Việc xây dựng các kênh liên lạc giữa các
+chuyên gia sẽ giúp cho các tổ chức gắn kết và thúc đẩy công việc được xử lý hiệu
+quả, nhanh chóng.
+<jsontable name="bang_18"> </jsontable>
+3.3. Nhóm chỉ số đánh giá về
+công cụ (Tool)
+VNT-1: Danh sách tài nguyên công nghệ thông tin
+CSIRT phải có danh sách tài nguyên công nghệ thông
+tin mà mình chịu trách nhiệm bảo vệ. Danh sách này được thống kê cập nhật và quản
+lý tập trung bằng công cụ để tiện theo dõi và cập nhật.
+<jsontable name="bang_19"> </jsontable>
+VNT-2: Danh sách nguồn thông tin
+CSIRT phải có danh sách các nguồn thông tin về nguy
+cơ các tấn công mạng, khai thác lỗ hổng, tấn công mã độc... Các nguồn thông tin
+này được tổng hợp và theo dõi dựa trên các công cụ, hệ thống kỹ thuật cụ thể.
+<jsontable name="bang_20"> </jsontable>
+VNT-3: Kênh thông tin liên lạc không gián đoạn
+Thông tin liên lạc có vai trò đặc biệt quan trọng
+trong ứng cứu sự cố an toàn thông tin mạng. Các kênh trao đổi thông tin qua điện
+thoại, email cần đảm bảo thông suốt, luôn có dự phòng thay thế để không bị gián
+đoạn hoạt động. CSIRT cần có đầy đủ các công cụ để đảm bảo cho hoạt động này.
+<jsontable name="bang_21"> </jsontable>
+VNT-4: Hệ thống theo dõi sự cố
+CSIRT cần có hệ thống theo dõi sự cố hoặc sử dụng nền
+tảng IRLab (irlab.vn) nhằm đảm bảo các sự cố được cập nhật, theo dõi và xử lý
+thường xuyên, có hệ thống quản lý log tập trung được triển khai để thu thập và
+lưu trữ các sự kiện được sinh ra từ các hệ thống, thiết bị. Thông qua các hệ thống
+này, CSIRT nắm bắt được quá trình xử lý của đội ngũ theo luồng công việc.
+<jsontable name="bang_22"> </jsontable>
+VNT-5: Đảm bảo kết nối internet ổn định
+Việc đảm bảo tính ổn định của kết nối internet rất
+quan trọng trong ứng cứu sự cố. Vì vậy CSIRT phải có phương án đảm bảo khả năng
+truy cập internet liên tục, thông suốt, không gián đoạn.
+<jsontable name="bang_23"> </jsontable>
+VNT-6: Bộ công cụ phòng ngừa sự cố
+CSIRT cần có các công cụ phòng ngừa sự cố, ngăn chặn
+các cuộc tấn công liên quan đến mã độc, các biện pháp kỹ thuật, công nghệ, sử dụng
+các công cụ có khả năng phục hồi nhanh, đưa hệ thống về trạng thái hoạt động
+ban đầu khi sự cố xảy ra.
+<jsontable name="bang_24"> </jsontable>
+VNT-7: Bộ công cụ phát hiện sự cố
+CSIRT cần có các công cụ phát hiện sự cố, các kỹ
+thuật, công nghệ cho phép đội CSIRT chủ động thực hiện các hoạt động truy tìm
+các mối đe dọa an toàn thông tin đang ẩn náu bên trong hệ thống.
+<jsontable name="bang_25"> </jsontable>
+VNT-8: Hệ thống xử lý sự cố
+CSIRT cần có hệ thống xử lý sự cố gồm các công cụ xử
+lý các hoạt động tấn công, xâm nhập trên mạng và trên các hệ thống máy tính nhằm
+theo dõi, phát hiện và ngăn chặn các sự cố kịp thời.
+<jsontable name="bang_26"> </jsontable>
+3.4. Nhóm chỉ số đánh giá về
+quy trình (Processes)
+VNP-1: Quy trình báo cáo sự cố lên cấp quản lý
+cao hơn
+CSIRT cần có quy trình báo cáo sự cố đến cấp quản
+lý cao hơn. Quy trình này được kích hoạt tùy theo mức độ nghiêm trọng của từng
+loại sự cố cụ thể. Quy trình báo cáo này cần được xây dựng thành văn bản, phù hợp
+với các quy định tại Điều 11, Quyết định số 05/2017/QĐ-TTg .
+<jsontable name="bang_27"> </jsontable>
+VNP-2: Quy trình công khai thông tin
+Thông tin liên quan các sự cố và hoạt động ứng cứu
+khi xuất hiện trên các phương tiện truyền thông đại chúng hay trên internet phải
+được lựa chọn, được sự phê duyệt của lãnh đạo, tuân thủ theo quy trình nhằm đảm
+bảo tính chính xác, kịp thời, phù hợp và bí mật của thông tin.
+<jsontable name="bang_28"> </jsontable>
+VNP-3: Quy trình cung cấp thông tin cho cơ quan
+pháp lý
+Tấn công mạng khi không được phép là vi phạm pháp
+luật. CSIRT cần có quy trình cung cấp thông tin cho các cơ quan pháp lý khi có
+tấn công mạng xảy ra hoặc nghi ngờ bị tấn công mạng để nhanh chóng hỗ trợ các
+cơ quan chức năng xử lý các vụ việc vi phạm pháp luật này.
+<jsontable name="bang_29"> </jsontable>
+VNP-4: Quy trình phòng ngừa sự cố
+Quy trình phòng ngừa sự cố là một trong những quy trình
+cần được xây dựng đầu tiên khi vận hành CSIRT. Các hoạt động nâng cao nhận thức,
+công bố các thông tin về lỗ hổng bảo mật đã phát hiện được, và công bố các sự cố
+xảy ra trong quá khứ, ban hành phương án, kịch bản ứng cứu sự cố cho hệ thống
+thông tin và cập nhật kịp thời khi có thay đổi là một phần của nội dung quy
+trình này.
+<jsontable name="bang_30"> </jsontable>
+VNP-5: Quy trình phát hiện sự cố
+Quy trình phát hiện sự cố được triển khai thường
+xuyên tại CSIRT. Các công cụ như hệ thống email, điện thoại, đường truyền
+internet giúp CSIRT thu thập thông tin cùng là một phần của quy trình này.
+<jsontable name="bang_31"> </jsontable>
+VNP-6: Quy trình xử lý sự cố
+Quy trình xử lý sự cố làm rõ các hoạt động cần thực
+hiện để xử lý các sự cố khi được phát hiện và mô tả việc sử dụng các công cụ xử
+lý sự cố.
+CSIRT đạt mức trưởng thành cao hơn khi có quy trình
+xử lý các sự cố cụ thể. Bao gồm các loại tấn công điển hình như tấn công sử dụng
+mã độc, tấn công DDOS, tấn công lừa đảo (phishing), tấn công khai thác lỗ hổng ứng
+dụng web, tấn công sử dụng mã độc đòi tiền chuộc (ransomware).
+<jsontable name="bang_32"> </jsontable>
+VNP-7: Quy trình đánh giá hoàn thiện tổ chức
+Để liên tục hoàn thiện tổ chức, CSIRT cần có quy
+trình mô tả cách thức xây dựng và phát triển tổ chức, các khía cạnh về con người,
+hoạt động, quy trình để thường xuyên tự đánh giá, kiểm tra, phản hồi và khắc phục
+liên hoàn. Nếu những yếu tố cũ không còn phù hợp với các tiêu chuẩn mới thì cần
+được thay đổi, cập nhật.
+<jsontable name="bang_33"> </jsontable>
+VNP-8: Quy trình tiếp cận khẩn cấp
+Trong ứng cứu sự cố, đặc biệt ứng cứu khẩn cấp,
+CSIRT và các bên liên quan cần có các quy trình thông tin liên lạc phù hợp. Tùy
+theo từng mức độ nghiêm trọng của sự cố, việc thông báo được thực hiện theo các
+kênh kết nối đã được xây dựng trước: kết nối với chuyên viên hay trực tiếp với
+lãnh đạo của CSIRT; ai, đội, nhóm hay đơn vị nào có thể liên lạc với đại diện
+CSIRT; cách liên lạc, truyền đạt thông tin thế nào, tối mật hay công khai để đảm
+bảo thời gian xử lý công việc nhanh và hiệu quả nhất.
+<jsontable name="bang_34"> </jsontable>
+VNP-9: Quy trình xử lý thông tin mật
+CSIRT cần có các quy định về các bước xử lý thông
+tin quan trọng. Các báo cáo sự cố hoặc thông tin liên quan phải được xử lý như
+thông tin mật.
+<jsontable name="bang_35"> </jsontable>
+VNP-10: Quy trình quản lý nguồn tin
+CSIRT cần có quy trình quản lý nguồn thông tin, thiết
+lập và lưu trữ tách biệt các dữ liệu liên quan đến hoạt động của người dùng, mạng
+và hệ thống. Quy trình triển khai chi tiết được phổ biến cho các cán bộ kỹ thuật
+đảm trách các nhiệm vụ này.
+<jsontable name="bang_36"> </jsontable>
+VNP-11: Quy trình tiếp cận đối tác, khách hàng
+Quy trình tiếp cận các đối tác, khách hàng được xây
+dựng giúp CSIRT hoạt động chuyên nghiệp và tăng khả năng mở rộng quy mô phát
+triển. Quy trình này bao gồm tất cả các hình thức tiếp cận, các cách thức quản
+lý kết nối đối tác, khách hàng và các hình thức xuất hiện trên các trang web, bản
+tin, các hoạt động tư vấn cho đến các sự kiện như hội thảo, đào tạo, v.v.
+<jsontable name="bang_37"> </jsontable>
+VNP-12: Quy trình kết nối cơ quan quản lý nhà nước
+CSIRT thực hiện kết nối, chia sẻ thông tin với các
+trung tâm giám sát an toàn thông tin mạng của quốc gia theo quy định của pháp
+luật; phối hợp chặt chẽ với cơ quan điều phối quốc gia về ứng cứu sự cố an toàn
+thông tin mạng, tham gia hoạt động ứng cứu khẩn cấp khi có yêu cầu từ cơ quan
+điều phối.
+<jsontable name="bang_38"> </jsontable>
+VNP-13: Quy trình thống kê sự cố
+CSIRT cần có quy trình thống kê và phân loại sự cố,
+đánh giá đúng mức độ của từng sự kiện, từng loại sự cố. Các sự cố cần được thống
+kê và chia sẻ trên Nền tảng điều phối xử lý sự cố an toàn thông tin mạng quốc
+gia (irlab.vn). Các quy trình phân loại sự cố này có ảnh hưởng quan trọng đến
+việc ra các quyết định tiếp theo của CSIRT trong ứng cứu sự cố, đặc biệt đến việc
+áp dụng các quy trình ứng cứu sự cố thông thường và ứng cứu sự cố an toàn thông
+tin mạng nghiêm trọng tại điều 13, 14 của Quyết định 05/2017/QĐ-TTg .
+<jsontable name="bang_39"> </jsontable>
+VNP-14: Quy trình họp
+CSIRT cần có quy trình, quy định cụ thể về họp giao
+ban, họp thường kỳ, họp đột xuất và các bước cần thực hiện khi tổ chức các cuộc
+họp như vậy. Mỗi cuộc họp cần có chủ trì, thư ký chương trình làm việc và biên
+bản họp.
+<jsontable name="bang_40"> </jsontable>
+VNP-15: Quy trình phối hợp trong Mạng lưới
+CSIRT thuộc thành viên Mạng lưới ứng cứu sự cố an
+toàn thông tin mạng quốc gia cần có quy trình phối hợp với các CSIRT của các
+thành viên khác trong Mạng lưới và thực hiện hoạt động ứng cứu sự cố theo các
+quy định hiện hành của Chính phủ và hướng dẫn của các cơ quan quản lý nhà nước.
+<jsontable name="bang_41"> </jsontable>
+3.5. Nhóm chỉ số đánh giá về
+hoạt động thường xuyên (Activities)
+VNA-1: Kế hoạch hoạt động hàng năm
+Kế hoạch hoạt động thường xuyên của CSIRT cần được
+xây dựng hàng năm từ cuối năm trước và ban hành vào đầu năm sau. Một tổ chức hoạt
+động hiệu quả cần có mục tiêu và chương trình triển khai hoạt động cụ thể. Đối
+với CSIRT, các kế hoạch hoạt động nhằm triển khai các hoạt động ứng cứu sự cố
+là nội dung cần được thực hiện đầu tiên.
+<jsontable name="bang_42"> </jsontable>
+VNA-2: Tham gia thường xuyên nền tảng IRLab
+Sử dụng thường xuyên Nền tảng điều phối xử lý sự cố
+an toàn thông tin mạng quốc gia - IRLab (irlab.vn) để báo cáo sự cố, tiếp nhận
+cảnh báo từ cơ quan điều phối quốc gia. Việc theo dõi, cập nhật các lỗ hổng bảo
+mật, các nguy cơ tấn công mạng, chiến dịch mã độc được Cục An toàn thông tin
+chia sẻ tới từng đơn vị tham gia.
+<jsontable name="bang_43"> </jsontable>
+VNA-3: Rà quét lỗ hổng
+Để giảm thiểu tối đa các sự cố gây ra bởi lỗ hổng bảo
+mật, CSIRT cần chủ động thực hiện rà quét lỗ hổng trên các hệ thống thông tin
+trong phạm vi quản lý tối thiểu 01 lần 06 tháng bằng cách sử dụng công cụ sẵn
+có.
+<jsontable name="bang_44"> </jsontable>
+VNA-4: Săn lùng mối nguy
+CSIRT cần chủ động thực hiện săn lùng mối nguy hại
+trên các hệ thống thông tin trong phạm vi quản lý tối thiểu 01 tần/06 tháng.
+Trường hợp phát hiện điểm yếu, lỗ hổng bảo mật cho phép xâm nhập và kiểm soát hệ
+thống thì thực hiện đồng thời khắc phục điểm yếu, lỗ hổng và săn lùng mối nguy
+hại.
+<jsontable name="bang_45"> </jsontable>
+VNA-5: Diễn tập thực chiến
+Đối với hệ thống thông tin cấp độ 3 trở lên, CSIRT
+cần đề xuất phương án, kế hoạch tổ chức diễn tập thực chiến tối thiểu 01 lần/năm;
+CSIRT cần tham gia trực tiếp vào hoạt động thực chiến của cơ quan mình, của cụm
+mạng lưới và các hoạt động diễn tập thực chiến quốc gia nhằm rèn luyện khả năng
+phát hiện, ngăn chặn tấn công trong thực tế.
+<jsontable name="bang_46"> </jsontable>
+VNA-6: Chia sẻ thông tin
+CSIRT thường xuyên chia sẻ, cập nhật kịp thời các
+thông tin, tri thức liên quan đến sự cố, lỗ hổng bảo mật, mã độc, các phương thức
+tấn công mạng mà tổ chức mình gặp phải tới cơ quan điều phối quốc gia về ứng cứu
+sự cố, các thành viên trong Mạng lưới thông qua nền tảng IRLab và các cơ quan
+quản lý nhà nước theo quy định của pháp luật.
+<jsontable name="bang_47"> </jsontable>
+ 
+Phụ
+lục I
+MÔ HÌNH ĐÁNH GIÁ MỨC ĐỘ TRƯỞNG THÀNH CỦA CSIRT TẠI
+VIỆT NAM GIAI ĐOẠN I
+Giai đoạn 1 thực hiện đánh giá mức độ trưởng thành
+của CSIRT dựa trên 22 chỉ số sau:
+<jsontable name="bang_48"> </jsontable>
+Bảng điểm đánh giá giai đoạn 1:
+<jsontable name="bang_49"> </jsontable>
+Phụ
+lục II
+MÔ HÌNH ĐÁNH GIÁ MỨC ĐỘ TRƯỞNG THÀNH CỦA CSIRT TẠI
+VIỆT NAM GIAI ĐOẠN 2
+Giai đoạn 2 thực hiện đánh giá mức độ trưởng thành
+của CSIRT dựa trên 38 chỉ số sau:
+<jsontable name="bang_50"> </jsontable>
+Bảng điểm đánh giá giai đoạn 2:
+<jsontable name="bang_51"> </jsontable>
+Phụ
+lục III
+MÔ HÌNH ĐÁNH GIÁ MỨC ĐỘ TRƯỞNG THÀNH CỦA CSIRT TẠI
+VIỆT NAM GIAI ĐOẠN 3
+Giai đoạn 3 áp dụng nguyên vẹn 44 chỉ số của Mô
+hình đánh giá.
+Bảng điểm đánh giá giai đoạn 3:
+<jsontable name="bang_52"> </jsontable>

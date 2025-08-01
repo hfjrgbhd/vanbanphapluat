@@ -1,0 +1,877 @@
+Index: 3730
+Tiêu đề: Quyết định 05/QĐ-UBND năm 2014 Quy định mã định danh đơn vị hành chính và sự nghiệp trên địa bàn tỉnh Thừa Thiên Huế
+Loại văn bản: Quyết định
+Số hiệu: 05/QĐ-UBND
+Ngày ban hành: 03/01/2014
+Ngày hiệu lực: Đã biết
+Người ký: Phan Ngọc Thọ
+Nơi ban hành: Tỉnh Thừa Thiên Huế
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ
+VIỆC BAN HÀNH QUY ĐỊNH MÃ ĐỊNH DANH CÁC ĐƠN VỊ HÀNH CHÍNH VÀ SỰ NGHIỆP TRÊN ĐỊA
+BÀN TỈNH THỪA THIÊN HUẾ
+CHỦ TỊCH ỦY BAN NHÂN DÂN TỈNH
+Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban
+nhân dân ngày 26 tháng 11 năm 2003;
+Căn cứ Quyết định số 1605/QĐ-TTg ngày 27 tháng 8
+năm 2010 của Thủ tướng Chính phủ về Phê duyệt Chương trình quốc gia về ứng dụng
+công nghệ thông tin trong hoạt động của cơ quan nhà nước, giai đoạn 2011 -
+2015;
+Căn cứ Công văn số 512/BTTTT-ƯDCNTT ngày 20
+tháng 02 năm 2013 của Bộ Thông tin và Truyền thông về việc hướng dẫn kỹ thuật
+liên thông giữa các hệ thống quản lý văn bản và điều hành trong cơ quan nhà nước;
+Xét đề nghị của Giám đốc Sở Nội vụ tại Tờ trình
+số 1161/TTr-SNV ngày 20 tháng 12 năm 2013,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này “Quy định mã định danh các
+đơn vị hành chính và sự nghiệp trên địa bàn tỉnh Thừa Thiên Huế”.
+Điều 2. Quyết định này có hiệu lực kể từ ngày ký.
+Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Nội vụ,
+Giám đốc Sở Kế hoạch và Đầu tư, Giám đốc Sở Thông tin và Truyền thông và Thủ
+trưởng các cơ quan liên quan chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+MÃ
+ĐỊNH DANH CÁC ĐƠN VỊ HÀNH CHÍNH VÀ SỰ NGHIỆP TRÊN ĐỊA BÀN TỈNH THỪA THIÊN HUẾ
+(Ban hành kèm theo Quyết định số 05/QĐ-UBND ngày 03 tháng 01 năm 2014 của Chủ
+tịch Ủy ban nhân dân tỉnh)
+I. NGUYÊN TẮC LẬP KHUNG MÃ ĐỊNH
+DANH CHUNG
+Để thuận tiện trong quản lý, trao đổi văn bản điện tử
+trên môi trường mạng giữa các hệ thống quản lý văn bản và điều hành, cần thiết
+phải xây dựng và thống nhất định danh các cơ quan nhà nước trên môi trường mạng
+để sử dụng trong các hệ thống quản lý văn bản và điều hành.
+Căn cứ hướng dẫn kỹ thuật liên thông giữa các hệ thống
+quản lý văn bản và điều hành trong cơ quan nhà nước, Sở Kế hoạch và Đầu tư lựa
+chọn lập mã định danh theo phương pháp quản lý định danh theo mã kết hợp với
+tên miền chung trên cơ sở sau:
+- Về tổ chức: Hiện tại hệ thống các cơ quan hành
+chính trực thuộc UBND tỉnh có 40 đơn vị; trong đó, 19 đơn vị cấp tỉnh, 09 đơn vị
+cấp huyện, 12 đơn vị sự nghiệp - đặc thù trực thuộc UBND tỉnh. Theo mục tiêu cải
+cách nền hành chính, hệ thống các cơ quan chuyên môn, đơn vị sự nghiệp sẽ ít mở
+rộng và có hướng thu gọn dần. Song để đảm bảo quản lý được xu hướng phát triển
+và đổi mới, dãy mã cấp cho các khối đơn vị dự kiến như sau:
++ Khối cơ quan chuyên môn cấp tỉnh chọn dãy mã số
+có phạm vi từ 00 đến 28 (trong đó, 19 mã cho các đơn vị hiện có, 10 mã dự
+phòng).
++ Khối UBND cấp huyện chọn dãy mã số có phạm vi từ
+29 đến 50 (trong đó, 09 mã cho các đơn vị hiện có và 12 mã dự phòng).
++ Khối đơn vị sự nghiệp - đặc thù trực thuộc UBND tỉnh
+có tần suất thay đổi nhiều phù hợp với yêu cầu quản lý thực tế nên dãy mã được
+cấp rộng trong phạm vi từ 51 đến 99 (trong đó, 12 mã cho các đơn vị hiện có và
+36 mã dự phòng).
+Tổng hợp dãy mã số định danh cho các khối đơn vị
+hành chính:
+<jsontable name="bang_2"> </jsontable>
+II. PHÂN BỔ CHI TIẾT KHUNG MÃ ĐỊNH
+DANH CÁC KHỐI ĐƠN VỊ
+1. Danh mục mã định danh các
+đơn vị cấp tỉnh.
+a) Khối cơ quan chuyên môn:
+Căn cứ Công văn 512/BTTTT-ƯDCNTT ngày 20 tháng 02
+năm 2013 của Bộ Thông tin và Truyền thông về việc hướng dẫn kỹ thuật liên thông
+giữa các hệ thống quản lý văn bản và điều hành trong cơ quan nhà nước, tỉnh thừa
+Thiên Huế có mã định danh là H57.
+<jsontable name="bang_3"> </jsontable>
+Mã định danh cho các Bộ, cơ quan ngang Bộ, cơ quan
+thuộc Chính phủ được sắp xếp theo thứ tự và có dãy mã số từ 00 - 99; để thuận tiện
+trong ghi nhớ mã định danh của các đơn vị cấp trên, số thứ tự lấy mã định danh
+của các cơ quan chuyên môn cấp tỉnh lấy tương ứng với số thứ tự của mã định
+danh đơn vị cấp trên như sau:
+<jsontable name="bang_4"> </jsontable>
+Dãy mã số cấp phát từ 00 đến 28, hiện tại các
+mã chưa sử dụng gồm: 11, 19 và dãy mã từ 22 đến 28. Số lượng dự trữ là 9.
+Ví dụ: Mã định danh của Sở Công Thương là:
+[Sở Công Thương.Tỉnh Thừa Thiên Huế] = 02.H57
+b) Đơn vị hành chính cấp huyện (huyện, thị xã,
+thành phố):
+Danh mục mã định danh của các đơn vị hành chính cấp
+huyện được sắp theo thứ tự vần từ A - Z.
+<jsontable name="bang_5"> </jsontable>
+Dãy mã số cấp phát quy định từ 29 đến 50.
+Các mã số từ 38 đến 50 dự trữ cho các đơn vị hành chính mới hoặc thay đổi.
+Ví dụ: Mã định danh của thành phố Huế là:
+[Thành phố Huế.Tỉnh Thừa Thiên Huế] = 30.H57
+c) Các đơn sự nghiệp - đơn vị đặc thù trực thuộc
+UBND tỉnh
+Khối các đơn vị sự nghiệp - đơn vị đặc thù trực thuộc
+UBND tỉnh có dãy mã số cấp phát từ 51 đến 99. Dãy mã số dự trữ từ 64 đến 99, dự
+trù cấp phát thêm được cho 37 đơn vị mới.
+<jsontable name="bang_6"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Bảo tồn di
+tích Cố đô Huế là:
+[Trung tâm Bảo tồn di tích Cố đô Huế. Tỉnh Thừa
+Thiên Huế] = 60.H57
+2. Khung mã định danh cho các
+đơn vị trực thuộc huyện, thị xã và thành phố
+a) Danh mục mã định danh các đơn vị của thành phố
+Huế:
+Thành phố Huế có mã định danh là 30.
+- Các cơ quan chuyên môn thuộc thành phố Huế:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_7"> </jsontable>
+Ví dụ: Mã định danh của Phòng Nội vụ thành
+phố Huế là:
+[Phòng Nội vụ.Thành phố Huế.Tỉnh Thừa Thiên Huế] = 03.30.H57
+- Các đơn vị sự nghiệp thuộc thành phố Huế:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_8"> </jsontable>
+Ví dụ: Mã định danh của Nhà Thiếu nhi Huế
+thuộc thành phố Huế là:
+[Nhà thiếu nhi.Thành phố Huế.Tỉnh Thừa Thiên Huế] =
+28.30.H57
+- Các đơn vị hành chính thuộc thành phố Huế:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_9"> </jsontable>
+Ví dụ: Mã định danh của Phường Phú Nhuận,
+thành phố Huế là:
+[Phú Nhuận.Thành phố Huế.Tỉnh Thừa Thiên Huế] = 63.30.H57
+b) Danh mục mã định danh các đơn vị của thị xã Hương
+Trà:
+Thị xã Hương Trà có mã định danh là 32.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_10"> </jsontable>
+Ví dụ: Mã định danh của Phòng Y tế trực thuộc
+thị xã Hương Trà là:
+[Phòng Y tế.Thị xã Hương Trà.Tỉnh Thừa Thiên Huế] =
+08.32.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_11"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Dạy nghề
+Hương Trà, thị xã Hương Trà  là:
+[Trung tâm Dạy nghề.Thị xã Hương Trà.Tỉnh Thừa Thiên
+Huế] = 21.32.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_12"> </jsontable>
+Ví dụ: Mã định danh của phường Tứ Hạ, thị xã
+Hương Trà là:
+[Tứ Hạ.Thị xã Hương Trà.Tỉnh Thừa Thiên Huế] = 65.32.H57
+c) Danh mục mã định danh các đơn vị của thị xã
+Hương Thủy:
+Thị xã Hương Thủy có mã định danh là 31.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_13"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tư pháp, thị
+xã Hương Thủy:
+[Phòng Tư pháp. Thị xã Hương Thủy. Tỉnh Thừa Thiên
+Huế] = 06.31.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_14"> </jsontable>
+Ví dụ: Mã định danh của Đài phát thanh, thị
+xã Hương Thủy là:
+[Đài phát thanh.Thị xã Hương Thủy.Tỉnh Thừa Thiên
+Huế] = 21.31.H57
+- Đơn vị hành chính
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_15"> </jsontable>
+Ví dụ: Mã định danh của phường Phú Bài, thị
+xã Hương Thủy là:
+[Phú Bài.Thị xã Hương Thủy.Tỉnh Thừa Thiên Huế] = 50.31.H57
+d) Danh mục mã định danh các đơn vị của huyện
+Phú Vang:
+Huyện Phú Vang có mã định danh là 36.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_16"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kinh tế và Hạ tầng,
+huyện Phú Vang là:
+[Phòng Kinh tế và Hạ tầng.Huyện Phú Vang.Tỉnh Thừa
+Thiên Huế] = 10.36.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_17"> </jsontable>
+Ví dụ: Mã định danh của Đài Truyền thanh,
+huyện Phú Vang là:
+[Đài Truyền thanh.Huyện Phú Vang.Tỉnh Thừa Thiên Huế]
+= 21.36.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_18"> </jsontable>
+Ví dụ: Mã định danh của xã Vinh Thái, huyện
+Phú Vang là:
+[Vinh Thái. Huyện Phú Vang. Tỉnh Thừa Thiên Huế] = 67.36.H57
+đ) Danh mục mã định danh các đơn vị của huyện
+Phong Điền:
+Huyện Phong Điền có mã định danh là 34.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_19"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tài chính - Kế
+hoạch, huyện Phong Điền là:
+[Phòng Tài chính - Kế hoạch.Huyện Phong Điền.Tỉnh
+Thừa Thiên Huế] = 04.34.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_20"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm phát triển
+quỹ đất, huyện Phong Điền là:
+[Trung tâm phát triển quỹ đất.Huyện Phong Điền.Tỉnh
+Thừa Thiên Huế] = 21.34.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_21"> </jsontable>
+Ví dụ: Mã định danh của xã Điền Hòa, huyện
+Phong Điền là:
+[Điền Hòa.Huyện Phong Điền.Tỉnh Thừa Thiên Huế] = 51.34.H57
+e) Danh mục mã định danh các đơn vị của huyện
+Phú Lộc:
+Huyện Phú Lộc có mã định danh là 35.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_22"> </jsontable>
+Ví dụ: Mã định danh của Văn phòng HĐND và
+UBND huyện Phú Lộc là:
+[Văn phòng HĐND và UBND.Huyện Phú Lộc.Tỉnh Thừa
+Thiên Huế] = 00.35.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_23"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Dân số - Kế
+hoạch hóa gia đình huyện Phú Lộc là:
+[Trung tâm Dân số - Kế hoạch hóa gia đình.Huyện Phú
+Lộc.Tỉnh Thừa Thiên Huế] = 22.35.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_24"> </jsontable>
+Ví dụ: Mã định danh của thị trấn Lăng Cô huyện
+Phú Lộc là:
+[Lăng Cô.Huyện Phú Lộc.Tỉnh Thừa Thiên Huế] = 50.35.H57
+g) Danh mục mã định danh các đơn vị của huyện Quảng
+Điền:
+Huyện Quảng Điền có mã định danh là 37.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_25"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tài nguyên và
+Môi trường huyện Quảng Điền là:
+[Phòng Tài nguyên và Môi trường.Huyện Quảng Điền.Tỉnh
+Thừa Thiên Huế] = 05.37.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_26"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm phát triển
+quỹ đất huyện Quảng Điền là:
+[Trung tâm phát triển quỹ đất. Huyện Quảng Điền. Tỉnh
+Thừa Thiên Huế] = 21.37.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_27"> </jsontable>
+Ví dụ: Mã định danh của xã Quảng Vinh huyện
+Quảng Điền là:
+[Quảng Vinh.Huyện Quảng Điền.Tỉnh Thừa Thiên Huế] =
+59.37.H57
+h) Danh mục mã định danh các đơn vị của huyện
+Nam Đông:
+Huyện Nam Đông có mã định danh là 33.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_28"> </jsontable>
+Ví dụ: Mã định danh của Phòng Dân Tộc huyện
+Nam Đông là:
+[Phòng Dân tộc.Huyện Nam Đông.Tỉnh Thừa Thiên Huế]
+= 12.33.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_29"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm phát triển
+quỹ đất huyện Nam Đông là:
+[Trung tâm phát triển quỹ đất. Huyện Nam Đông. Tỉnh
+Thừa Thiên Huế] = 21.33.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_30"> </jsontable>
+Ví dụ: Mã định danh của xã Thượng Nhật huyện
+Nam Đông là:
+[Thượng Nhật.Huyện Nam Đông.Tỉnh Thừa Thiên Huế] = 59.33.H57
+i) Danh mục mã định danh các đơn vị của huyện A
+Lưới:
+Huyện A Lưới có mã định danh là 29.
+- Cơ quan chuyên môn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_31"> </jsontable>
+Ví dụ: Mã định danh của Phòng Giáo dục và
+Đào tạo huyện A Lưới là:
+[Phòng Giáo dục và Đào tạo.Huyện A Lưới.Tỉnh Thừa
+Thiên Huế] = 01.29.H57
+- Đơn vị sự nghiệp:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_32"> </jsontable>
+Ví dụ: Mã định danh của Ban Đầu tư và Xây dựng
+huyện A Lưới là:
+[Ban Đầu tư và Xây dựng.Huyện A Lưới.Tỉnh Thừa
+Thiên Huế = 01.29.H57
+- Đơn vị hành chính:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_33"> </jsontable>
+Ví dụ: Mã định danh của xã A Ngo huyện A Lưới
+là:
+[A Ngo.Huyện A Lưới.Tỉnh Thừa Thiên Huế] = 52.29.H57
+3. Danh mục mã định danh các
+đơn vị trực thuộc sở, ban, ngành.
+a) Danh mục mã định danh các đơn vị của Văn phòng
+Đoàn Đại biểu Quốc hội và Hội đồng nhân dân:
+Văn phòng Đoàn Đại biểu Quốc hội và HĐND tỉnh có mã
+định danh là 00.
+- Các phòng chuyên môn thuộc Văn phòng UBND tỉnh:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_34"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tổng hợp - Pháp
+chế trực thuộc Văn phòng Đoàn đại biểu Quốc hội và HĐND tỉnh là:
+[Phòng Tổng hợp - Pháp chế.Văn phòng Đoàn  đại
+biểu Quốc hội và HĐND tỉnh.Tỉnh Thừa Thiên Huế] = 03.00.H57
+- Các đơn vị sự nghiệp thuộc Văn phòng Đoàn đại
+biểu Quốc hội và HĐND tỉnh:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_35"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Tin học trực
+thuộc phòng Đoàn Đại biểu Quốc hội và HĐND tỉnh là:
+[Trung tâm Tin học.Văn phòng Đoàn Đại biểu Quốc hội
+và HĐND tỉnh. Tỉnh Thừa Thiên Huế] = 20.00.H57
+b) Danh mục mã định danh các đơn vị của Văn
+phòng UBND tỉnh:
+Văn phòng UBND tỉnh có mã định danh là 01.
+- Các phòng chuyên môn thuộc Văn phòng UBND tỉnh:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_36"> </jsontable>
+Ví dụ: Mã định danh của Phòng Văn hóa - Xã hội
+trực thuộc Văn phòng UBND tỉnh là:
+[Phòng Văn hóa - Xã hội.Văn phòng UBND tỉnh.Tỉnh Thừa
+Thiên Huế] = 03.01.H57
+- Các đơn vị sự nghiệp thuộc Văn phòng UBND tỉnh:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_37"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Tin học
+hành chính trực thuộc Văn phòng UBND tỉnh là:
+[Trung tâm Tin học hành chính.Văn phòng UBND tỉnh.Tỉnh
+Thừa Thiên Huế] = 20.01.H57
+c) Danh mục mã định danh các đơn vị của Sở Công
+Thương:
+Mã định danh của Sở Công Thương là 02.
+- Các phòng chuyên môn thuộc Sở Công Thương:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_38"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kế hoạch - Tài
+chính trực thuộc Sở Công Thương là:
+[Phòng Kế hoạch - Tài chính.Sở Công Thương.Tỉnh Thừa
+Thiên Huế] = 02.02.H57
+- Các Chi cục thuộc Sở Công Thương:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_39"> </jsontable>
+Ví dụ: Mã định danh của Chi cục Quản lý thị
+trường thuộc Sở Công Thương là:
+[Chi cục Quản lý thị trường.Sở Công Thương.Tỉnh Thừa
+Thiên Huế] = 20.02.H57
+- Các đơn vị sự nghiệp thuộc Sở Công Thương:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_40"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Khuyến
+công và Xúc tiến thương mại thuộc Sở Công Thương là:
+[Trung tâm Khuyến công và Xúc tiến thương mại.Sở
+Công Thương.Tỉnh Thừa Thiên Huế] = 50.02.H57
+d) Danh mục mã định danh các đơn vị của Sở Giáo
+dục và Đào tạo
+Mã định danh của Sở Giáo dục và Đào tạo là 03.
+- Các phòng chuyên môn thuộc Sở Giáo dục và Đào
+tạo:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_41"> </jsontable>
+Ví dụ: Mã định danh của Phòng Khảo thí và Kiểm
+định chất lượng trực thuộc Sở Giáo dục và Đào tạo là:
+[Phòng Khảo thí và Kiểm định chất lượng.Sở Giáo dục
+và Đào tạo.Tỉnh Thừa Thiên Huế] = 03.03.H57
+- Các đơn vị sự nghiệp thuộc Sở Giáo dục và Đào
+tạo:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_42"> </jsontable>
+Ví dụ: Mã định danh của Trường phổ thông dân
+tộc nội trú trực thuộc Sở Giáo dục và Đào tạo là:
+[Trường phổ thông dân tộc nội trú.Sở Giáo dục và
+Đào tạo.Tỉnh Thừa Thiên Huế] = 22.03.H57
+đ) Danh mục mã định danh các đơn vị của Sở Giao
+thông Vận tải:
+Mã định danh của Sở Giao thông Vận tải là 04.
+- Các phòng chuyên môn thuộc Sở Giao thông Vận tải:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_43"> </jsontable>
+Ví dụ: Mã định danh của Phòng Quản lý Giao
+thông trực thuộc Sở Giao thông Vận tải là:
+[Phòng Quản lý giao thông.Sở Giao thông Vận tải.Tỉnh
+Thừa Thiên Huế] = 03.04.H57
+- Các đơn vị sự nghiệp thuộc Sở Giao thông Vận tải:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_44"> </jsontable>
+Ví dụ: Mã định danh của Đoạn Quản lý đường
+sông tỉnh Thừa Thiên Huế thuộc Sở Giao thông Vận tải là:
+[Đoạn Quản lý đường sông tỉnh Thừa Thiên Huế.Sở
+Giao thông Vận tải. Tỉnh Thừa Thiên Huế] = 22.04.H57
+e) Danh mục mã định danh các đơn vị của Sở Kế hoạch
+và Đầu tư:
+Mã định danh của Sở Kế hoạch và Đầu tư là 05.
+- Các phòng chuyên môn thuộc Sở Kế hoạch và Đầu
+tư:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_45"> </jsontable>
+Ví dụ: Mã định danh của Phòng Đăng ký kinh
+doanh trực thuộc Sở Kế hoạch và Đầu tư là:
+[Phòng Đăng ký kinh doanh.Sở Kế hoạch và Đầu tư.Tỉnh
+Thừa Thiên Huế] = 02.05.H57
+g) Danh mục mã định danh các đơn vị của Sở Khoa
+học và Công nghệ:
+Mã định danh của Sở Khoa học và Công nghệ là 06.
+- Các phòng chuyên môn thuộc Sở Khoa học và Công
+nghệ:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_46"> </jsontable>
+Ví dụ: Mã định danh của Phòng Quản lý Khoa học
+trực thuộc Sở Khoa học và Công nghệ là:
+[Phòng Quản lý Khoa học.Sở Khoa học và Công nghệ.Tỉnh
+Thừa Thiên Huế] = 03.06.H57
+- Các Chi cục thuộc Sở Khoa học và Công nghệ:
+Vùng cấp phát từ 20 đến 39.
+<jsontable name="bang_47"> </jsontable>
+Ví dụ: Mã định danh của Chi cục Tiêu chuẩn Đo
+lường Chất lượng thuộc Sở Khoa học và Công nghệ là:
+[Chi cục Tiêu chuẩn Đo lường Chất lượng.Sở Khoa học
+và Công nghệ. Tỉnh Thừa Thiên Huế] = 20.04.H57
+- Các đơn vị sự nghiệp thuộc Chi cục Tiêu chuẩn
+Đo lường Chất lượng, Sở Khoa học và Công nghệ:
+Vùng cấp phát từ 40 đến 49.
+<jsontable name="bang_48"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Kỹ thuật
+tiêu chuẩn đo lường chất lượng thuộc Chi cục Tiêu chuẩn Đo lường Chất lượng, Sở
+Khoa học và Công nghệ là:
+[Trung tâm Kỹ thuật tiêu chuẩn đo lường chất lượng.Chi
+cục Tiêu chuẩn Đo lường Chất lượng.Sở Khoa học và Công nghệ.Tỉnh Thừa Thiên Huế]
+= 40.20.04.H57
+- Các đơn vị sự nghiệp thuộc Sở Khoa học và Công
+nghệ:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_49"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Thông tin khoa
+học và công nghệ thuộc Sở Khoa học và Công nghệ là:
+[Trung tâm Thông tin khoa học và công nghệ.Sở Khoa
+học và Công nghệ. Tỉnh Thừa Thiên Huế] = 50.06.H57
+h) Danh mục mã định danh các đơn vị của Sở Lao động,
+Thương binh và Xã hội:
+Mã định danh của Sở Lao động, Thương binh và Xã hội
+là 07.
+- Các phòng chuyên môn thuộc Sở Lao động, Thương
+binh và Xã hội:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_50"> </jsontable>
+Ví dụ: Mã định danh của Phòng Việc làm - An
+toàn lao động trực thuộc Sở Lao động, Thương binh và Xã hội là:
+[Phòng Việc làm - An toàn lao động.Sở Lao động,
+Thương binh và Xã hội. Tỉnh Thừa Thiên Huế] = 04.07.H57
+- Các đơn vị sự nghiệp thuộc Sở Lao động, Thương
+binh và Xã hội
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_51"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Giới thiệu
+việc làm thuộc Sở Lao động, Thương binh và Xã hội là:
+[Trung tâm Giới thiệu việc làm.Sở Lao động, Thương
+binh và Xã hội.Tỉnh Thừa Thiên Huế] = 21.07.H57
+i) Danh mục mã định danh các đơn vị của Sở Ngoại
+vụ:
+Mã định danh của Sở Ngoại vụ là 08.
+- Các phòng chuyên môn thuộc Sở Ngoại vụ:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_52"> </jsontable>
+Ví dụ: Mã định danh của Phòng Lễ tân - Hợp tác
+quốc tế trực thuộc Sở Ngoại vụ là:
+[Phòng Lễ tân - Hợp tác quốc tế.Sở Ngoại vụ.Tỉnh Thừa
+Thiên Huế] = 02.08.H57
+- Các đơn vị sự nghiệp thuộc Sở Ngoại vụ:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_53"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm dịch vụ đối
+ngoại thuộc Sở Ngoại vụ là:
+[Trung tâm Dịch vụ đối ngoại.Sở Ngoại vụ.Tỉnh Thừa
+Thiên Huế] = 20.08.H57
+k) Danh mục mã định danh các đơn vị của Sở Nội vụ:
+Mã định danh của Sở Nội vụ là 09.
+- Các phòng chuyên môn thuộc Sở Nội vụ:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_54"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tổ chức - Biên
+chế trực thuộc Sở Nội vụ là:
+[Phòng Tổ chức - Biên chế.Sở Nội vụ.Tỉnh Thừa Thiên
+Huế] = 02.09.H57
+- Các Chi cục thuộc Sở Nội vụ:
+<jsontable name="bang_55"> </jsontable>
+Ví dụ: Mã định danh của Chi cục Văn thư -
+Lưu trữ thuộc Sở Nội vụ là:
+[Chi cục Văn thư - Lưu trữ.Sở Nội vụ.Tỉnh Thừa
+Thiên Huế] = 20.09.H57
+- Các đơn vị trực thuộc Sở Nội vụ:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_56"> </jsontable>
+Ví dụ: Mã định danh của Ban Tôn giáo thuộc Sở
+Nội vụ là:
+[Ban Tôn giáo.Sở Nội vụ.Tỉnh Thừa Thiên Huế] = 51.09.H57
+l) Danh mục mã định danh các đơn vị của Sở Nông
+nghiệp và Phát triển nông thôn:
+Mã định danh của Sở Nông nghiệp và Phát triển nông
+thôn là 10.
+- Các phòng chuyên môn thuộc Sở Nông nghiệp và
+Phát triển nông thôn:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_57"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tổ chức cán bộ
+trực thuộc Sở Nông nghiệp và Phát triển nông thôn là:
+[Phòng Tổ chức cán bộ.Sở Nông nghiệp và Phát triển
+nông thôn.Tỉnh Thừa Thiên Huế] = 03.10.H57
+- Các Chi cục thuộc Sở Nông nghiệp và Phát triển
+nông thôn:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_58"> </jsontable>
+Ví dụ: Mã định danh của Chi cục Thú y thuộc
+Sở Nông nghiệp và Phát triển nông thôn là:
+[Chi cục Thú y.Sở Nông nghiệp và Phát triển nông
+thôn.Tỉnh Thừa Thiên Huế] = 21.10.H57
+- Các đơn vị sự nghiệp thuộc Sở Nông nghiệp và
+Phát triển nông thôn:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_59"> </jsontable>
+Ví dụ: Mã định danh của Ban Quản lý Rừng
+phòng hộ A Lưới thuộc Sở Nông nghiệp và Phát triển nông thôn là:
+[Ban Quản lý Rừng phòng hộ A Lưới.Sở Nông nghiệp và
+Phát triển nông thôn.Tỉnh Thừa Thiên Huế] = 59.10.H57
+m) Danh mục mã định danh các đơn vị của Sở Tài
+chính:
+Mã định danh của Sở Tài chính là 12.
+- Các phòng chuyên môn thuộc Sở Tài chính:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_60"> </jsontable>
+Ví dụ: Mã định danh của Phòng Quản lý ngân
+sách trực thuộc Sở Tài chính là:
+[Phòng Quản lý ngân sách.Sở Tài chính.Tỉnh Thừa
+Thiên Huế] = 02.12.H57
+n) Danh mục mã định danh các đơn vị của Sở Tài nguyên
+và Môi trường:
+Mã định danh của Sở Tài nguyên và Môi trường là 13.
+- Các phòng chuyên môn thuộc Sở Tài nguyên và
+Môi trường:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_61"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tài nguyên khoáng
+sản trực thuộc Sở Tài nguyên và Môi trường là:
+[Phòng Tài nguyên khoáng sản.Sở Tài nguyên và Môi
+trường.Tỉnh Thừa Thiên Huế] = 02.13.H57
+- Các Chi cục thuộc Sở Tài nguyên và Môi trường:
+Vùng cấp phát từ 20 đến 39.
+<jsontable name="bang_62"> </jsontable>
+Ví dụ: Mã định danh của Chi cục Bảo vệ môi
+trường thuộc Sở Tài nguyên và Môi trường là:
+[Chi cục Bảo vệ môi trường.Sở Tài nguyên và Môi trường.Tỉnh
+Thừa Thiên Huế] = 20.13.H57
+- Các đơn vị sự nghiệp thuộc Chi cục Bảo vệ môi trường,
+Sở Tài nguyên và Môi trường:
+Vùng cấp phát từ 40 đến 49.
+<jsontable name="bang_63"> </jsontable>
+Ví dụ: Mã định danh của Trạm Quan trắc và
+Phân tích môi trường thuộc Chi cục Bảo vệ môi trường, Sở Tài nguyên và Môi trường
+là:
+[Trạm Quan trắc và Phân tích môi trường.Chi cục Bảo
+vệ môi trường.Sở Tài nguyên và Môi trường. Tỉnh Thừa Thiên Huế] = 41.20.13.H57
+- Các đơn vị sự nghiệp thuộc Sở Tài nguyên và
+Môi trường:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_64"> </jsontable>
+Ví dụ: Mã định danh của Văn phòng Đăng ký
+quyền sử dụng đất thuộc Sở Tài nguyên và Môi trường là:
+[Văn phòng Đăng ký quyền sử dụng đất.Sở Tài nguyên
+và Môi trường. Tỉnh Thừa Thiên Huế] = 50.13.H57
+o) Danh mục mã định danh các đơn vị của Sở Thông
+tin và Truyền thông:
+Mã định danh của Sở Tài nguyên và Môi trường là 14.
+- Các phòng chuyên môn thuộc Sở Thông tin và
+Truyền thông:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_65"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kế hoạch - Tài
+chính trực thuộc Sở Thông tin và Truyền thông là:
+[Phòng Kế hoạch - Tài chính.Sở Thông tin và Truyền
+thông.Tỉnh Thừa Thiên Huế] = 02.14.H57
+- Các đơn vị sự nghiệp thuộc Sở Thông tin và
+Truyền thông:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_66"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Công nghệ
+thông tin và Truyền thông thuộc Sở Thông tin và Truyền thông là:
+[Trung tâm Công nghệ thông tin.Sở Thông tin và Truyền
+thông.Tỉnh Thừa Thiên Huế] = 20.14.H57
+p) Danh mục mã định danh các đơn vị của Sở Tư
+pháp:
+Mã định danh của Sở Tư pháp là 15.
+- Các phòng chuyên môn thuộc Sở Tư pháp:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_67"> </jsontable>
+Ví dụ: Mã định danh của Phòng Xây dựng và thẩm
+định văn bản trực thuộc Sở Tư pháp là:
+[Phòng Xây dựng và thẩm định văn bản.Sở Tư pháp.Tỉnh
+Thừa Thiên Huế] = 02.15.H57
+- Các đơn vị sự nghiệp thuộc Sở Tư pháp:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_68"> </jsontable>
+Ví dụ: Mã định danh của Phòng Công chứng số
+1 thuộc Sở Tư pháp là:
+[Phòng Công chứng số 1.Sở Tư pháp.Tỉnh Thừa Thiên
+Huế] = 20.15.H57
+q) Danh mục mã định danh các đơn vị của Sở Văn
+hóa, Thể thao và Du lịch:
+Mã định danh của Sở Văn hóa, Thể thao và Du lịch là
+16.
+- Các phòng chuyên môn thuộc Sở Văn hóa, Thể
+thao và Du lịch:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_69"> </jsontable>
+Ví dụ: Mã định danh của Phòng Nghiệp vụ văn
+hóa - nghệ thuật trực thuộc Sở Văn hóa, Thể thao và Du lịch là:
+[Phòng Nghiệp vụ văn hóa - nghệ thuật.Sở Văn hóa,
+Thể thao và Du lịch. Tỉnh Thừa Thiên Huế] = 03.16.H57
+- Các đơn vị sự nghiệp thuộc Sở Văn hóa, Thể
+thao và Du lịch:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_70"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Văn hóa Thông
+tin trực thuộc Sở Văn hóa, Thể thao và Du lịch là:
+[Trung tâm Văn hóa Thông tin.Sở Văn hóa, Thể thao
+và Du lịch.Tỉnh Thừa Thiên Huế] = 23.16.H57
+r) Danh mục mã định danh các đơn vị của Sở Xây dựng:
+Mã định danh của Sở Xây dựng là 17.
+- Các phòng chuyên môn thuộc Sở Xây dựng
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_71"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kiến trúc, quy
+hoạch xây dựng trực thuộc Sở Xây dựng là:
+[Phòng Kiến trúc, quy hoạch xây dựng.Sở Xây dựng.Tỉnh
+Thừa Thiên Huế] = 03.17.H57
+- Các đơn vị sự nghiệp thuộc Sở Xây dựng:
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_72"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Kiểm định
+chất lượng xây dựng thuộc Sở Xây dựng là:
+[Trung tâm Kiểm định chất lượng xây dựng.Sở Xây dựng.Tỉnh
+Thừa Thiên Huế] = 20.17.H57
+s) Danh mục mã định danh các đơn vị của Sở Y tế:
+Mã định danh của Sở Y tế là 18.
+- Các phòng chuyên môn thuộc Sở Y tế:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_73"> </jsontable>
+Ví dụ: Mã định danh của Phòng Nghiệp vụ Y trực
+thuộc Sở Y tế là:
+[Phòng Nghiệp vụ Y.Sở Y tế. Tỉnh Thừa Thiên Huế] = 03.18.H57
+- Các Chi cục thuộc Sở Y tế:
+Vùng cấp phát từ 20 đến 49.
+<jsontable name="bang_74"> </jsontable>
+Ví dụ: Mã định danh của Chi cục Dân số - Kế
+hoạch hóa gia đình thuộc Sở Y tế là:
+[Chi cục Dân số - Kế hoạch hóa gia đình.Sở Y tế.Tỉnh
+Thừa Thiên Huế] = 20.18.H57
+- Các đơn vị sự nghiệp thuộc Sở Y tế:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_75"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Y tế huyện
+A Lưới thuộc Sở Y tế là:
+[Trung tâm Y tế huyện A Lưới.Sở Y tế.Tỉnh Thừa
+Thiên Huế] = 79.18.H57
+t) Danh mục mã định danh các đơn vị của Thanh
+tra tỉnh:
+Mã định danh của Thanh tra tỉnh là 20.
+- Các phòng chuyên môn thuộc Thanh tra tỉnh:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_76"> </jsontable>
+Ví dụ: Mã định danh của Phòng Thanh tra, giải
+quyết khiếu nại, tố cáo 1 trực thuộc Thanh tra tỉnh là:
+[Phòng Thanh tra, giải quyết khiếu nại, tố cáo
+1.Thanh tra tỉnh.Tỉnh Thừa Thiên Huế] = 01.20.H57
+u) Danh mục mã định danh các đơn vị của Ban dân
+tộc:
+Mã định danh của Ban dân tộc là 21.
+Các phòng chuyên môn thuộc Ban dân tộc
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_77"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kinh tế trực thuộc
+Ban Dân tộc là:
+[Phòng Kinh tế.Ban Dân tộc.Tỉnh Thừa Thiên Huế] = 01.21.H57
+4. Khung mã định danh cho các
+đơn vị sự nghiệp thuộc UBND tỉnh:
+a) Danh mục mã định danh của Ban Đầu tư và Xây dựng
+tỉnh:
+Mã định danh của Ban Đầu tư và Xây dựng tỉnh là 51.
+- Các phòng chuyên môn thuộc Ban Đầu tư và Xây dựng
+tỉnh:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_78"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kế toán trực
+thuộc Ban Đầu tư và Xây dựng tỉnh là:
+[Phòng Kế toán. Ban Đầu tư và Xây dựng tỉnh. Tỉnh
+Thừa Thiên Huế] = 01.51.H57
+b) Danh mục mã định danh của Ban Quản lý các Khu
+Công nghiệp tỉnh:
+Mã định danh của Ban Quản lý các Khu Công nghiệp tỉnh
+là 52.
+- Các phòng chuyên môn thuộc Ban Quản lý các Khu
+Công nghiệp tỉnh:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_79"> </jsontable>
+Ví dụ: Mã định danh của Phòng Quản lý Đầu tư
+và Quy hoạch trực thuộc Ban Quản lý các Khu Công nghiệp tỉnh là:
+[Phòng Quản lý Đầu tư và Quy hoạch. Ban Quản lý các
+Khu Công nghiệp tỉnh. Tỉnh Thừa Thiên Huế] = 01.52.H57
+c) Danh mục mã định danh của Ban Quản lý Khu
+kinh tế Chân Mây - Lăng Cô:
+Mã định danh của Ban Quản lý Khu kinh tế Chân Mây -
+Lăng Cô là 53.
+- Các phòng chuyên môn thuộc Ban Quản lý Khu
+kinh tế Chân Mây - Lăng Cô:
+Vùng cấp phát từ 00 đến 19.
+<jsontable name="bang_80"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kế hoạch - Tài
+chính trực thuộc Ban Quản lý Khu kinh tế Chân Mây - Lăng Cô là:
+[Phòng Kế hoạch - Tài chính.Ban Quản lý Khu kinh tế
+Chân Mây - Lăng Cô.Tỉnh Thừa Thiên Huế] = 02.53.H57
+- Các đơn vị sự nghiệp thuộc Ban Quản lý Khu
+kinh tế Chân Mây - Lăng Cô
+Vùng cấp phát từ 20 đến 99.
+<jsontable name="bang_81"> </jsontable>
+Ví dụ: Mã định danh của Ban Đầu tư và Xây dựng
+Khu kinh tế trực thuộc Ban Quản lý Khu kinh tế Chân Mây - Lăng Cô là:
+[Ban Đầu tư và Xây dựng Khu kinh tế.Ban Quản lý Khu
+kinh tế Chân Mây - Lăng Cô.Tỉnh Thừa Thiên Huế] = 00.53.H57
+d) Danh mục mã định danh của Ban Quản lý Phát
+triển khu đô thị mới:
+Mã định danh của Ban Quản lý phát triển khu đô thị
+mới là 54.
+- Các phòng chuyên môn thuộc Ban Quản lý Phát
+triển khu đô thị mới:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_82"> </jsontable>
+Ví dụ: Mã định danh của Phòng Kỹ thuật - Hạ
+tầng trực thuộc Ban Quản lý Phát triển khu đô thị mới là:
+[Phòng Kỹ thuật - Hạ tầng. Ban Quản lý Phát triển khu
+đô thị mới.Tỉnh Thừa Thiên Huế] = 01.54.H57
+đ) Danh mục mã định danh của Đài Phát thanh và
+Truyền hình tỉnh:
+Mã định danh của Đài Phát thanh và Truyền hình tỉnh
+là 55.
+- Các phòng chuyên môn thuộc Đài Phát thanh và
+Truyền hình tỉnh:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_83"> </jsontable>
+Ví dụ: Mã định danh của Phòng Biên tập trực
+thuộc Đài Phát thanh và Truyền hình tỉnh là:
+[Phòng Biên tập. Đài Phát thanh và Truyền hình tỉnh.
+Tỉnh Thừa Thiên Huế] = 02.55.H57
+e) Danh mục mã định danh của Nhà xuất bản Thuận
+Hóa:
+Mã định danh của Nhà xuất bản Thuận Hóa là 56.
+- Các phòng chuyên môn thuộc Nhà xuất bản Thuận
+Hóa:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_84"> </jsontable>
+Ví dụ: Mã định danh của Phòng Hành chính trị
+sự trực thuộc Nhà xuất bản Thuận Hóa là:
+[Phòng Hành chính trị sự. Nhà xuất bản Thuận Hóa. Tỉnh
+Thừa Thiên Huế] = 02.00.H56
+g) Danh mục mã định danh của Trường Cao đẳng Nghề
+Thừa Thiên Huế
+Mã định danh của Trường Cao đẳng Nghề là 57.
+- Các phòng, khoa, trung tâm thuộc Trường Cao đẳng
+Nghề:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_85"> </jsontable>
+Ví dụ: Mã định danh của Phòng Đào tạo trực
+thuộc Trường Cao đẳng Nghề tỉnh là:
+[Phòng Đào tạo.Trường Cao đẳng Nghề.Tỉnh Thừa Thiên
+Huế] = 01.57.H57
+h) Danh mục mã định danh của Trường Cao đẳng Sư
+phạm Thừa Thiên Huế:
+Mã định danh của Trường Cao đẳng Sư phạm Thừa Thiên
+Huế là 58.
+- Các phòng, khoa chuyên môn thuộc Trường Cao đẳng
+Sư phạm Thừa Thiên Huế:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_86"> </jsontable>
+Ví dụ: Mã định danh của Khoa Xã hội trực thuộc
+Trường Cao đẳng Sư phạm Thừa Thiên Huế là:
+[Khoa Xã hội.Trường Cao đẳng Sư phạm Thừa Thiên Huế.Tỉnh
+Thừa Thiên Huế] = 03.58.H57
+h) Danh mục mã định danh của Trường Cao đẳng Y tế
+Huế:
+Mã định danh của Trường Cao đẳng Y tế Huế là 59.
+- Các phòng, khoa chuyên môn thuộc Trường Cao đẳng
+Y tế Huế:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_87"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tổ chức - Hành
+chính trực thuộc Trường Cao đẳng Y tế Huế là:
+[Phòng Tổ chức - Hành chính.Trường Cao đẳng Y tế Huế.Tỉnh
+Thừa Thiên Huế] = 01.59.H57
+i) Danh mục mã định danh của Trung tâm Bảo tồn
+Di tích Cố đô Huế:
+Mã định danh của Trung tâm Bảo tồn Di tích Cố đô Huế
+là 60.
+- Các phòng chuyên môn thuộc Trung tâm Bảo tồn
+Di tích Cố đô Huế:
+Vùng cấp phát từ 00 đến 49.
+<jsontable name="bang_88"> </jsontable>
+Ví dụ: Mã định danh của Phòng Nghiên cứu
+Khoa học trực thuộc Trung tâm Bảo tồn Di tích Cố đô Huế là:
+[Phòng Nghiên cứu Khoa học.Trung tâm Bảo tồn Di
+tích Cố đô Huế.Tỉnh Thừa Thiên Huế] = 02.60.H57
+- Các đơn vị sự nghiệp thuộc Trung tâm Bảo tồn
+Di tích Cố đô Huế:
+Vùng cấp phát từ 50 đến 99.
+<jsontable name="bang_89"> </jsontable>
+Ví dụ: Mã định danh của Trung tâm Phát triển
+Dịch vụ di tích Huế trực thuộc Trung tâm Bảo tồn Di tích Cố đô Huế là:
+[Trung tâm Phát triển Dịch vụ di tích Huế.Trung tâm
+Bảo tồn Di tích Cố đô Huế.Tỉnh Thừa Thiên Huế] = 50.60.H57
+k) Danh mục mã định danh của Trung tâm Công nghệ
+thông tin tỉnh:
+Mã định danh của Trung tâm Công nghệ thông tin tỉnh
+là 61.
+- Các phòng chuyên môn thuộc Trung tâm Công nghệ
+thông tin tỉnh:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_90"> </jsontable>
+Ví dụ: Mã định danh của Phòng Đào tạo trực
+thuộc Trung tâm Công nghệ thông tin tỉnh là:
+[Phòng Đào tạo.Trung tâm Công nghệ thông tin tỉnh.Tỉnh
+Thừa Thiên Huế] = 01.61.H57
+l) Danh mục mã định danh của Trung tâm Festival
+Huế:
+Mã định danh của Trung tâm Festival Huế là 62.
+- Các phòng chuyên môn thuộc Trung tâm Festival
+Huế:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_91"> </jsontable>
+Ví dụ: Mã định danh của Phòng Tổng hợp trực
+thuộc Trung tâm Festival Huế là:
+[Phòng Tổng hợp.Trung tâm Festival Huế.Tỉnh Thừa
+Thiên Huế] = 03.62.H57
+m) Danh mục mã định danh của Viện Quy hoạch và
+Xây dựng tỉnh:
+Mã định danh của Viện Quy hoạch và Xây dựng tỉnh là
+63.
+- Các phòng, trung tâm chuyên môn thuộc Viện Quy
+hoạch và Xây dựng tỉnh:
+Vùng cấp phát từ 00 đến 99.
+<jsontable name="bang_92"> </jsontable>
+Ví dụ: Mã định danh của Phòng Quy hoạch trực
+thuộc Viện Quy hoạch và Xây dựng tỉnh là:
+[Phòng Quy hoạch.Viện Quy hoạch và Xây dựng.Tỉnh Thừa
+Thiên Huế] = 02.63.H57

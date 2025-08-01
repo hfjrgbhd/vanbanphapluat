@@ -1,0 +1,103 @@
+Index: 184278
+Tiêu đề: Quyết định 1051/QĐ-BTTTT năm 2022 yêu cầu cơ bản về chức năng, tính năng kỹ thuật của Nền tảng học trực tuyến mở đại trà (MOOCs) (Phiên bản 1.0) do Bộ trưởng Bộ Thông tin và Truyền thông ban hành
+Loại văn bản: Quyết định
+Số hiệu: 1051/QĐ-BTTTT
+Ngày ban hành: 08/06/2022
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Huy Dũng
+Nơi ban hành: Bộ Thông tin và Truyền thông
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+BAN
+HÀNH YÊU CẦU CƠ BẢN VỀ CHỨC NĂNG, TÍNH NĂNG KỸ THUẬT CỦA NỀN TẢNG HỌC TRỰC TUYẾN
+MỞ ĐẠI TRÀ (MOOCS) (PHIÊN BẢN 1.0)
+BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN
+THÔNG
+Căn cứ Nghị định số 17/2017/NĐ-CP  ngày
+17/02/2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ
+chức của Bộ Thông tin và Truyền thông;
+Căn cứ Quyết định số 186/QĐ-BTTTT  ngày
+11/02/2022 của Bộ trưởng Bộ Thông tin và Truyền thông phê duyệt Chương trình
+thúc đẩy phát triển và sử dụng các nền tảng số quốc gia phục vụ chuyển đổi số,
+phát triển chính phủ số, kinh tế số, xã hội số;
+Theo đề nghị của Cục trưởng Cục Tin học
+hóa,
+QUYẾT ĐỊNH:
+Điều 1. Ban
+hành kèm theo Quyết định này Yêu cầu cơ bản về chức năng, tính năng kỹ thuật của
+Nền tảng học trực tuyến mở đại trà (MOOCs) (Phiên bản 1.0).
+Điều 2. Quyết
+định này có hiệu lực thi hành kể từ ngày ký.
+Điều 3. Chánh
+Văn phòng, Cục trưởng Cục Tin học hóa, Thủ trưởng các đơn vị có liên quan chịu
+trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+YÊU CẦU
+CƠ BẢN
+VỀ
+CHỨC NĂNG, TÍNH NĂNG KỸ THUẬT CỦA NỀN TẢNG KHÓA HỌC TRỰC TUYẾN MỞ ĐẠI TRÀ
+(MOOCs)
+
+(Phiên
+bản 1.0)
+(Kèm theo Quyết định số 1051/QĐ-BTTTT ngày 08/6/2022 của Bộ trưởng Bộ Thông
+tin và Truyền thông)
+DANH
+MỤC TỪ NGỮ VIẾT TẮT VÀ GIẢI THÍCH KHÁI NIỆM
+<jsontable name="bang_2"> </jsontable>
+MOOCs (viết tắt của Massive Open Online
+Course) là các khóa học trực tuyến mở đại trà. Khóa học (Course) trực tuyến
+(Online) hướng tới số lượng người tham gia lớn trên phạm vi rộng (Massive) và
+được truy cập miễn phí qua mạng internet (Open). Các khóa học này được lưu trữ
+trên các Nền tảng giáo dục trực tuyến.
+Nền tảng Khóa học trực tuyến mở đại trà (Nền
+tảng MOOCs) là hệ thống thông tin cho phép học viên ở những vị trí địa lý khác
+nhau cùng tham gia các khóa học trực tuyến thông qua mạng internet, giảng viên
+có thể đăng tải, biên tập các tài liệu, tư liệu, bài giảng, video được tổ chức
+thành nhiều chủ đề và cấp độ khác nhau để học viên khai thác. Học viên có thể
+tham gia một lớp học duy nhất để nghiên cứu sâu về một chủ đề cụ thể hoặc tham
+gia một chuỗi các khóa học để có được kiến thức toàn diện về một lĩnh vực
+nghiên cứu với sự hỗ trợ của công nghệ trí tuệ nhân tạo. Nền tảng MOOCs có sự hỗ
+trợ của mạng xã hội, giúp tăng cường tương tác giữa giảng viên và học viên. Nền
+tảng MOOCs hầu như không có sự giới hạn về điều kiện tham dự cũng như phí đăng
+ký học.
+I. MỤC ĐÍCH BAN HÀNH
+Tài liệu Yêu cầu cơ bản về chức năng, tính
+năng kỹ thuật của Nền tảng MOOCs được ban hành để hướng dẫn việc xây dựng, đánh
+giá, lựa chọn Nền tảng MOOCs thuộc Chương trình thúc đẩy phát triển và sử dụng
+các nền tảng số quốc gia phục vụ chuyển đổi số, phát triển chính phủ số, kinh tế
+số, xã hội số của Bộ Thông tin và Truyền thông.
+Các tổ chức, cá nhân có nhu cầu xây dựng, triển
+khai Nền tảng MOOCs chủ động xem xét, áp dụng.
+II. YÊU CẦU CƠ BẢN VỀ
+CHỨC NĂNG, TÍNH NĂNG KỸ THUẬT CỦA NỀN TẢNG MOOCS
+Các yêu cầu sau đây là các yêu cầu cơ bản, ở
+mức tối thiểu đối với Nền tảng MOOCs. Các tổ chức, cá nhân căn cứ điều kiện thực
+tế và các nhu cầu đặc thù có thể xem xét, điều chỉnh, bổ sung hoặc mở rộng các
+yêu cầu phù hợp.
+1. Yêu cầu chung
+<jsontable name="bang_3"> </jsontable>
+2. Yêu cầu về chức
+năng
+Nền tảng MOOCs có các chức năng, đáp ứng những
+yêu cầu cơ bản sau đây:
+<jsontable name="bang_4"> </jsontable>
+3. Yêu cầu về hiệu
+năng
+Nền tảng MOOCs đáp ứng những yêu cầu về hiệu
+năng sau đây:
+<jsontable name="bang_5"> </jsontable>
+4. Yêu cầu an toàn
+thông tin mạng
+<jsontable name="bang_6"> </jsontable>
+5. Yêu cầu về tính
+năng kỹ thuật khác
+<jsontable name="bang_7"> </jsontable>
+6. Yêu cầu về tài liệu,
+bài giảng điện tử
+<jsontable name="bang_8"> </jsontable>

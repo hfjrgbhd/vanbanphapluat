@@ -1,0 +1,562 @@
+Index: 222198
+Tiêu đề: Thông tư 46/2016/TT-BTTTT quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo do Bộ trưởng Bộ Thông tin và Truyền thông ban hành
+Loại văn bản: Thông tư
+Số hiệu: 46/2016/TT-BTTTT
+Ngày ban hành: 26/12/2016
+Ngày hiệu lực: Đã biết
+Người ký: Trương Minh Tuấn
+Nơi ban hành: Bộ Thông tin và Truyền thông
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG TƯ
+QUY ĐỊNH DANH MỤC THIẾT BỊ VÔ TUYẾN ĐIỆN ĐƯỢC MIỄN GIẤY PHÉP
+SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN, ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC KÈM THEO
+Căn cứ Luật Tần số vô tuyến điện ngày 23
+tháng 11 năm 2009;
+Căn cứ Quyết định số 71/2013/QĐ-TTg  ngày 21
+tháng 11 năm 2013 của Thủ tướng Chính phủ ban hành Quy hoạch phổ tần số vô tuyến
+điện quốc gia;
+Căn cứ Nghị định số 132/2013/NĐ-CP  ngày 16
+tháng 10 năm 2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu
+tổ chức của Bộ Thông tin và Truyền thông;
+Xét đề nghị của Cục trưởng Cục Tần số vô tuyến
+điện,
+Bộ trưởng Bộ Thông tin và Truyền thông ban
+hành Thông tư quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng
+tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo.
+Điều 1. Phạm vi điều chỉnh
+và đối tượng áp dụng
+1. Thông tư này quy định
+danh mục và điều kiện kỹ thuật, khai thác đối với thiết bị vô tuyến điện được
+miễn giấy phép sử dụng tần số vô tuyến điện.
+2. Thông tư này áp dụng đối
+với các tổ chức, cá nhân quản lý, sử dụng, sản xuất, nhập khẩu, kinh doanh thiết
+bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện để sử dụng tại
+Việt Nam.
+3. Thông tư này không áp dụng
+đối với thiết bị vô tuyến điện được sản xuất, nhập khẩu phục vụ mục đích quốc
+phòng, an ninh của lực lượng vũ trang. Việc sản xuất, nhập khẩu, sử dụng thiết
+bị vô tuyến điện này do Bộ Quốc phòng, Bộ Công an quy định bảo đảm phù hợp với
+quy chuẩn kỹ thuật quốc gia tương ứng.
+Điều 2.
+Giải thích từ ngữ
+Trong Thông tư này, các từ
+ngữ dưới đây được hiểu như sau:
+1.
+Thiết bị vô tuyến cự ly ngắn (Short Range Device) là thiết bị vô tuyến
+phát, thu-phát tín hiệu một chiều hoặc hai chiều, ít khả năng gây nhiễu có hại
+cho các thiết bị vô tuyến khác.
+2. Thiết bị vô tuyến
+cự ly ngắn dùng cho mục đích chung (Non-Specific Short Range Device) bao gồm
+các thiết bị vô tuyến cự ly ngắn thỏa mãn điều kiện kỹ thuật và khai thác quy định,
+không phân biệt ứng dụng hay mục đích sử dụng.
+3. Điện thoại
+không dây (Cordless Phone) là thiết bị điện thoại đầu cuối được kết nối với
+mạng điện thoại công cộng qua giao diện tương tự hai dây. Thiết bị này bao gồm
+hai khối riêng biệt được kết nối với nhau qua giao diện vô tuyến:
+Khối trung tâm (còn gọi là
+trạm gốc hoặc máy mẹ): được đặt cố định và đấu nối với hai dây điện thoại cố định
+của mạng điện thoại công cộng (PSTN- Public Switched Telephone Network), sử dụng
+anten tích hợp. Ăng-ten tích hợp là anten được thiết kế cố định, bố trí bên
+trong hoặc bên ngoài thiết bị và là một phần của thiết bị.
+Khối di động (có thể có nhiều
+khối di động, còn gọi là máy con): máy cầm tay sử dụng ăng-ten tích hợp. Khối
+di động mang số thuê bao điện thoại của khối trung tâm.
+4. Hệ thống liên lạc dành
+cho thiết bị y tế cấy ghép (MICS-Medical Implant Communications Systems) và Hệ
+thống đo lường dành cho thiết bị y tế cấy ghép (MITS-Medical Implant Telemetry
+Systems)
+Hệ thống liên lạc dành cho
+thiết bị y tế cấy ghép (sau đây gọi là MICS) và Hệ thống đo lường dành cho thiết
+bị y tế cấy ghép (sau đây gọi là MITS) là hệ thống bao gồm thiết bị y tế cấy
+ghép trong cơ thể người và thiết bị liên lạc vô tuyến bên ngoài dùng để trao đổi
+dữ liệu với thiết bị cấy ghép trong khoảng cách 02 m, sau đó dữ liệu được truyền
+tới trung tâm xử lý và đến bác sỹ thông qua mạng viễn thông.
+Trong hệ thống MICS, thiết bị
+cấy ghép và thiết bị liên lạc vô tuyến có trao đổi dữ liệu hai chiều. Trong hệ
+thống MITS, chỉ có truyền dữ liệu một chiều từ thiết bị cấy ghép tới thiết bị
+liên lạc vô tuyến tại các thời điểm đã lập trình trước.
+5.
+Thiết bị nhận dạng vô tuyến điện (RFID-Radio Frequency Identification)
+Thiết bị nhận dạng vô tuyến
+điện sử dụng sóng vô tuyến để tự động nhận dạng, theo dõi, quản lý hàng hoá,
+con người, động vật và các ứng dụng khác. Thiết bị nhận dạng vô tuyến điện bao
+gồm hai khối riêng biệt được kết nối thông qua giao diện vô tuyến:
+- Thẻ vô tuyến (RF tag) mang
+chip điện tử, có hoặc không có nguồn điện, được gắn trên đối tượng cần nhận dạng.
+Chíp điện tử chứa thông tin về đối tượng đó.
+- Thiết bị đọc tần số vô tuyến
+(RF Reader) phát ra tần số nhất định để kích hoạt thẻ vô tuyến và thẻ vô tuyến
+sẽ phát ra thông tin của thẻ. Thông tin này được đầu đọc thu lại và chuyển tới
+hệ thống xử lý số liệu.
+Thiết bị RFID được sử dụng
+trong các hoạt động phân phối, vận chuyển và bán lẻ, chăm sóc sức khỏe, giao
+thông hay các ứng dụng di động (quảng cáo thông minh).
+6. Thiết bị cảnh báo và
+phát hiện vô tuyến điện (Radio Detection and Alarm Device)
+Thiết bị cảnh báo và phát hiện
+vô tuyến điện bao gồm bộ phận cảm biến và hệ thống điều khiển được kết nối với
+nhau qua giao diện vô tuyến.
+Một số loại thiết bị cảnh
+báo và phát hiện vô tuyến điện điển hình: thiết bị chống trộm, thiết bị phát hiện
+chuyển động, thiết bị dò tìm kim loại.
+7.
+Thiết bị âm thanh không dây (Wireless Audio Device)
+Thiết bị âm thanh không dây
+bao gồm các thiết bị sử dụng sóng vô tuyến điện để truyền dẫn âm thanh ở cự ly
+ngắn.
+Một số loại thiết bị âm
+thanh không dây điển hình: microphone không dây cài áo, microphone không dây cầm
+tay, tai nghe không dây, máy phát FM cá nhân, thiết bị trợ thính.
+8. Thiết bị điều khiển từ
+xa vô tuyến điện (Remote Control Device)
+Thiết bị điều khiển từ xa vô
+tuyến điện bao gồm các thiết bị dùng sóng vô tuyến để điều khiển các mô hình, điều
+khiển trong công nghiệp và dân dụng.
+Một số loại thiết bị điều
+khiển từ xa vô tuyến điện điển hình: điều khiển mô hình trên không như máy bay
+mô hình, điều khiển mô hình trên mặt đất, mặt nước như ô tô mô hình và tàu thủy
+mô hình, điều khiển trong công nghiệp và dân dụng như điều khiển đóng mở cửa ô
+tô và ga-ra.
+9. Thiết bị mạng nội bộ
+không dây
+Thiết bị mạng nội bộ không
+dây, sau đây được gọi là “Thiết bị WLAN”, (WLAN-Wireless Local Area Network) được
+sử dụng để thiết lập mạng nội bộ vô tuyến hoặc để kết nối trực tiếp với nhau
+thay cho việc sử dụng dây cáp.
+Một số loại thiết bị WLAN điển
+hình: điểm truy nhập (access point), bộ định tuyến không dây (wifi router), bộ điều
+hợp mạng không dây (wifi card), thiết bị có tích hợp mô đun thu-phát vô tuyến
+theo tiêu chuẩn IEEE 802.11 (không bao gồm thiết bị vô tuyến dùng để kết nối giữa
+các mạng WLAN – Wireless bridge).
+10. Thiết bị đo từ xa vô
+tuyến điện (Telemetry Device)
+Thiết bị đo từ xa vô tuyến
+điện tự động hiển thị hoặc ghi lại các thông số đo lường và điều khiển các chức
+năng của thiết bị khác qua giao diện vô tuyến.
+11.
+Thiết bị truyền hình ảnh không dây (Wireless Video Transmitter)
+Thiết bị truyền hình ảnh
+không dây dùng để truyền dữ liệu hình ảnh về hệ thống xử lý qua giao diện vô
+tuyến.
+Một số loại thiết bị truyền
+hình ảnh không dây điển hình như: webcam không dây, camera không dây, thiết bị
+truyền hình ảnh không dây qua giao diện cổng USB từ máy tính.
+12. Thiết bị vô tuyến điện
+đặt trên phương tiện nghề cá
+Thiết bị vô tuyến điện đặt
+trên phương tiện nghề cá dùng để liên lạc giữa các phương tiện nghề cá hoạt động
+ở các vùng biển của Việt Nam.
+13. Thiết bị vô tuyến điện
+chỉ thu là thiết bị vô tuyến chỉ có chức năng thu tín hiệu sóng vô tuyến điện.
+14. Thiết bị truyền dữ liệu
+băng rộng là thiết bị vô tuyến được dùng cho ứng dụng truyền dẫn băng rộng
+trong mạng di động IMT-Advanced (công nghệ LTE-Advanced và các phiên bản tiếp
+theo) sử dụng dải tần 5150-5350 MHz, 5470-5850 MHz với độ rộng kênh tần số tối
+thiểu 20 MHz hoặc dùng cho truy cập tốc độ lên tới hàng Gigabit/s trong mạng nội
+bộ không dây (WLAN), mạng cá nhân không dây (WPAN: Wireless Personal Area
+Network) hoạt động trong phạm vi băng tần 57-66 GHz.
+15.
+Thiết bị ra-đa ô tô (Automotive Radar) là thiết bị ra-đa cự ly ngắn dùng
+cho các ứng dụng trong thông tin giao thông như điều khiển hành trình, phát hiện,
+cảnh báo, tránh va chạm giữa phương tiện giao thông với vật thể xung quanh.
+16. Thiết bị liên lạc bộ
+đàm công suất thấp là thiết bị vô tuyến đầu cuối di động có chức năng thu,
+phát tín hiệu thoại trong một phạm vi có diện tích giới hạn (ví dụ: tòa nhà,
+khuôn viên).
+17. Thiết bị truyền dữ liệu
+băng siêu rộng (UWB-Ultra Wide Band Communication Device) là thiết bị vô
+tuyến điện cự ly ngắn dùng để truyền thông tin ở dải tần số GHz với băng thông
+tín hiệu trên 500 MHz.
+18. Thiết bị vòng từ
+(Inductive Loop) là thiết bị có chức năng truyền tín hiệu, hoạt động dựa
+trên nguyên lý trường điện từ và dùng tần số thấp.
+19. Thiết bị nhận dạng tự
+động (AIS-Automatic Identification System) là thiết bị vô tuyến dùng trong
+hệ thống an toàn hàng hải được lắp đặt, sử dụng trên tàu, thuyền và các phương
+tiện khác có động cơ hoặc không có động cơ để nâng cao hiệu quả điều động tránh
+va chạm và quản lý phương tiện hoạt động trên mặt nước hoặc dưới mặt nước.
+20. Thiết bị phao vô tuyến
+chỉ báo vị trí khẩn cấp (EPIRB-Emergency Position Indicating Radio Beacon)
+là thiết bị vô tuyến chỉ báo vị trí cấp cứu sử dụng dải tần số 406-406,1 MHz,
+được lắp đặt, sử dụng trên phương tiện hoạt động trên mặt nước hoặc dưới mặt nước
+bao gồm tàu, thuyền và các phương tiện khác có động cơ hoặc không có động cơ.
+21. Thiết bị phát báo tìm
+kiếm cứu nạn (SART-Search and Rescue Radar Transponder) là thiết bị vô tuyến
+dùng cho mục đích cứu nạn hàng hải, hoạt động ở dải tần 9 GHz.
+22. Thiết bị nhận dạng tự
+động phát báo tìm kiếm cứu nạn (AIS-SART) là thiết bị vô tuyến thuộc nhóm
+thiết bị hỗ trợ hàng hải để các Cơ quan tìm kiếm cứu nạn định vị thiết bị cứu
+sinh hoặc tàu thuyền bị nạn trong các hoạt động tìm kiếm cứu nạn.
+Điều 3.
+Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện
+và điều kiện kỹ thuật, khai thác kèm theo
+1. Danh mục thiết bị vô tuyến
+điện được miễn giấy phép sử dụng tần số vô tuyến điện (sau đây gọi là Danh mục)
+quy định tại Phụ lục 1 ban hành kèm theo Thông tư này.
+2. Điều kiện kỹ thuật, khai
+thác đối với thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến
+điện quy định tại Phụ lục 2 đến Phụ lục 19 ban hành kèm theo Thông tư này.
+Điều 4.
+Miễn giấy phép sử dụng tần số vô tuyến điện
+Thiết bị vô tuyến điện thuộc
+Danh mục đáp ứng quy định chung tại Điều 5 và đáp ứng các điều
+kiện kỹ thuật và khai thác tương ứng quy định tại Phụ lục 2 đến Phụ lục 19 ban
+hành kèm theo Thông tư này được miễn giấy phép sử dụng tần số vô tuyến điện.
+Điều 5.
+Quy định chung
+Các điều kiện sau đây được
+áp dụng chung cho thiết bị vô tuyến được miễn giấy phép sử dụng tần số vô tuyến
+điện:
+1. Thiết bị vô tuyến điện được
+miễn giấy phép sử dụng tần số vô tuyến điện phải chấp nhận có thể bị nhiễu có hại
+từ thiết bị vô tuyến điện được cấp giấy phép sử dụng tần số vô tuyến điện, thiết
+bị vô tuyến điện được cơ quan quản lý cho phép hoạt động.
+Trong trường hợp thiết bị vô
+tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện gây nhiễu có hại
+cho thiết bị vô tuyến điện được cấp giấy phép sử dụng tần số vô tuyến điện, thiết
+bị vô tuyến điện được cơ quan quản lý cho phép hoạt động, tổ chức, cá nhân phải
+ngừng ngay việc sử dụng và chỉ được hoạt động trở lại khi can nhiễu đã được khắc
+phục.
+2. Các thiết bị vô tuyến điện
+được miễn giấy phép sử dụng tần số vô tuyến điện phải chấp nhận nhiễu do các
+thiết bị ứng dụng năng lượng tần số vô tuyến điện trong công nghiệp, khoa học
+và y tế (ISM-Industrial, Scientific and Medical) gây ra khi dùng chung các băng
+tần sau đây dành cho ISM:
+a) Băng tần 13,553 ÷ 13,567
+MHz; 
+b) Băng tần 26,957 ÷ 27,283
+MHz; 
+c) Băng tần 40,66 ÷ 40,70
+MHz; 
+d) Băng tần 2400 ÷ 2483,5
+MHz; 
+đ) Băng tần 5725 ÷ 5875 MHz;
+e) Băng tần 24000 ÷ 24250
+MHz.
+3. Tổ chức, cá nhân sản xuất,
+nhập khẩu thiết bị vô tuyến được miễn giấy phép sử dụng tần số vô tuyến điện có
+trách nhiệm tuân thủ các quy định của pháp luật về nhập khẩu, chứng nhận và
+công bố hợp quy, bảo đảm thiết bị phù hợp với các điều kiện kỹ thuật và khai
+thác theo các Phụ lục tương ứng của Thông tư này.
+4. Tổ chức, cá nhân khai
+thác, sử dụng thiết bị có tích hợp tính năng điều khiển từ xa vô tuyến trong
+các mô hình máy bay phải tuân thủ các quy định của pháp luật về cấp phép hoạt động
+bay.
+5. Tổ chức, cá nhân sử dụng
+thiết bị vô tuyến điện chỉ thu được miễn giấy phép sử dụng tần số vô tuyến điện
+phải tuân thủ quy định của pháp luật về viễn thông, tần số vô tuyến điện và quy
+định của pháp luật khác có liên quan; không được sử dụng thông tin thu được vào
+mục đích bất hợp pháp.
+Điều 6. Điều
+khoản chuyển tiếp và thời gian áp dụng
+1. Thiết bị vô tuyến điện
+đáp ứng quy định của Thông tư số 03/2012/TT- BTTTT ngày 20 tháng 3 năm 2012 của
+Bộ Thông tin và Truyền thông “Quy định danh mục thiết bị vô tuyến điện được miễn
+giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm
+theo” nhưng không còn phù hợp với Thông tư này thì được tiếp tục sử dụng nhưng
+phải ngừng sử dụng khi gây nhiễu có hại cho các thiết bị vô tuyến điện được cấp
+giấy phép sử dụng tần số vô tuyến điện.
+2. Thiết bị liên lạc bộ đàm
+công suất thấp thuộc Danh mục quy định tại Phụ lục 1 của Thông tư này theo điều
+kiện tần số, điều kiện kỹ thuật, khai thác tương ứng tại Phụ lục 2 và Phụ lục
+18 của Thông tư này được miễn giấy phép sử dụng tần số vô tuyến điện từ ngày 01
+tháng 01 năm 2020.
+3. Không cấp phép để triển
+khai mới thiết bị vô tuyến điện sử dụng băng tần 446-446,2 MHz có công suất
+trên 500 mW kể từ ngày Thông tư này có hiệu lực thi hành.
+Điều 7. Điều
+khoản thi hành
+1. Thông tư này có hiệu lực
+thi hành kể từ ngày 14 tháng 02 năm 2017 và thay thế Thông tư số
+03/2012/TT-BTTTT  ngày 20 tháng 3 năm 2012 của Bộ trưởng Bộ Thông tin và Truyền
+thông “Quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần
+số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo”.
+2. Chánh Văn phòng, Cục trưởng
+Cục Tần số vô tuyến điện, Thủ trưởng cơ quan, đơn vị thuộc Bộ Thông tin và Truyền
+thông và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư
+này.
+3. Trong quá trình thực hiện
+nếu có vướng mắc, tổ chức, cá nhân phản ánh kịp thời về Bộ Thông tin và Truyền
+thông (Cục Tần số vô tuyến điện) để được hướng dẫn hoặc xem xét, sửa đổi, bổ
+sung./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+PHỤ LỤC 1
+DANH MỤC THIẾT BỊ VÔ TUYẾN ĐIỆN ĐƯỢC MIỄN
+GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_2"> </jsontable>
+(*) Trường hợp tổ chức, cá
+nhân sử dụng thiết bị vô tuyến điện chỉ thu có nhu cầu bảo vệ thiết bị khỏi nhiễu
+có hại thì thực hiện các thủ tục đề nghị cấp giấy phép sử dụng tần số vô tuyến
+điện theo quy định hiện hành của Bộ Thông tin và Truyền thông.
+ 
+PHỤ LỤC 2
+ĐIỀU KIỆN VỀ TẦN SỐ VÀ GIỚI HẠN PHÁT XẠ ĐỐI
+VỚI THIẾT BỊ VÔ TUYẾN ĐIỆN ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+1. Điều kiện về tần số và
+giới hạn phát xạ bao gồm các nội dung sau:
+Băng tần: quy định giới
+hạn về dải tần số hoạt động đối với thiết bị vô tuyến được miễn giấy phép sử dụng
+tần số vô tuyến điện tương ứng.
+Loại thiết bị hoặc ứng dụng
+vô tuyến điện: quy định tên loại thiết bị, ứng dụng vô tuyến điện thuộc
+Danh mục của Phụ lục 1 được phép sử dụng.
+Phát xạ chính: quy định
+giới hạn tối đa về công suất phát xạ (trừ trường hợp thiết bị SART quy định
+công suất phát tối thiểu) và thể hiện dưới dạng công suất phát xạ hiệu dụng hoặc
+công suất phát xạ đẳng hướng tương đương đối với thiết bị vô tuyến được miễn giấy
+phép sử dụng tần số vô tuyến điện tương ứng.
+Phát xạ giả: quy định
+giới hạn tối đa về công suất phát xạ giả hoặc độ suy giảm phát xạ tối thiểu đối
+với thiết bị vô tuyến được miễn giấy phép sử dụng tần số vô tuyến điện tương ứng.
+<jsontable name="bang_3"> </jsontable>
+ 
+_____________
+1 ERP (Effective
+Radiated Power): Công suất phát xạ hiệu dụng.
+2 EIRP
+(Equivalent Isotropically Radiated Power): Công suất phát xạ đẳng hướng tương
+đương.
+(*): Thiết
+bị nhận dạng vô tuyến ứng dụng trong hệ thống giao thông thông minh (thu phí điện
+tử không dừng) với mức công suất phát trên 500 mW đến 2000 mW ERP được sử dụng
+băng tần 920-923 MHz khi có giấy phép sử dụng tần số vô tuyến điện.
+ 
+2. Phân
+loại giới hạn phát xạ giả
+2.1. Giới hạn phát xạ giả 1:
+<jsontable name="bang_4"> </jsontable>
+2.2. Giới hạn phát xạ giả 2:
+<jsontable name="bang_5"> </jsontable>
+2.3. Giới hạn phát xạ giả
+3:
+a. Phát xạ giả băng hẹp:
+<jsontable name="bang_6"> </jsontable>
+b. Phát xạ giả băng rộng:
+<jsontable name="bang_7"> </jsontable>
+2.4. Giới hạn phát xạ giả 4:
+<jsontable name="bang_8"> </jsontable>
+2.5. Giới hạn phát xạ giả 5:
+<jsontable name="bang_9"> </jsontable>
+2.6. Giới hạn phát xạ giả 6:
+<jsontable name="bang_10"> </jsontable>
+2.7. Giới hạn phát xạ giả 7:
+<jsontable name="bang_11"> </jsontable>
+2.8. Giới hạn phát xạ giả 8:
+<jsontable name="bang_12"> </jsontable>
+2.9. Giới hạn phát xạ giả 9:
+
+Chế độ phát tín hiệu:
+<jsontable name="bang_13"> </jsontable>
+Chế độ không phát tín hiệu:
+<jsontable name="bang_14"> </jsontable>
+2.10 Giới hạn phát xạ giả
+10:
+<jsontable name="bang_15"> </jsontable>
+ 
+PHỤ LỤC 3
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ CỰ LY NGẮN DÙNG CHO MỤC ĐÍCH CHUNG ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ
+VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_16"> </jsontable>
+ 
+PHỤ LỤC 4
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI ĐIỆN
+THOẠI KHÔNG DÂY ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_17"> </jsontable>
+ 
+PHỤ LỤC 5
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI HỆ
+THỐNG LIÊN LẠC DÀNH CHO THIẾT BỊ Y TẾ CẤY GHÉP (MICS), HỆ THỐNG ĐO LƯỜNG DÀNH
+CHO THIẾT BỊ Y TẾ CẤY GHÉP (MITS) ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN
+ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_18"> </jsontable>
+ 
+PHỤ LỤC 6
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ NHẬN DẠNG VÔ TUYẾN ĐIỆN (RFID) ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ
+TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_19"> </jsontable>
+(*): Thiết
+bị nhận dạng vô tuyến ứng dụng trong hệ thống giao thông thông minh (thu phí điện
+tử không dừng) với mức công suất phát trên 500 mW đến 2000 mW ERP được sử dụng
+băng tần 920-923 MHz khi có giấy phép sử dụng tần số vô tuyến điện.
+ 
+PHỤ LỤC 7
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ CẢNH BÁO VÀ PHÁT HIỆN VÔ TUYẾN ĐIỆN ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ
+VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_20"> </jsontable>
+ 
+PHỤ LỤC 8
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ ÂM THANH KHÔNG DÂY ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_21"> </jsontable>
+ 
+PHỤ LỤC 9
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ ĐIỀU KHIẾN TỪ XA VÔ TUYẾN ĐIỆN ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ
+TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_22"> </jsontable>
+ 
+PHỤ LỤC 10
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ MẠNG NỘI BỘ KHÔNG DÂY (WLAN) ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN
+ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm
+2016 của Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_23"> </jsontable>
+ 
+PHỤ LỤC 11
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ ĐO TỪ XA VÔ TUYẾN ĐIỆN ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_24"> </jsontable>
+ 
+PHỤ LỤC 12
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI THIẾT
+BỊ TRUYỀN HÌNH ẢNH KHÔNG DÂY ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_25"> </jsontable>
+ 
+PHỤ LỤC 13
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ TRUYỀN DỮ LIỆU BĂNG RỘNG ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN
+ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_26"> </jsontable>
+ 
+PHỤ LỤC 14
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ TRUYỀN DỮ LIỆU BĂNG SIÊU RỘNG ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ
+TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_27"> </jsontable>
+Chú thích 1:
+<jsontable name="bang_28"> </jsontable>
+ 
+PHỤ LỤC 15
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ RA-ĐA Ô TÔ ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_29"> </jsontable>
+ 
+PHỤ LỤC 16
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ VÒNG TỪ ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_30"> </jsontable>
+ 
+PHỤ LỤC 17
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ VÔ TUYẾN ĐIỆN ĐẶT TRÊN PHƯƠNG TIỆN NGHỀ CÁ ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG
+TẦN SỐ VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_31"> </jsontable>
+- Chú thích 1: Tần số trung
+tâm và mục đích sử dụng của các kênh tần số
+<jsontable name="bang_32"> </jsontable>
+Trong Bảng trên, các loại
+Kênh được quy định như sau:
+Kênh an toàn, cứu nạn
+là kênh dành riêng phục vụ thông tin an toàn, cứu nạn.
+Kênh liên lạc là kênh
+dùng cho thông tin liên lạc, trao đổi tin tức.
+Kênh gọi là kênh dành
+riêng để thiết lập cuộc gọi.
+- Chú thích 2:
+1.1. Điều kiện sử dụng kênh
+an toàn, cứu nạn
+1.1.1. Trong trường hợp khẩn
+cấp, gây nguy hiểm đến tính mạng và phương tiện trên biển, ngoài việc sử dụng
+kênh 9 (dành riêng phục vụ thông tin an toàn cứu nạn), tổ chức, cá nhân khi gửi
+thông tin hoặc tín hiệu cấp cứu còn có thể phát sóng để thu hút sự chú ý trên bất
+cứ kênh nào trong Bảng phân kênh tần số.
+1.1.2. Khi nhận được thông
+tin, tín hiệu cấp cứu, các đài vô tuyến điện phải lập tức ngừng phát sóng trên
+tần số có khả năng gây nhiễu cho thông tin cấp cứu và phải liên tục lắng nghe
+trên tần số phát gọi cấp cứu; trả lời và thực hiện ngay mọi hỗ trợ cần thiết, đồng
+thời thông báo cho cơ quan tìm kiếm cứu nạn.
+1.2. Điều kiện sử dụng kênh
+gọi
+1.2.1. Kênh gọi (kênh 11 và
+kênh 19) chỉ dùng để thiết lập cuộc gọi giữa các phương tiện nghề cá.
+1.2.2. Kênh gọi chỉ được sử
+dụng trong khoảng thời gian tối đa 1 phút. Đài gọi xưng tên và gọi tên của đài
+bị gọi (lặp đi lặp lại 3 lần) trên kênh gọi. Ngay sau khi nhận được tín hiệu trả
+lời của đài bị gọi, đài gọi chủ động chỉ định kênh liên lạc để hai đài cùng
+chuyển sang làm việc ở kênh liên lạc; không được liên lạc ở kênh gọi.
+1.3. Điều kiện sử dụng kênh liên
+lạc
+1.3.1. Kênh liên lạc được lựa
+chọn trong số 37 kênh theo Bảng phân kênh tần số (trừ các kênh an toàn, cứu nạn
+và kênh gọi). Trong quá trình làm việc nếu bị nhiễu do đài khác gây ra, có thể
+chuyển đổi sang kênh liên lạc khác để tránh nhiễu.
+1.3.2. Kênh liên lạc chỉ được
+sử dụng trong khoảng thời gian tối đa 5 phút, trường hợp phải kéo dài thời gian
+thì sau khi liên lạc được 5 phút phải tạm ngừng một phút rồi mới tiếp tục liên
+lạc.
+1.4. Người sử dụng thiết bị
+phát sóng vô tuyến điện không được có các hành vi sau đây:
+1.4.1. Sử dụng công suất vượt
+quá mức công suất phát hạn chế quy định tại Phụ lục này.
+1.4.2. Gây nhiễu có hại cho
+kênh an toàn, cứu nạn.
+1.4.3. Dùng kênh an toàn, cứu
+nạn cho mục đích thiết lập cuộc gọi và liên lạc.
+1.4.4. Dùng kênh gọi cho mục
+đích liên lạc (trừ thông tin cấp cứu).
+1.4.5. Chiếm dụng kênh liên
+lạc liên tục vượt quá thời gian 5 phút hoặc phát bất kỳ một sóng mang nào xen
+giữa các cuộc gọi.
+1.4.6. Phát tín hiệu gọi,
+tín hiệu nhận dạng liên tục, lặp đi lặp lại trên kênh gọi vượt quá thời gian 1
+phút.
+1.4.7. Phát tín hiệu nhận dạng
+đồng thời trên hai hoặc nhiều tần số khi chỉ liên lạc với một đài khác.
+ 
+PHỤ LỤC 18
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ LIÊN LẠC DÙNG BỘ ĐÀM CÔNG SUẤT THẤP ĐƯỢC MIỄN GIẤY PHÉP SỬ DỤNG TẦN SỐ
+VÔ TUYẾN ĐIỆN
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_33"> </jsontable>
+ 
+PHỤ LỤC 19
+ĐIỀU KIỆN KỸ THUẬT VÀ KHAI THÁC ĐỐI VỚI
+THIẾT BỊ VÔ TUYẾN DÙNG CHO MỤC ĐÍCH AN TOÀN, CỨU NẠN HÀNG HẢI
+(Ban hành kèm theo Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của
+Bộ trưởng Bộ Thông tin và Truyền thông)
+<jsontable name="bang_34"> </jsontable>
+(*): Kênh tần số hoạt động mặc
+định quốc tế: AIS1 (161,9625 ÷ 161,9875 MHz), AIS2 (162,0125 ÷ 162,0375 MHz).

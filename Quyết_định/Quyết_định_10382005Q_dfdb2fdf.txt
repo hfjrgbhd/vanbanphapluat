@@ -1,0 +1,67 @@
+Index: 142651
+Tiêu đề: Quyết định 1038/2005/QĐ-UBND ban hành danh sách tên miền, địa chỉ IP trong các cơ quan hành chính sự nghiệp tỉnh Hà Nam tham gia hệ thống mạng HaNamNet, CPNet và Internet
+Loại văn bản: Quyết định
+Số hiệu: 1038/2005/QĐ-UBND
+Ngày ban hành: 23/06/2005
+Ngày hiệu lực: Đã biết
+Người ký: Đinh Văn Cương
+Nơi ban hành: Tỉnh Hà Nam
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+
+ 
+QUYẾT ĐỊNH
+V/V BAN HÀNH DANH SÁCH TÊN MIỀN, ĐỊA CHỈ IP TRONG CÁC CƠ QUAN
+HÀNH CHÍNH SỰ NGHIỆP TỈNH HÀ NAM THAM GIA HỆ THỐNG MẠNG HANAMNET, CPNET VÀ
+INTERNET
+ỦY BAN NHÂN DÂN TỈNH HÀ NAM
+- Căn cứ Luật tổ chức HĐND và UBND được quốc
+hội thông qua ngày 26/11/2003;
+- Căn cứ Quyết định số 112/2001/QĐ-TTg, ngày 25/7/2001
+của Thủ tưởng Chính phủ về việc phê duyệt Đề án Tin học hóa quản lý hành chính
+Nhà nước giai đoạn 2001-2005;
+- Căn cứ vào Quyết định số 838/QĐ-UB ngày
+2/8/2002 của UBND tỉnh Hà Nam về việc phê duyệt Đề án tin học hóa quản lý hành
+chính Nhà nước tỉnh Hà Nam, giai đoạn 2001-2005;
+- Theo đề nghị của Ban Điều hành Đề án 112 của
+tỉnh Hà Nam.
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này là danh sách tên miền, địa
+chỉ IP của các cơ quan hành chính sự nghiệp tỉnh Hà Nam tham gia kết nối hệ thống
+mạng HaNamNet, CPNet và Internet (Theo phụ lục đính kèm).
+Điều 2. Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký.
+Điều 3. Chánh Văn phòng UBND tỉnh; thủ trưởng các Sở, Ban, Ngành; Chủ
+tịch UBND các huyện, thị xã; giám đốc Trung tâm tin học và các đơn vị có liên
+quan chịu trách nhiệm thi hành Quyết định này./.
+ 
+
+<jsontable name="bang_1"> </jsontable>
+
+ 
+PHỤ LỤC 1
+DANH SÁCH TÊN MIỀN CỦA CÁC ĐƠN VỊ HÀNH CHÍNH SỰ
+NGHIỆP THAM GIA HỆ THỐNG THÔNG TIN DIỆN RỘNG -HANAMNET
+(Ban hành kèm theo Quyết định số:1038/2005/QÐ-UBND, ngày 23 tháng 6
+năm 2005 của UBND tỉnh Hà Nam)
+<jsontable name="bang_2"> </jsontable>
+ 
+PHỤ LỤC 2
+ĐỊA CHỈ IP CỦA CÁC ĐƠN VỊ HÀNH CHÍNH SỰ NGHIỆP
+TRONG HỆ THỐNG THÔNG TIN DIỆN RỘNG – HANAMNET
+(Ban hành kèm theo Quyết định số: 1038/2005/QÐ-UBND, ngày23 tháng 6
+năm 2005 của UBND tỉnh Hà Nam)
+1.   Địa chỉ IP cho
+gateway: 10.94.x.1
+2.   Địa chỉ IP cho
+các thiết bị mạng: Từ 10.94.x.2 đến 10.94.x.15
+3.   Địa chỉ IP cho
+các thiết bị máy trạm:
+o   
+Từ 10.94.x.50 đến 10.94.x.254
+o   
+Không sử dụng 2 địa chỉ: 10.94.x.0 và 10.94.x.255
+DANH SÁCH ĐỊA
+CHỈ IP CỦA CÁC ĐƠN VỊ HÀNH CHÍNH
+THAM GIA HỆ THỐNG THÔNG TIN DIỆN RỘNG –HANAMNET
+<jsontable name="bang_3"> </jsontable>

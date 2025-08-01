@@ -1,0 +1,620 @@
+Index: 4355
+Tiêu đề: Thông tư 13/2013/TT-BGTVT về Định mức kinh tế - kỹ thuật duy tu, bảo dưỡng hệ thống VTS luồng Sài Sòn - Vũng Tàu do Bộ trưởng Bộ Giao thông vận tải ban hành
+Loại văn bản: Thông tư
+Số hiệu: 13/2013/TT-BGTVT
+Ngày ban hành: 04/07/2013
+Ngày hiệu lực: Đã biết
+Người ký: Đinh La Thăng
+Nơi ban hành: Bộ Giao thông vận tải
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG TƯ
+BAN HÀNH ĐỊNH MỨC
+KINH TẾ-KỸ THUẬT DUY TU, BẢO DƯỠNG HỆ THỐNG VTS LUỒNG SÀI GÒN - VŨNG TÀU
+Căn cứ Nghị định số 107/2012/NĐ-CP  ngày 20 tháng 12
+năm 2012 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ
+chức của Bộ Giao thông vận tải;
+Theo đề nghị của Cục trưởng Cục Hàng hải Việt Nam
+và Vụ trưởng Vụ Khoa học-Công nghệ;
+Bộ trưởng Bộ Giao thông vận tải quy định về Định mức
+kinh tế - kỹ thuật duy tu, bảo dưỡng hệ thống VTS luồng Sài Gòn - Vũng Tàu như
+sau:
+Điều 1. Ban hành kèm theo Thông tư này
+Định mức kinh tế - kỹ thuật về duy tu, bảo dưỡng hệ thống VTS luồng Sài Gòn -
+Vũng Tàu.
+Điều 2. Thông tư này có hiệu lực kể từ
+ngày 20 tháng 8 năm 2013.
+Điều 3. Chánh Văn phòng Bộ, Chánh Thanh
+tra Bộ, Vụ trưởng các Vụ, Cục trưởng Cục Hàng hải Việt Nam, Giám đốc Cảng vụ
+Hàng hải thành phố Hồ Chí Minh, Thủ trưởng cơ quan, tổ chức và cá nhân có liên
+quan chịu trách nhiệm thi hành Thông tư này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+ĐỊNH MỨC KINH TẾ-KỸ THUẬT
+DUY TU, BẢO DƯỠNG
+HỆ THỐNG VTS LUỒNG SÀI GÒN-VŨNG TÀU
+(Ban hành kèm theo
+Thông tư số 13/2013/TT-BGTVT ngày 4 tháng 7 năm 2013 của Bộ trưởng Bộ Giao
+thông vận tải)
+1. Phạm vi điều chỉnh và đối tượng áp dụng
+1.1. Phạm vi điều chỉnh. Định mức này áp dụng cho hệ thống VTS luồng
+Sài Gòn - Vũng Tàu. Trong trường hợp muốn áp dụng Định mức này cho các hệ thống
+VTS khác thì phải có văn bản chấp thuận của Bộ Giao thông vận tải.
+1.2. Đối tượng áp dụng. Định mức này áp dụng đối với các cơ quan, đơn
+vị, tổ chức và cá nhân liên quan đến việc quản lý, duy tu, bảo dưỡng hệ thống
+VTS luồng Sài Gòn - Vũng Tàu.
+2. Giải thích từ ngữ
+2.1. VTS: hệ thống trợ giúp lưu thông hành hải (vessel traffic service
+system).
+2.2. Scada: hệ thống thu nhận dữ liệu, giám sát và điều khiển từ xa.
+2.3. Viba: hệ thống truyền dẫn vô tuyến tần số cao.
+2.4. Radar: hệ thống vô tuyến phát hiện mục tiêu và đo khoảng cách mục
+tiêu.
+2.5. COP: hệ thống máy chủ xử lý tín hiệu trung tâm.
+2.6. CSP: hệ thống lưu trữ dữ liệu.
+2.7. DP: hệ thống xử lý hiển thị mục tiêu.
+2.8. DBS: máy chủ quản lý cơ sở dữ liệu tàu.
+2.9. Lan: mạng máy tính nội bộ trong hệ thống.
+2.10. CCS: hệ thống điều khiển thông tin VHF trung tâm.
+2.11. VHF: hệ thống thông tin vô tuyến VHF.
+2.12. UPS: hệ thống thiết bị lưu trữ nguồn điện dự phòng.
+2.13. V3000: hệ thống thiết bị và phần mềm chuyên dụng chính cho hệ
+thống VTS.
+2.14. MIS: hệ thống quản lý thông tin dữ liệu tàu.
+2.15. AIS: hệ thống nhận dạng tự động đài bờ.
+2.16. ENC: hải đồ điện tử luồng Sài Gòn - Vũng Tàu.
+2.17. ATS: hệ thống thiết bị chuyển nguồn điện tự động giữa nguồn máy
+phát và nguồn điện lưới.
+2.18. Console: bàn điều khiển lưu thông tại 2 trung tâm VTS.
+3. Các cơ sở ban hành và nguyên tắc áp dụng
+chung
+3.1. Định mức này được xây dựng trên cơ sở các căn cứ sau: căn cứ theo
+tài liệu thiết kế của hệ thống; căn cứ theo nhật ký sử dụng và thực tế sử dụng
+hệ thống VTS trong thời gian qua; căn cứ vào tài liệu kỹ thuật của thiết bị;
+căn cứ vào kết quả tính toán khấu hao của các công ty tư vấn VTS nước ngoài,
+các hệ thống VTS khác trên thế giới; căn cứ vào yêu cầu đảm bảo hoạt động
+24/24h của hệ thống VTS luồng Sài Gòn - Vũng Tàu; căn cứ thời gian bảo dưỡng,
+sửa chữa hệ thống VTS trong thời gian qua kể từ thời gian sau khi lắp đặt thiết
+bị; các định mức đã sử dụng ổn định của Công ty TNHH MTV Thông tin điện tử hàng
+hải Việt Nam ban hành năm 2008, có kế thừa định mức về hệ thống VTS đã ban hành
+năm 2003.
+2. Nguyên tắc áp dụng:
+a) Những hạng mục được liệt kê trong định mức được bảo dưỡng, sửa chữa
+trong nước.
+b) Những hạng mục khác do đặc thù công nghệ độc quyền của nhà sản xuất
+và nhà thầu tích hợp hệ thống như phần mềm V3000, thiết bị V3000, hệ thống
+Radar, hệ thống Viba, truyền dẫn quang, hệ thống Scada, mạng WAN, AIS, database
+và một số thiết bị khác phải thuê ngoài bảo dưỡng, sửa chữa, nâng cấp phần mềm
+thì không tính trong định mức này.
+4. Định mức kinh tế-kỹ thuật bảo dưỡng
+thiết bị hệ thống VTS luồng Sài Gòn-Vũng Tàu
+Bảng 1. Bảng tổng hợp định mức bảo dưỡng
+thiết bị hệ thống VTS
+<jsontable name="bang_2"> </jsontable>
+Tổng hợp Định mức bảo dưỡng thiết bị hệ
+thống VTS
+4.1. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ ĐIỀU KHIỂN VÀ GIÁM
+SÁT CAMERA TẠI TRUNG TÂM VTS HỒ CHÍ MINH (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 2. Định mức bảo dưỡng thiết bị điều
+khiển và giám sát Camera tại trung tâm VTS Hồ Chí Minh
+<jsontable name="bang_3"> </jsontable>
+Định mức bảo dưỡng thiết bị điều khiển và
+giám sát Camera tại Trung tâm VTS Hồ Chí Minh
+Hao phí lao động:                                                                                27.8
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       18.2
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       9.6
+công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng (Vật tư gồm: Acetol,
+thiếc, nhựa thông, giẻ lau, chổi lông và các vật liệu phụ khác).
+4.2. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ QUANG VÀ CAMERA GIÁM
+SÁT TẠI TRẠM CAMERA (Chu
+kỳ bảo dưỡng 12 tháng)
+Bảng 3. Định mức bảo dưỡng thiết bị quang
+và camera giám sát tại trạm camera
+<jsontable name="bang_4"> </jsontable>
+Định mức bảo dưỡng thiết bị quang và camera
+giám sát tại trạm camera
+Hao phí lao động:                                                                                17.7
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       12.2
+công
+Kiểm soát viên không lưu bậc 1/5:                                                         5.5
+công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư thay thế gồm: Giấy A4, Acetol, thiếc, nhựa thông, băng dính,
+nẹp rút, Silicone, cao su non, RP7, giấy nhám, mỡ bò giẻ lau, chổi lông)
+4.3. ĐỊNH MỨC BẢO DƯỠNG MÁY PHÁT ĐIỆN VÀ ATS; NHÓM II
+- CÔNG SUẤT: 30 KVA - 60KVA (Chu
+kỳ bảo dưỡng 12 tháng)
+Bảng 4. Định mức bảo dưỡng Máy phát điện và
+ATS; Nhóm II - Công suất 30 - 60KVA
+<jsontable name="bang_5"> </jsontable>
+Định mức bảo dưỡng Máy phát điện và ATS;
+Nhóm II - Công suất 30 - 60KVA
+Hao phí lao động:                                                                                48.60
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       17.24
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       31.36
+công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Băng dính cách điện, keo dán, mỡ bò, giấy nhám tin, dầu
+RP7, nước cất, dầu nhờn, sơn chống gỉ, sơn màu, xăng, dung dịch chống đóng cặn
+DCA, giẻ lau, chổi lông)
+4.4. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ UPS 20KVA (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 5. Định mức bảo dưỡng thiết bị UPS
+20KVA
+<jsontable name="bang_6"> </jsontable>
+Định mức bảo dưỡng thiết bị UPS 20KVA
+Hao phí lao động:                                                                                24.2
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       18.7
+công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+5.5 công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Băng dính cách điện, keo dán, dầu RP7, cồn công nghiệp,
+giẻ lau, chổi lông)
+4.5. ĐỊNH MỨC BẢO DƯỠNG BIẾN THẾ CÁCH LY (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 6. Định mức bảo dưỡng Biến thế cách ly
+<jsontable name="bang_7"> </jsontable>
+Định mức bảo dưỡng Biến thế cách ly
+Hao phí lao động:                                                                                16
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       13.9
+công
+Kiểm soát viên không lưu bậc 1/5:                                                         
+2.1 công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Băng dính cách điện, keo dán, dầu RP7, cồn công nghiệp,
+giẻ lau, chổi lông)
+4.6. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ ATS (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 7. Định mức bảo dưỡng thiết bị ATS
+<jsontable name="bang_8"> </jsontable>
+Định mức bảo dưỡng thiết bị ATS
+Hao phí lao động:                                                                                10.3
+công
+Kiểm soát viên không lưu bậc 3/5:                                                        
+4.5 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+5.8 công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Băng dính cách điện, keo dán, mỡ bò, giấy nhám tin, dầu
+RP7, sơn chống gỉ, sơn màu, xăng, giẻ lau, chổi lông)
+4.7. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ CHIẾU SÁNG (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 8. Định mức bảo dưỡng thiết bị chiếu
+sáng
+<jsontable name="bang_9"> </jsontable>
+Định mức bảo dưỡng thiết bị chiếu sáng
+Hao phí lao động:                                                                                11.2
+công
+Kiểm soát viên không lưu bậc 3/5:                                                        
+7 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+4.2 công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Băng dính cách điện, kéo dán, mỡ bò, giấy nhám tin, dầu
+RP7, sơn chống gỉ, sơn màu, xăng, giẻ lau, chổi lông).
+4.8. ĐỊNH MỨC BẢO DƯỠNG TRẠM HẠ THẾ (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 9. Định mức bảo dưỡng Trạm hạ thế
+<jsontable name="bang_10"> </jsontable>
+Định mức bảo dưỡng Trạm hạ thế
+Hao phí lao động:                                                                                32.6
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       30.1
+công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+2.5 công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Băng dính cách điện, dầu chuyên dụng, máy bơm, thang nhôm,
+dụng cụ tháo mở chuyên dụng, đầu RP7, giấy nhám, giẻ lau, chổi lông)
+4.9. ĐỊNH MỨC BẢO DƯỠNG MÁY ĐIỀU HÒA NHIỆT ĐỘ (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 10. Định mức bảo dưỡng máy Điều hòa
+nhiệt độ
+<jsontable name="bang_11"> </jsontable>
+Định mức bảo dưỡng máy Điều hòa nhiệt độ
+Hao phí lao động:                                                                                6.2
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       5.8
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       0.9
+công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư gồm: Ga R22, R410A, hóa chất tẩy, sơn chống gỉ, mỡ bò, băng
+dính cách điện, sơn màu, dụng cụ tháo mở chuyên dụng, dầu RP7, giấy nhám, giẻ
+lau, chổi lông,…)
+4.10. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ VHF BỜ (100W) (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 11. Định mức bảo dưỡng thiết bị VHF bờ
+<jsontable name="bang_12"> </jsontable>
+Định mức bảo dưỡng thiết bị VHF bờ
+Hao phí lao động:                                                                                42.7
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       16
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       26.7
+công
+Vật tư dùng bảo dưỡng - 10% chi phí nhân công tổng
+(Vật tư thay thế gồm: Giấy A4, Acetol, thiếc, nhựa thông, băng dính,
+nẹp rút, Silicone, cao su non, RP7, giấy nhám, mỡ bò giẻ lau, chổi lông)
+4.11. ĐỊNH MỨC BẢO DƯỠNG HỆ THỐNG VHF TẠI TRUNG TÂM (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 12. Định mức bảo dưỡng hệ thống VHF
+tại trung tâm
+<jsontable name="bang_13"> </jsontable>
+Định mức bảo dưỡng hệ thống VHF tại trung
+tâm
+Hao phí lao động:                                                                                58.8
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       40.1
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       18.7
+công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư thay thế gồm: Giấy A4, Acetol, thiếc, nhựa thông, băng dính,
+nẹp rút, Silicone, cao su non, RP7, giấy nhám, mỡ bò giẻ lau, chổi lông)
+4.12. ĐỊNH MỨC BẢO DƯỠNG THIẾT BỊ VHF KHẨN CẤP (Chu kỳ bảo dưỡng 12 tháng)
+Bảng 13. Định mức bảo dưỡng thiết bị VHF
+khẩn cấp
+<jsontable name="bang_14"> </jsontable>
+Định mức bảo dưỡng thiết bị VHF khẩn cấp
+Hao phí lao động:                                                                                15.9
+công
+Kiểm soát viên không lưu bậc 3/5:                                                        
+7.1 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+8.8 công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư thay thế gồm: Giấy A4, Acetol, thiếc, nhựa thông, băng dính,
+nẹp rút, Silicone, cao su non, RP7, giấy nhám, mỡ bò giẻ lau, chổi lông...)
+4.13. ĐỊNH MỨC BẢO DƯỠNG HỆ THỐNG CHỐNG SÉT (trực
+tiếp, nguồn, tiếp đất) (Chu
+kỳ bảo dưỡng 01 năm)
+Bảng 14. Định mức bảo dưỡng hệ thống chống
+sét
+<jsontable name="bang_15"> </jsontable>
+Định mức bảo dưỡng hệ thống chống sét
+Hao phí lao động:                                                                                23
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       20.9
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       2.1
+công
+Vật tư dùng bảo dưỡng = 10% chi phí nhân công tổng
+(Vật tư bảo dưỡng gồm: Kẹp cáp, thiếc, nhựa thông, băng dính cách điện,
+RP7, cồn công nghiệp, giấy nhám, mỡ bò, giẻ lau, chổi lông...)
+5. ĐỊNH MỨC KINH TẾ KỸ THUẬT SỬA CHỮA VÀ
+THAY THẾ CÁC THIẾT BỊ HỆ THỐNG VTS LUỒNG SÀI GÒN-VŨNG TÀU
+Bảng 15. Tổng hợp Định mức kinh tế kỹ thuật
+sửa chữa và thay thế các thiết bị hệ thống VTS
+<jsontable name="bang_16"> </jsontable>
+Tổng hợp Định mức kinh tế kỹ thuật sửa chữa
+và thay thế các thiết bị hệ thống VTS
+5.1. ĐỊNH MỨC KIỂM TRA, THAY THẾ HỆ THỐNG CÁC THIẾT BỊ
+ĐIỀU KHIỂN VÀ HIỂN THỊ CAMERA
+Bảng 16. Định mức kiểm tra, thay thế hệ
+thống các thiết bị điều khiển và hiển thị Camera
+<jsontable name="bang_17"> </jsontable>
+Định mức kiểm tra, thay thế hệ thống các
+thiết bị điều khiển và hiển thị Camera
+Hao phí lao động:                                                                                15.95
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       11.75
+công
+Kiểm soát viên không lưu bậc 2/5:                                                         2.1
+công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+2.1 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: Bàn phím điều khiển; Bộ chia tín hiệu; Ma trận; Bộ
+chuyển đổi; Đầu ghi...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.2. ĐỊNH MỨC KINH TẾ KỸ THUẬT KIỂM TRA, THAY THẾ HỆ
+THỐNG CAMERA CCTV
+Bảng 17. Định mức kinh tế kỹ thuật kiểm tra,
+thay thế hệ thống Camera CCTV
+<jsontable name="bang_18"> </jsontable>
+Định mức kinh tế kỹ thuật kiểm tra, thay
+thế hệ thống Camera CCTV
+Hao phí lao động:                                                                                17.2
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       13.5
+công
+Kiểm soát viên không lưu bậc 2/5:                                                        
+1.6 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+2.1 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: Camera dome; Camera dome IP; Phụ kiện Camera; Bộ
+nguồn Camera; Bộ chuyển đổi quang; giá đỡ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.3. ĐỊNH MỨC KINH TẾ KỸ THUẬT KIỂM TRA, THAY THẾ HỆ
+THỐNG MÁY PHÁT ĐIỆN
+Bảng 18. Định mức kinh tế kỹ thuật kiểm
+tra, thay thế hệ thống Máy phát điện
+<jsontable name="bang_19"> </jsontable>
+Định mức kinh tế kỹ thuật kiểm tra, thay
+thế hệ thống Máy phát điện
+Hao phí lao động:                                                                                45.1
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       36.25
+công
+Kiểm soát viên không lưu bậc 2/5:                                                       7.25
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       1.6
+công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: lọc Nhớt; lọc dầu; lọc gió; nước làm mát; dây curoa,
+nhớt, bộ AVR; bo hiển thị; bo điều khiển ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.4. ĐỊNH MỨC KINH TẾ KỸ THUẬT KIỂM TRA THAY THẾ HỆ THỐNG
+UPS
+Bảng 19. Định mức kinh tế kỹ thuật kiểm tra,
+thay thế hệ thống UPS
+<jsontable name="bang_20"> </jsontable>
+Định mức kinh tế kỹ thuật kiểm tra, thay
+thế hệ thống UPS
+Hao phí lao động:                                                                                29.1
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       24
+công
+Kiểm soát viên không lưu bậc 2/5:                                                       3.5
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       1.6
+công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: tụ điện; quạt làm mát; bình ắcquy; bo sạc; bo điều
+khiển ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.5. ĐỊNH MỨC KINH TẾ KỸ THUẬT KIỂM TRA, THAY THẾ HỆ
+THỐNG ĐIỆN
+Bảng 20. Định mức kinh tế kỹ thuật kiểm
+tra, thay thế hệ thống Điện
+<jsontable name="bang_21"> </jsontable>
+Định mức kinh tế kỹ thuật kiểm tra, thay
+thế hệ thống Điện
+Hao phí lao động:                                                                                16.2
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       6.5
+công
+Kiểm soát viên không lưu bậc 2/5:                                                       7.65
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       2.05
+công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế:
+I. Máy biến thế cách ly: quạt làm mát; đèn chỉ thị; aptomat 63A; cuộn
+dây (sơ cấp + thứ cấp); dây điện, ốc vít...
+II. ATS: bộ điều khiển chuyển mạch, cầu chì, khởi động từ, các tiếp điểm
+đấu dây...
+III. Chiếu sáng: tăng phô, đèn, tụ điện, starter, công tắc, hệ thống dây
+tải điện...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.6. ĐỊNH MỨC KINH TẾ KỸ THUẬT KIỂM TRA THAY THẾ TRẠM
+ĐIỆN HẠ THẾ (thuộc trạm Radar)
+Bảng 21. Định mức kinh tế kỹ thuật kiểm
+tra, thay thế Trạm điện hạ thế
+<jsontable name="bang_22"> </jsontable>
+Định mức kinh tế kỹ thuật kiểm tra, thay
+thế Trạm điện hạ thế
+Hao phí lao động:                                                                                20.75
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       15.75
+công
+Kiểm soát viên không lưu bậc 2/5:                                                        
+3.4 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+1.6 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: cắt sét trung thế (LA); cầu chì trung thế (FCO);
+gioăng cao su; dầu; dây tiếp đất; đầu coss; tủ điện phân phối; ốc vít bulông;
+áp tô mát; máy biến áp; giá treo ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.7. ĐỊNH MỨC KINH TẾ KỸ THUẬT KIỂM TRA THAY THẾ MÁY ĐIỀU
+HÒA NHIỆT ĐỘ
+Bảng 22. Định mức kinh tế kỹ thuật kiểm
+tra, thay thế Máy điều hòa nhiệt độ
+<jsontable name="bang_23"> </jsontable>
+Định mức kinh tế kỹ thuật kiểm tra, thay
+thế Máy điều hòa nhiệt độ
+Hao phí lao động:                                                                                5.1
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       1.3
+công
+Kiểm soát viên không lưu bậc 2/5:                                                       3.2
+công
+Kiểm soát viên không lưu bậc 1/5:                                                       0.6
+công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: remote điều khiển; CB nguồn; ống đồng dẫn gas;
+simili cách nhiệt cho ống đồng; gas làm lạnh; dây điện nguồn; động cơ nén dàn
+nóng; board điều khiển dàn lạnh ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.8. ĐỊNH MỨC KIỂM TRA THAY THẾ CÁC THIẾT BỊ VHF TAIT
+800II
+Bảng 23. Định mức kiểm tra thay thế các
+thiết bị VHF TAIT 800II
+<jsontable name="bang_24"> </jsontable>
+Định mức kiểm tra thay thế thiết bị VHF
+TAIT 800II
+Hao phí lao động:                                                                                24.7
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       16.5
+công
+Kiểm soát viên không lưu bậc 2/5:                                                        
+6.7 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+1.5 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: ổ cắm điện; khối nguồn; quạt hút; khối khuyếch đại
+công suất; khối speaker; khối thu phát; bo mạch điều khiển thu phát; công tắc
+Relay; bộ lọc tín hiệu; bộ chuyển mạch; bộ nguồn 12V-5A; bộ cảm biến công suất;
+cáp truyền dữ liệu; cáp truyền tín hiệu VHF; đầu RJ45; đầu BNC; ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.9. ĐỊNH MỨC KIỂM TRA, THAY THẾ CÁC THIẾT BỊ ĐIỀU KHIỂN
+VHF TRUNG TÂM
+Bảng 24. Định mức kiểm tra thay thế các
+thiết bị điều khiển VHF trung tâm
+<jsontable name="bang_25"> </jsontable>
+Định mức kiểm tra thay thế các thiết bị điều
+khiển VHF trung tâm
+Hao phí lao động:                                                                                30.7
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       24.75
+công
+Kiểm soát viên không lưu bậc 2/5:                                                        
+4.5 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+1.45 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: khối xử lý trung tâm CCS, bo mạch nền CCS; bo mạch
+chuyển đổi tín hiệu; bo mạch điều khiển thu phát; hộp tiếp điểm; bộ chuyển mạch
+điều khiển tín hiệu; khối giao diện người dùng; bộ nguồn khối giao diện; khối
+thu phát tức thời; bộ nguồn màn hình; màn hình; bo mạch cảm ứng; CPU; RAM; HDD;
+bo mạch chủ PC; bo mạch chuyển đổi tín hiệu Voice/Data; PTT + Handset; Keyboard
++ Mouse; Footswitch 4- Micro; hộp tiếp điểm; cáp truyền dữ liệu; đầu RJ45;
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.10. ĐỊNH MỨC KIỂM TRA THAY THẾ THIẾT BỊ VHF KHẨN CẤP
+Bảng 25. Định mức kiểm tra thay thế thiết
+bị VHF khẩn cấp
+<jsontable name="bang_26"> </jsontable>
+Định mức kiểm tra thay thế thiết bị VHF
+khẩn cấp
+Hao phí lao động:                                                                                13.05
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       10.25
+công
+Kiểm soát viên không lưu bậc 2/5:                                                        
+1.5 công
+Kiểm soát viên không lưu bậc 1/5:                                                        
+1.3 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: máy VHFIC-M304; khối nguồn; anten; cáp truyền tín
+hiệu VHF; đầu BNC...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+5.11. ĐỊNH MỨC KIỂM TRA VÀ THAY THẾ HỆ THỐNG CHỐNG SÉT
+Bảng 26. Định mức kiểm tra và thay thế hệ thống
+chống sét
+<jsontable name="bang_27"> </jsontable>
+Định mức kiểm tra và thay thế hệ thống
+chống sét
+Hao phí lao động:                                                                                44.3
+công
+Kiểm soát viên không lưu bậc 3/5:                                                       40.25
+công
+Kiểm soát viên không lưu bậc 2/5:                                                             
+3 công
+Kiểm soát viên không lưu bậc 1/5:                                                         
+1.05 công
+- Vật tư phụ trợ bằng 10% chi phí nhân công.
+- Vật tư thay thế: Kim thu sét; cáp thoát sét; bộ cắt sét; bộ lọc sét;
+bộ cắt sét tín hiệu; tấm đồng; giá đỡ; bộ đếm ...
+(Xem chi tiết trong Phụ lục 1 - Định mức thay thế các
+thiết bị của hệ thống VTS trong 1 năm)
+6. Tổ chức thực hiện
+6.1. Giao Cục Hàng hải Việt Nam
+a) Chịu trách nhiệm tổ chức triển khai thực hiện, phổ biến, tuyên
+truyền cho các tổ chức và cá nhân có liên quan thực hiện/áp dụng Định mức này.
+b) Thường xuyên theo dõi, đôn đốc các đơn vị áp dụng định mức này, trong
+trường hợp phát hiện có sự khác nhau giữa quy định của Định mức này với các quy
+định khác liên quan thì báo cáo Bộ Giao thông vận tải để xem xét quyết định.
+c) Trong quá trình thực hiện nếu có những điểm chưa hợp lý, tập hợp nội
+dung và báo cáo Bộ Giao thông vận tải để sửa đổi, bổ sung cho phù hợp theo quy
+định.
+6.2. Giao Vụ Khoa học-Công nghệ định kỳ, đột xuất kiểm tra việc thực
+hiện Định mức này
+ 
+PHỤ LỤC 1
+ĐỊNH MỨC THAY THẾ
+THIẾT BỊ HỆ THỐNG VTS CHO 1 NĂM
+Bảng 27. Bảng tổng hợp định mức thay thế hệ
+thống thiết bị VTS
+<jsontable name="bang_28"> </jsontable>
+Định mức thay thế hệ thống thiết bị VTS cho
+1 năm
+I. ĐỊNH MỨC THAY THẾ CHO HỆ THỐNG RADAR
+Bảng 28. Định mức thay thế cho Hệ thống
+Radar
+<jsontable name="bang_29"> </jsontable>
+Hệ thống Radar
+II. ĐỊNH MỨC THAY THẾ CHO THIẾT BỊ CỦA HỆ
+THỐNG TRUYỀN DẪN
+Bảng 29. Định mức thay thế cho thiết bị của
+hệ thống truyền dẫn
+<jsontable name="bang_30"> </jsontable>
+Thiết bị của hệ thống truyền dẫn
+III. ĐỊNH MỨC THAY THẾ CHO THIẾT BỊ NHẬN
+DẠNG TỰ ĐỘNG AIS
+Bảng 30. Định mức thay thế cho thiết bị tự
+động nhận dạng AIS
+<jsontable name="bang_31"> </jsontable>
+IV. ĐỊNH MỨC THAY THẾ CHO HỆ THỐNG XỬ LÝ -
+LƯU TRỮ GIÁM SÁT ĐIỀU KHIỂN LƯU THÔNG - V3000
+Bảng 31. Định mức thay thế cho hệ thống xử
+lý-giám sát điều khiển lưu trữ lưu thông V3000
+<jsontable name="bang_32"> </jsontable>
+Hệ thống xử lý-giám sát điều khiển lưu trữ
+lưu thông V3000
+V. ĐỊNH MỨC THAY THẾ HỆ THỐNG CAMERA
+Bảng 32. Định mức thay thế hệ thống Camera
+<jsontable name="bang_33"> </jsontable>
+VI. ĐỊNH MỨC THAY THẾ HỆ THỐNG SCADA
+Bảng 33. Định mức thay thế hệ thống SCADA
+<jsontable name="bang_34"> </jsontable>
+Hệ thống SCADA
+VII. ĐỊNH MỨC THAY THẾ HỆ THỐNG CCS - VHF
+VÀ VHF KHẨN CẤP
+Bảng 34. Định mức thay thế hệ thống CCS-VHF
+và VHF khẩn cấp
+<jsontable name="bang_35"> </jsontable>
+Hệ thống CCS-VHF và VHF khẩn cấp
+VIII. ĐỊNH MỨC THAY THẾ HỆ THỐNG CUNG CẤP
+NGUỒN - CHIẾU SÁNG
+Bảng 35. Định mức thay thế hệ thống cung
+cấp nguồn chiếu sáng
+<jsontable name="bang_36"> </jsontable>
+Hệ thống chiếu nguồn chiếu sáng
+IX. ĐỊNH MỨC THAY THẾ HỆ THỐNG MÁY PHÁT
+ĐIỆN DỰ PHÒNG
+Bảng 36. Định mức thay thế hệ thống máy
+phát điện dự phòng
+<jsontable name="bang_37"> </jsontable>
+Hệ thống máy phát điện dự phòng
+X. ĐỊNH MỨC THAY THẾ HỆ THỐNG PHÒNG CHÁY
+CHỮA CHÁY
+Bảng 37. Định mức thay thế hệ thống phòng
+cháy chữa cháy
+<jsontable name="bang_38"> </jsontable>
+Hệ thống phòng cháy chữa cháy
+XI. ĐỊNH MỨC THAY THẾ HỆ THỐNG MÁY ĐIỀU HÒA
+NHIỆT ĐỘ
+Bảng 38. Định mức thay thế máy điều hòa
+nhiệt độ
+<jsontable name="bang_39"> </jsontable>
+XII. ĐỊNH MỨC THAY THẾ HỆ THỐNG CHỐNG SÉT
+Bảng 39. Định mức thay thế hệ thống chống
+sét
+<jsontable name="bang_40"> </jsontable>
+Hệ thống chống sét
+XIII. ĐỊNH MỨC THAY THẾ CÁC THIẾT BỊ KHÁC
+Bảng 40. Định mức thay thế các thiết bị
+khác
+<jsontable name="bang_41"> </jsontable>
+Các thiết bị khác
+XIV. ĐỊNH MỨC THAY THẾ THIẾT BỊ ĐO KIỂM
+Bảng 41. Định mức thay thế thiết bị đo kiểm
+<jsontable name="bang_42"> </jsontable>
+Thiết bị đo kiểm

@@ -1,0 +1,134 @@
+Index: 217878
+Tiêu đề: Quyết định 2286/QĐ-BYT năm 2017 quy định chuẩn và định dạng dữ liệu đầu ra sử dụng trong quản lý, giám định và thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế do Bộ Y tế ban hành
+Loại văn bản: Quyết định
+Số hiệu: 2286/QĐ-BYT
+Ngày ban hành: 02/06/2017
+Ngày hiệu lực: Đã biết
+Người ký: Phạm Lê Tuấn
+Nơi ban hành: Bộ Y tế
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC QUY ĐỊNH CHUẨN VÀ ĐỊNH DẠNG DỮ LIỆU ĐẦU RA SỬ DỤNG TRONG QUẢN
+LÝ, GIÁM ĐỊNH VÀ THANH TOÁN CHI PHÍ KHÁM BỆNH, CHỮA BỆNH BẢO HIỂM Y TẾ
+BỘ TRƯỞNG BỘ Y TẾ
+Căn cứ Nghị định số 63/2012/NĐ-CP 
+ngày 31/8/2012 của Chính phủ quy định về chức năng, nhiệm vụ, quyền hạn và cơ cấu
+tổ chức của Bộ Y tế;
+Căn cứ Nghị định số 166/2016/NĐ-CP 
+ngày 24/12/2016 của Chính phủ quy định về giao dịch điện tử trong lĩnh vực bảo
+hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp;
+Căn cứ Nghị quyết số 36a/NQ-CP
+ngày 14/10/2015 của Chính phủ về Chính phủ điện tử;
+Xét đề nghị của Vụ trưởng Vụ Bảo
+hiểm y tế,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này quy định chuẩn
+và định dạng dữ liệu đầu ra sử dụng trong quản lý, giám định và thanh toán chi
+phí khám bệnh, chữa bệnh bảo hiểm y tế, gồm:
+1. Bảng 1: Chỉ tiêu tổng hợp khám bệnh,
+chữa bệnh bảo hiểm y tế
+2. Bảng 2: Chỉ
+tiêu chi tiết thuốc thanh toán bảo hiểm y tế
+3. Bảng 3: Chỉ tiêu chi tiết dịch vụ
+kỹ thuật và vật tư thanh toán bảo hiểm y tế
+4. Bảng 4: Chỉ tiêu chỉ số kết quả cận
+lâm sàng
+5. Bảng 5: Chỉ tiêu
+theo dõi diễn biến lâm sàng
+6. Bảng 6: Danh mục nhóm theo chi phí
+7. Bảng 7: Danh
+mục mã khoa
+8. Bảng 8: Danh mục mã tai nạn thương
+tích
+Thông tin trong các bảng trên đây sử
+dụng bộ mã phông chữ theo tiêu chuẩn Unicode 8-bit (UTF-8), mô tả theo định dạng
+XML (eXtensible Markup Language).
+Điều 2. Tổ chức
+thực hiện
+1. Các cơ sở khám bệnh, chữa bệnh có
+trách nhiệm gửi dữ liệu điện tử về Cổng dữ liệu y tế của Bộ Y tế tại địa chỉ http://congdulieuyte.vn và Cổng
+tiếp nhận dữ liệu Hệ thống thông tin giám định bảo hiểm y tế của cơ quan Bảo hiểm
+xã hội tại địa chỉ https://gdbhyt.baohiemxahoi.gov.vn theo các thông tin trong
+Bảng 1, Bảng 2 và Bảng 3 quy định tại Điều 1 Quyết định này.
+2. Đối với Bảng 4, Bảng 5 quy định tại
+Điều 1 Quyết định này: Các cơ sở khám bệnh, chữa bệnh thực hiện việc chuyển dữ
+liệu điện tử theo lộ trình do Bộ Y tế quy định.
+Điều 3. Quyết định này có hiệu lực kể từ ngày ký, ban
+hành. Các quy định trước đây trái với quy định tại Quyết định này đều bị bãi bỏ.
+Điều 4. Các Ông/Bà Chánh Văn phòng Bộ Y tế, Vụ trưởng Vụ
+Bảo hiểm y tế và Vụ trưởng, Cục trưởng các Vụ, Cục trực thuộc Bộ Y tế, Giám đốc
+Sở Y tế các Tỉnh, Thành phố trực thuộc Trung ương và Thủ trưởng các đơn vị có
+liên quan chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+BẢNG 1.
+CHỈ TIÊU TỔNG HỢP KHÁM BỆNH, CHỮA BỆNH
+BHYT
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của Bộ trưởng Bộ
+Y tế)
+<jsontable name="bang_2"> </jsontable>
+ 
+BẢNG 2.
+CHỈ TIÊU CHI TIẾT THUỐC THANH TOÁN BHYT
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của Bộ trưởng Bộ
+Y tế)
+<jsontable name="bang_3"> </jsontable>
+Ghi chú:
+- Chi tiêu số thứ tự 18 (NGAY_YL) tạm thời chỉ bắt buộc đối với các cơ sở KCB đã
+có bệnh án điện tử
+- Dấu * là dấu nhân
+ 
+BẢNG 3.
+CHỈ TIÊU CHI TIẾT DỊCH VỤ KỸ THUẬT VÀ VẬT
+TƯ Y TẾ THANH TOÁN BHYT
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của Bộ trưởng Bộ Y tế)
+<jsontable name="bang_4"> </jsontable>
+Ghi chú:
+- Trường hợp dịch vụ kỹ thuật có sử dụng
+vật tư y tế kèm theo: ghi mã dịch vụ kỹ thuật tại chỉ tiêu
+thứ 3 (MA_DICH_VU), ghi mã vật tư y tế tại chỉ tiêu thứ 4 (MA_VAT_TU)
+- Chỉ tiêu số thứ
+tự 15 (NGAY_YL) tạm thời chi bắt buộc đối với các cơ sở KCB đã có bệnh án điện tử.
+- Dấu * là dấu nhân
+ 
+BẢNG 4.
+CHỈ TIÊU CHỈ SỐ KẾT QUẢ CẬN LÂM SÀNG
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của Bộ trưởng Bộ Y
+tế)
+<jsontable name="bang_5"> </jsontable>
+ 
+BẢNG 5.
+CHỈ TIÊU THEO DÕI DIỄN BIẾN LÂM SÀNG
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của Bộ trưởng Bộ Y tế)
+<jsontable name="bang_6"> </jsontable>
+ 
+BẢNG 6.
+DANH MỤC NHÓM THEO CHI PHÍ
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của Bộ trưởng Bộ Y tế)
+<jsontable name="bang_7"> </jsontable>
+ 
+BẢNG 7.
+DANH MỤC MÃ KHOA
+(Ban hành kèm theo Quyết định số 2286/QĐ-BYT ngày 02/6/2017 của
+Bộ trưởng Bộ Y tế)
+<jsontable name="bang_8"> </jsontable>
+Ghi chú:
+- Mã khoa bắt đầu
+bằng chữ "K" và 2 ký tự là số thứ tự tên khoa
+theo quy chế bệnh viện của Bộ Y tế và có bổ sung
+- Nếu là liên chuyên khoa thì mã khoa
+được ghi theo nguyên tắc: Kxxyyzz... trong đó: xx là số thứ
+tự khoa thứ nhất, yy là số thứ tự khoa thứ 2, zz là số thứ tự khoa thứ 3... được
+tham chiếu trong danh sách trên
+- Trường hợp một khoa trong danh sách
+trên được chia nhỏ thì mã khoa được ghi theo nguyên tắc:
+KXY.Z (Trong đó KXY là khoa gốc, Z là số thứ tự tăng từ 1
+đến n)
+ 
+BẢNG 8.
+DANH MỤC MÃ TAI NẠN THƯƠNG TÍCH
+<jsontable name="bang_9"> </jsontable>

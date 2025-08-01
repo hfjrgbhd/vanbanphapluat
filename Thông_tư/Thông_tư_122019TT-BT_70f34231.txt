@@ -1,0 +1,515 @@
+Index: 198068
+Tiêu đề: Thông tư 12/2019/TT-BTNMT về định mức kinh tế - kỹ thuật vận hành trạm thu dữ liệu viễn thám do Bộ trưởng Bộ Tài nguyên và Môi trường ban hành
+Loại văn bản: Thông tư
+Số hiệu: 12/2019/TT-BTNMT
+Ngày ban hành: 05/08/2019
+Ngày hiệu lực: Đã biết
+Người ký: Lê Công Thành
+Nơi ban hành: Bộ Tài nguyên và Môi trường
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+THÔNG TƯ
+BAN
+HÀNH ĐỊNH MỨC KINH TẾ - KỸ THUẬT VẬN HÀNH TRẠM THU DỮ LIỆU VIỄN THÁM
+BỘ TRƯỞNG BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
+Căn cứ Nghị định số 36/2017/NĐ-CP
+ngày 04 tháng 4 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn
+và cơ cấu tổ chức của Bộ Tài nguyên và Môi trường;
+Căn cứ Nghị định số 03/2019/NĐ-CP
+ngày 04 tháng 01 năm 2019 của Chính phủ quy định về hoạt động viễn thám;
+Theo đề nghị của Cục trưởng Cục Viễn thám quốc
+gia, Vụ trưởng Vụ Kế hoạch-Tài chính và Vụ trưởng Vụ Pháp chế;
+Bộ trưởng Bộ Tài nguyên và Môi trường ban hành
+Thông tư ban hành định mức kinh tế - kỹ thuật vận hành trạm thu dữ liệu viễn
+thám.
+Điều 1. Ban hành kèm theo Thông tư này Định mức kinh tế - kỹ thuật vận
+hành trạm thu dữ liệu viễn thám.
+Điều 2. Thông tư này có hiệu lực thi hành kể từ ngày 20 tháng 9 năm
+2019.
+Điều 3. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân
+dân các tỉnh, thành phố trực thuộc Trung ương, các đơn vị trực thuộc Bộ Tài
+nguyên và Môi trường, Sở Tài nguyên và Môi trường các tỉnh, thành phố trực thuộc
+Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông
+tư này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+VẬN
+HÀNH TRẠM THU DỮ LIỆU VIỄN THÁM
+(Ban hành kèm theo Thông tư số 12/2019/TT-BTNMT ngày 05 tháng 08 năm
+2019 của Bộ trưởng Bộ Tài nguyên và Môi trường)
+Phần I
+QUY ĐỊNH CHUNG
+1.1. Phạm vi điều chỉnh:
+Định mức kinh tế - kỹ thuật vận hành trạm thu dữ liệu
+viễn thám (sau đây gọi tắt là Định mức KT-KT) áp dụng cho các bước công việc
+(các nguyên công công việc vận hành 01 trạm thu dữ liệu viễn thám) sau:
+a) Công tác chuẩn bị trước khi thu nhận.
+b) Thu nhận và xử lý tín hiệu vệ tinh.
+c) Đánh giá chất lượng ảnh viễn thám.
+d) Đánh giá độ che phủ mây.
+đ) Cập nhật danh mục dữ liệu ảnh viễn thám.
+e) Sao lưu dữ liệu viễn thám mức 0.
+g) Theo dõi và đánh giá đơn hàng chụp ảnh viễn
+thám.
+h) Báo cáo kết quả thu ảnh viễn thám.
+i) Xử lý dữ liệu viễn thám từ mức 0 lên các mức cơ
+bản (theo Thông tư quy định hiện hành).
+k) Vận hành trạm thu theo chế độ khẩn cấp.
+l) Phối hợp vận hành giữa trạm thu dữ liệu viễn
+thám và trạm điều khiển vệ tinh viễn thám.
+m) Xử lý sự cố kỹ thuật 
+n) Bảo trì hệ thống trạm thu dữ liệu viễn thám.
+Các bước công việc được chia thành 03 nhóm như sau:
+- Công việc theo quy trình hàng ngày bắt buộc thực
+hiện Công tác chuẩn bị trước khi thu nhận; Thu nhận và xử lý tín hiệu vệ tinh;
+Đánh giá chất lượng ảnh viễn thám; Đánh giá độ che phủ mây; Cập nhật danh mục dữ
+liệu ảnh viễn thám; Sao lưu dữ liệu viễn thám mức 0; Phối hợp vận hành giữa trạm
+thu dữ liệu viễn thám và trạm điều khiển vệ tinh viễn thám.
+- Công việc mang tính đột xuất
+(Xử lý sự cố kỹ thuật; Vận hành trạm theo chế độ khẩn cấp).
+- Công việc thực hiện hàng
+tháng, quý hoặc theo đơn hàng (Báo cáo kết quả thu ảnh viễn thám; Bảo trì hệ thống
+trạm thu dữ liệu viễn thám; Theo dõi và đánh giá đơn hàng chụp ảnh viễn thám).
+1.2. Đối
+tượng áp dụng
+a) Định mức kinh tế - kỹ thuật
+(KT-KT) này áp dụng đối với các cơ quan quản lý nhà nước, tổ chức có liên quan
+đến việc quản lý và vận hành trạm thu dữ liệu viễn thám ở Việt Nam.
+b) Định mức KT-KT được sử dụng
+để tính đơn giá sản phẩm, làm căn cứ lập dự toán và quyết toán cho việc quản lý
+và vận hành cho 01 trạm thu dữ liệu viễn thám ở Việt Nam.
+c) Định mức KT-KT được sử dụng
+để phục vụ công tác điều hành sản xuất của các đơn vị sản xuất cơ sở và biên soạn
+định mức tổng hợp phục vụ công tác quản lý sản xuất của Bộ Tài nguyên và Môi
+trường.
+1.3. Cơ sở
+xây dựng định mức
+a) Quyết định số 1340/QĐ-BTNMT ngày 26 tháng 04 năm 2018 phê duyệt
+điều chỉnh Chương trình xây dựng Định mức kinh tế - kỹ thuật của Bộ Tài nguyên
+và Môi trường giai đoạn 2016-2020.
+b) Nghị định số 72/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính
+phủ về việc quy định mức lương cơ sở đối với cán bộ, công chức, viên chức và lực
+lượng vũ trang (từ ngày 01 tháng 7 năm 2018, mức lương cơ sở là 1.390.000 đồng/tháng).
+c) Nghị định số 204/2004/NĐ-CP ngày 14/12/2004 của Chính phủ về
+Chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang.
+d) Thông tư số 39/2015/TT-BTNMT ngày 09 tháng 7 năm 2015 của Bộ
+trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật vận hành trạm thu ảnh vệ
+tinh.
+đ) Thông tư số 04/2017/TT-BTNMT ngày 03 tháng 4 năm 2017 của Bộ
+trưởng Bộ Tài nguyên và Môi trường quy định xây dựng định mức ngành tài nguyên
+và môi trường.
+e) Thông tư số 136/2017/TT-BTC ngày 22 tháng 12 năm 2017 của Bộ
+Tài chính quy định lập, quản lý, sử dụng kinh phí chi hoạt động kinh tế đối với
+các nhiệm vụ chi về tài nguyên và môi trường.
+g) Thông tư số 45/2018/TT-BTC ngày 07 tháng 05 năm 2018 của Bộ
+Tài chính hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại
+cơ quan, tổ chức, đơn vị và tài sản cố định do nhà nước giao cho doanh nghiệp
+quản lý không tính thành phần vốn nhà nước tại doanh nghiệp.
+h) Trang thiết bị kỹ thuật sử dụng
+phổ biến trong công tác vận hành trạm thu dữ liệu viễn thám.
+i) Quy định hiện hành của Nhà
+nước về quản lý, sử dụng công cụ lao động (dụng cụ, thiết bị, máy móc) và bảo hộ
+lao động cho người sản xuất.
+k) Tổ chức sản xuất, trình độ
+lao động công nghệ của người lao động trong vận hành trạm thu dữ liệu viễn
+thám.
+1.4.
+Phương pháp xây dựng định mức
+Định mức kinh tế - kỹ thuật xây
+dựng bằng phương pháp tổng hợp (phương pháp thống kê, kinh nghiệm và ước lượng
+so sánh) và phương pháp phân tích, tính toán.
+a)
+Nhóm phương pháp tổng hợp gồm có :
+-
+Phương pháp thống kê.
+-
+Phương pháp kinh nghiệm.
+-
+Phương pháp dân chủ bình nghị.
+-
+Phương pháp đấu thầu mức.
+-
+Phương pháp thống kê - kinh nghiệm.
+b)
+Nhóm phương pháp phân tích gồm có:
+-
+Phương pháp phân tích tính toán.
+-
+Phương pháp phân tích - khảo sát.
+-
+Phương pháp so sánh điển hình.
+1.5. Quy định
+viết tắt
+Bảng
+01
+<jsontable name="bang_2"> </jsontable>
+1.6. Các
+quy định khác
+1.6.1. Định mức lao động
+công nghệ
+Định mức lao động công nghệ
+(sau đây gọi tắt là Định mức lao động) là thời gian lao động trực tiếp cần thiết
+để sản xuất ra một sản phẩm. Nội dung của định mức lao động bao gồm:
+a) Nội dung công việc: quy định
+các thao tác cơ bản để thực hiện bước công việc (nguyên công công việc).
+b) Phân loại khó khăn: quy định
+các yếu tố chính gây ảnh hưởng đến việc thực hiện của bước công việc làm căn cứ
+để phân loại khó khăn.
+c) Định
+biên: xác định số lượng và cấp bậc kỹ thuật của lao động thực hiện bước công việc.
+d) Định mức: quy định thời gian
+lao động trực tiếp để sản xuất một đơn vị sản phẩm; đơn vị tính là công /đơn vị
+sản phẩm.
+Ngày công (ca) tính bằng 8 giờ
+làm việc.
+1.6.2. Định mức vật tư và
+thiết bị
+a) Định mức vật tư và thiết bị
+bao gồm định mức sử dụng vật liệu, định mức sử dụng dụng cụ (công cụ) và định mức
+sử dụng thiết bị (máy móc).
+- Định mức sử
+dụng vật liệu: là số lượng vật liệu cần thiết để sản xuất ra một đơn vị sản phẩm.
+- Định mức sử dụng dụng cụ: là
+thời gian (ca) người lao động trực tiếp sử dụng dụng cụ để sản xuất ra một đơn
+vị sản phẩm.
+- Định mức sử dụng thiết bị: là
+thời gian (ca) người lao động trực tiếp sử dụng thiết bị cần thiết để sản xuất
+ra một đơn vị sản phẩm.
+b) Thời hạn sử dụng dụng cụ (thời
+gian tính hao mòn), thiết bị (thời gian tính khấu hao) là thời gian quy định sử
+dụng dụng cụ, thiết bị vào hoạt động sản xuất trong điều kiện bình thường, phù
+hợp với các thông số kinh tế - kỹ thuật của dụng cụ, thiết bị.
+- Thời hạn sử dụng dụng cụ: xác
+định bằng phương pháp thống kê; đơn vị tính là tháng.
+- Thời gian tính khấu hao thiết
+bị: theo quy định tại các văn bản pháp quy hiện hành.
+c) Mức cho các dụng cụ nhỏ, phụ
+được tính bằng 5% mức dụng cụ trong bảng định mức dụng cụ.
+d) Mức vật liệu nhỏ nhặt và hao
+hụt được tính bằng 8% mức vật liệu trong bảng định mức vật liệu.
+đ) Điện năng tiêu thụ của các dụng
+cụ, thiết bị dùng điện được tính trên cơ sở công suất của dụng cụ, thiết bị và
+định mức sử dụng dụng cụ, thiết bị.
+Trong quá trình áp dụng Định mức
+KT-KT này, nếu có vướng mắc hoặc phát hiện bất hợp lý, đề nghị phản ánh về Bộ
+Tài nguyên và Môi trường để tổng hợp, điều chỉnh kịp thời.
+Phần II
+ĐỊNH MỨC KINH TẾ - KỸ
+THUẬT VẬN HÀNH TRẠM THU DỮ LIỆU VIỄN THÁM
+2.1. Định
+mức lao động
+2.1.1. Định mức lao động của
+Công tác chuẩn bị trước khi thu nhận
+a) Nội dung công việc:
+- Kiểm tra trạng thái sẵn sàng
+hoạt động của thiết bị: Ăng ten; thiết bị điều khiển ăng ten; thiết bị chuyển đổi
+tần số; thiết bị dò tín hiệu; thiết bị đo phổ tần số; bộ giải điều chế tín hiệu,
+thiết bị GPS, thiết bị đo gió.
+- Chạy thử hệ thống thiết bị điều
+khiển ăng ten; kiểm tra các thông số kỹ thuật của các thiết bị sau khi chạy thử
+và ghi lại các thông số vào sổ trực.
+- Kiểm tra thiết bị trong
+phòng, tình trạng hoạt động và các cấu hình của các máy chủ thu nhận, xử lý và
+lưu trữ tín hiệu.
+- Kiểm tra kế hoạch thu ảnh và sự
+đồng bộ về mặt thời gian giữa hệ thống điều khiển ăng ten và hệ thống xử lý tín
+hiệu.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS2, 01 KS3,
+01 KS4, 01 KS5 (hoặc tương đương).
+d) Định mức: công nhóm/ngày vận
+hành.
+Bảng
+02
+<jsontable name="bang_3"> </jsontable>
+2.1.2. Định mức lao động của
+Thu nhận và xử lý ảnh vệ tinh
+a) Nội dung công việc
+- Theo dõi:
++ Tín hiệu thu nhận được
++ Các kênh truyền tín hiệu.
++ Thời gian truyền tín hiệu.
++ Vị trí thu theo kế hoạch thu ảnh.
++ Chất lượng của tín hiệu thu
+được từ vệ tinh.
++ Ghi vào sổ trực hàng ngày.
+- Giám sát:
++ Quá trình thu nhận.
++ Quá trình xử lý tín hiệu vệ
+tinh ra dữ liệu viễn thám mức 0.
+- Lưu trữ dữ liệu trên hệ thống
+lưu trữ trực tuyến của trạm thu dữ liệu viễn thám.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS2, 02 KS3,
+02 KS4, 01 KS5 (hoặc tương đương).
+d) Định mức: công nhóm/ngày vận
+hành.
+Bảng
+03
+<jsontable name="bang_4"> </jsontable>
+2.1.3. Định mức lao động của
+Đánh giá chất lượng ảnh viễn thám
+a) Nội dung công việc
+- Chia cảnh ảnh thành các phần
+bằng nhau.
+- Đánh giá chất lượng ảnh cho từng
+phần.
+- Tổng hợp kết quả đánh giá.
+- Thống kê kết quả thu và ghi
+vào sổ trực
+b) Phân loại khó khăn: Không
+phân loại khó khăn. 
+c) Định biên: 01 KS2 (hoặc
+tương đương).
+d) Định mức: công/ngày vận
+hành.
+Bảng
+04
+<jsontable name="bang_5"> </jsontable>
+2.1.4. Định mức lao động của
+Đánh giá độ che phủ mây
+a) Nội dung công việc
+- Chia cảnh ảnh thành các phần
+bằng nhau.
+- Đánh giá độ che phủ mây cho từng
+phần bằng phần mềm
+- Tổng hợp kết quả đánh giá.
+- Thống kê kết quả thu và ghi
+vào sổ trực.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS5 (hoặc
+tương đương).
+d) Định mức: công/ngày vận
+hành.
+Bảng
+05
+<jsontable name="bang_6"> </jsontable>
+2.1.5. Định mức lao động của
+Cập nhật danh mục dữ liệu ảnh viễn thám
+a) Nội dung công việc
+- Cập nhật kết quả đánh giá chất
+lượng ảnh vào danh mục dữ liệu.
+- Cập nhật kết quả đánh giá độ
+che phủ mây vào danh mục dữ liệu.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS4 (hoặc
+tương đương).
+d) Định mức: công/ngày vận
+hành.
+Bảng
+06
+<jsontable name="bang_7"> </jsontable>
+2.1.6. Định mức lao động của
+Sao lưu dữ liệu viễn thám mức 0
+a) Nội dung công việc
+- Lưu trữ dữ liệu ra băng từ
+thành hai (02 bản):
++ Tạo tệp mới để lưu trữ dữ liệu.
++ Chọn file ảnh cần lưu trữ
+trong danh mục dữ liệu đang chờ đợi lưu trữ.
+- Đặt tên và dán nhãn cho băng
+từ theo quy ước hoặc quy định đặt tên cho từng loại dữ liệu ảnh và chọn ổ băng
+từ lưu trữ.
+- Lưu trữ dữ liệu vào kho lưu
+trữ dữ liệu.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS3, 01 KS5
+(hoặc tương đương).
+d) Định mức: công nhóm/ngày vận
+hành.
+Bảng
+07
+<jsontable name="bang_8"> </jsontable>
+2.1.7. Định mức lao động của
+Theo dõi và đánh giá đơn hàng chụp ảnh viễn thám
+a) Nội dung công việc
+- Phân loại ảnh viễn thám đã được
+đánh giá chất lượng và độ che phủ mây cho từng đơn hàng.
+- Báo cáo về chất lượng ảnh so
+với yêu cầu đơn hàng cho cơ quan quản lý.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS4 (hoặc
+tương đương).
+d) Định mức: công/ngày vận
+hành.
+Bảng
+08
+<jsontable name="bang_9"> </jsontable>
+2.1.8. Định mức lao động của
+Báo cáo kết quả thu ảnh viễn thám
+a) Nội dung công việc:
+- Báo cáo đánh giá kết quả thu ảnh
+so với yêu cầu đặt chụp ảnh.
+- Báo cáo đánh giá khả năng cập
+nhật metadata ảnh viễn thám.
+- Kiểm tra thông tin ảnh sau
+khi được cập nhật.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS3, 01 KS4,
+01 KS5 (hoặc tương đương).
+d) Định mức: công nhóm/ngày vận
+hành.
+Bảng
+09
+<jsontable name="bang_10"> </jsontable>
+2.1.9. Định mức lao động của
+Vận hành trạm thu theo chế độ khẩn cấp
+a) Nội dung công việc:
+Việc vận
+hành trạm thu theo chế độ khẩn cấp được thực hiện khi có yêu cầu trực tiếp của
+Tổng Bí thư, Chủ tịch Quốc hội, Chủ tịch nước, Thủ tướng Chính phủ và thực hiện
+theo các bước công việc sau:
+- Công tác chuẩn bị trước khi
+thu nhận.
+- Thu nhận và xử lý tín hiệu vệ
+tinh.
+- Đánh giá chất lượng ảnh viễn
+thám.
+- Đánh giá độ che phủ mây.
+- Cập nhật danh mục dữ liệu ảnh
+viễn thám.
+- Sao lưu dữ liệu viễn thám mức
+0.
+- Theo dõi và đánh giá đơn hàng
+chụp ảnh viễn thám.
+- Báo cáo kết quả thu ảnh viễn
+thám.
+- Phối hợp vận
+hành giữa trạm thu dữ liệu viễn thám và trạm điều khiển vệ tinh viễn thám.
+- Xử lý sự cố kỹ thuật
+- Bảo trì hệ thống trạm thu dữ
+liệu viễn thám.
+Do việc vận hành trạm thu theo
+chế độ khẩn cấp không phải là nhiệm vụ thường xuyên mà là nhiệm vụ đột xuất nên
+tỷ trọng thời gian so với quá trình vận hành thường xuyên chỉ chiếm khoảng 10%.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS2, 02 KS3,
+04 KS4, 02 KS5 (hoặc tương đương).
+d) Định mức: công nhóm/ngày vận
+hành.
+Bảng
+10
+<jsontable name="bang_11"> </jsontable>
+2.1.10. Định mức lao động của
+Phối hợp vận hành trạm thu dữ liệu viễn thám và trạm điều khiển vệ tinh viễn
+thám
+a) Nội dung công việc
+- Lập và gửi kế hoạch thu ảnh:
++ Giao dịch nhận đơn đặt hàng.
++ Theo dõi thời tiết, xác định
+thời gian thu ảnh.
+- Liên hệ, thỏa thuận thống nhất
+với Cơ quan điều khiển vệ tinh.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS4, 01 KS5
+(hoặc tương đương).
+d) Định mức: công nhóm/ngày vận
+hành.
+Bảng
+11
+<jsontable name="bang_12"> </jsontable>
+2.1.11. Định mức lao động của
+Xử lý sự cố kỹ thuật
+a) Nội dung công việc:
+- Miêu tả sự cố vào sổ theo
+dõi.
+- Tổ chức họp nhóm để xử lý sự
+cố và Ghi chép chi tiết các bước xử lý sự cố.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS5 (hoặc
+tương đương).
+d) Định mức: công/ngày vận
+hành.
+Bảng
+12
+<jsontable name="bang_13"> </jsontable>
+2.1.12. Định mức lao động của
+Bảo trì hệ thống trạm thu dữ liệu viễn thám
+a) Nội dung công việc
+- Kiểm tra các nội dung phải bảo
+trì, bảo dưỡng trong ngày.
+- Kiểm tra và thực hiện bảo trì
+hàng tháng, sáu tháng và hàng năm.
+- Thực hiện bảo dưỡng hàng
+ngày.
+b) Phân loại khó khăn: Không
+phân loại khó khăn.
+c) Định biên: 01 KS4 (hoặc
+tương đương).
+d) Định mức: công/ngày vận
+hành.
+Bảng
+13
+<jsontable name="bang_14"> </jsontable>
+2.2. Định
+mức sử dụng vật liệu
+ca/ngày
+vận hành
+Bảng
+14
+<jsontable name="bang_15"> </jsontable>
+Ghi chú:
+(1) Mức cho Công việc theo quy
+trình hàng ngày được tính bằng 0,85 mức quy định tại Bảng 14;
+(2) Mức cho Công việc mang tính
+đột xuất được tính bằng 0,10 mức quy định tại Bảng 14;
+(3) Mức cho Công việc thực hiện
+hàng tháng, quý được tính bằng 0,05 mức quy định tại Bảng 14.
+2.3. Định
+mức sử dụng dụng cụ
+ca/ngày
+vận hành
+Bảng
+15
+<jsontable name="bang_16"> </jsontable>
+Ghi chú:
+(1) Mức cho Công việc theo quy
+trình hàng ngày được tính bằng 0,85 mức quy định tại Bảng 15;
+(2) Mức cho Công việc mang tính
+đột xuất được tính bằng 0,10 mức quy định tại Bảng 15;
+(3) Mức cho Công việc thực hiện
+hàng tháng, quý được tính bằng 0,05 mức quy định tại Bảng 15.
+2.4. Định
+mức sử dụng thiết bị
+ca/ngày
+vận hành
+Bảng
+16
+<jsontable name="bang_17"> </jsontable>
+Ghi chú:
+(1) Mức cho Công việc theo quy trình
+hàng ngày được tính bằng 0,85 mức quy định tại Bảng 16;
+(2) Mức cho Công việc mang tính
+đột xuất được tính bằng 0,1 mức quy định tại Bảng 16;
+(3) Mức cho Công việc thực hiện
+hàng tháng, quý được tính bằng 0,05 mức quy định tại Bảng 16.
+ 
+MỤC LỤC
+Phần I. Quy định chung
+1.1. Phạm vi điều chỉnh
+1.2. Đối tượng áp dụng
+1.3. Cơ sở xây dựng định mức
+1.4. Phương pháp xây dựng định
+mức
+1.5. Quy định viết tắt
+1.6. Các quy định khác
+Phần II. Định mức kinh tế kỹ
+thuật vận hành trạm thu dữ liệu viễn thám
+2.1. Định mức lao động
+2.2. Định mức vật liệu
+2.3. Định mức dụng cụ
+2.4. Định mức thiết bị

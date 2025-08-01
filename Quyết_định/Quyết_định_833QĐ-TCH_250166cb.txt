@@ -1,0 +1,1529 @@
+Index: 31448
+Tiêu đề: Quyết định 833/QĐ-TCHQ năm 2015 quy định về quản lý, vận hành Hệ thống thông quan tự động VNACCS/VCIS do Tổng cục trưởng Tổng cục Hải quan ban hành
+Loại văn bản: Quyết định
+Số hiệu: 833/QĐ-TCHQ
+Ngày ban hành: 26/03/2015
+Ngày hiệu lực: Đã biết
+Người ký: Vũ Ngọc Anh
+Nơi ban hành: Tổng cục Hải quan
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ
+VIỆC BAN HÀNH QUY ĐỊNH VỀ QUẢN LÝ, VẬN HÀNH HỆ THỐNG THÔNG QUAN TỰ ĐỘNG VNACCS/VCIS
+TỔNG CỤC TRƯỞNG TỔNG CỤC HẢI
+QUAN
+Căn cứ Luật Hải quan số 54/2014/QH13
+ngày 26/03/2014;
+Căn cứ Luật giao dịch điện tử số 51/2005/QH11
+ngày 29/11/2005;
+Cán cứ Luật Công nghệ thông tin số 67/2006/QH11
+ngày 29/06/2006;
+Căn cứ Nghị định số 63/2007/NĐ-CP ngày
+10/04/2007 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực
+công nghệ thông tin;
+Căn cứ Nghị định số 64/2007/NĐ-CP ngày
+10/04/2007 của Chính phủ về ứng dụng công nghệ thông tin trong hoạt động của cơ
+quan nhà nước;
+Căn cứ Quyết định số 02/2010/QĐ-TTg
+ngày 15/01/2010 của Thủ tướng Chính phủ quy định về chức năng, nhiệm vụ, quyền
+hạn và cơ cấu tổ chức của Tổng cục Hải quan thuộc Bộ Tài Chính;
+Xét đề nghị của Cục trưởng Cục Công nghệ
+thông tin và Thống kê Hải quan,
+QUYẾT ĐỊNH:
+Điều 1. Ban hành kèm theo Quyết định này “Quy định về quản lý, vận hành
+Hệ thống thông quan tự động VNACCS/VCIS”.
+Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.
+Điều 3. Cục trưởng Cục Công nghệ thông tin và Thống kê Hải quan, thủ
+trưởng các đơn vị thuộc Tổng cục Hải quan, cục trưởng Cục Hải quan các tỉnh, thành
+phố chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+VỀ
+QUẢN LÝ, VẬN HÀNH HỆ THỐNG THÔNG QUAN TỰ ĐỘNG VNACCS/VCIS
+(Ban hành kèm theo Quyết định số: 833/QĐ-TCHQ ngày 26 tháng 3 năm 2015 của Tổng
+cục trưởng Tổng cục Hải quan)
+Chương I
+QUY
+ĐỊNH CHUNG
+Điều 1. Đối
+tượng áp dụng
+Quy định này áp dụng đối với các đơn vị
+Hải quan, công chức Hải quan tham gia vào việc quản lý, vận hành hệ thống thông
+quan tự động VNACCS/VCIS được triển khai, ứng dụng trong ngành Hải quan.
+Điều 2. Phạm
+vi điều chỉnh
+Quy định này về cơ chế quản lý, vận
+hành, khai thác, đảm bảo an ninh, an toàn đối với hệ thống thông quan tự động
+VNACCS/VCIS được triển khai, ứng dụng trong ngành Hải quan.
+Điều 3. Giải
+thích từ ngữ
+Trong Quy định này, các từ ngữ được hiểu
+như sau:
+1. Hệ thống thông tin tập trung (Sau
+đây gọi là hệ thống thông tin): Bao gồm hệ thống VNACCS/VCIS, hệ thống thông
+tin nghiệp vụ hải quan có kết nối xử lý với hệ thống VNACCS/VCIS; các trang thiết
+bị phần cứng, phần mềm, cơ sở dữ liệu và hệ thống mạng triển khai tại Tổng cục
+Hải quan và các Cục Hải quan tỉnh, thành phố phục vụ cho các hoạt động kỹ thuật,
+nghiệp vụ trong ngành Hải quan.
+2. Hệ thống thông quan tự động VNACCS/VCIS: Là hệ thống
+thông quan theo mô hình xử lý dữ liệu tập trung do Nhật Bản viện trợ bao gồm
+hai phân hệ VNACCS và VCIS;
+3. Hệ thống thông tin nghiệp vụ Hải
+quan:
+Là hệ thống thông tin có kết nối, xử lý thông tin với hệ thống VNACCS/VCIS và
+bao gồm các phân hệ chính: Thông quan điện tử (E-Customs); Kế toán thuế xuất nhập
+khẩu (KTT); Giá tính thuế (GTT); quản lý rủi ro (Riskman); một số nhóm chức
+năng của Cổng thông tin hải quan một cửa quốc gia và một số phân hệ quản lý
+nghiệp vụ khác.
+4. Hệ thống an ninh mạng: Là tập hợp
+các thiết bị, phần mềm, chính sách phục vụ công tác quản trị, kiểm soát, phát
+hiện, ngăn ngừa truy cập bất hợp pháp và tấn công phá hoại các hệ thống công nghệ
+thông tin.
+5. Tính toàn vẹn dữ liệu: Là thông tin
+không thể bị sửa đổi, xóa hoặc bổ sung bởi người sử dụng không có thẩm quyền.
+6. Quyền sử dụng: Là quyền hạn
+được cấp cho một đơn vị, cá nhân để truy nhập, sử dụng một chương trình hoặc một
+tiến trình của hệ thống công nghệ thông tin.
+7. Định danh truy cập hệ thống: Là tên truy
+cập hệ thống được cấp cho một cán bộ, đơn vị hải quan.
+8. Cấu hình: Là việc thiết lập
+các thông số kỹ thuật cho phần cứng, phần mềm.
+9. Sao lưu dữ liệu: Là tạo bản
+sao phần mềm, dữ liệu nhằm mục đích bảo vệ chống lại sự mất mát, hư hỏng.
+10. Chính sách an toàn bảo mật: Là các quy định
+được thực hiện để đảm bảo an ninh, an toàn đối với hệ thống công nghệ thông tin.
+11. Tệp dữ liệu chuẩn (CSF - Center
+Setup File và Master File): là các tệp dữ liệu chứa thông tin về các
+danh mục chuẩn (mã đơn vị hải quan, cảng xếp hàng/dỡ hàng, biểu thuế...) được cập
+nhật vào hệ thống VNACCS/VCIS thông qua các cách thức khác nhau: thủ công (thiết
+lập bằng công cụ rồi đưa trực tiếp vào hệ thống thông qua xử lý batch định kỳ
+hàng ngày hoặc phản ánh tức thời trong trường hợp khẩn cấp), tự động (kết nối
+thông qua cơ sở dữ liệu DB to DB), hoặc trực tuyến (thông qua chức năng chương
+trình VCIS). Các tệp dữ liệu chuẩn trong VNACCS là các CSF file và trong VCIS
+là các Master file (để thuận tiện sau đây gọi chung là tệp dữ liệu chuẩn CSF).
+Điều 4. Quản lý, vận
+hành
+1. Quy định chung:
+1.1. Hệ thống thông tin phải được vận
+hành, khai thác dữ liệu theo đúng các quy định cụ thể tại quyết định này, quy định
+có liên quan và đúng theo quy trình nghiệp vụ hải quan;
+1.2. Thông tin phải được cập nhật đầy
+đủ, chính xác, kịp thời khi phát sinh qua từng bước của quy trình nghiệp vụ và
+quy định của từng hệ thống (hệ thống VNACCS/VCIS và các hệ thống xử lý tập
+trung có kết nối, xử lý thông tin với hệ thống VNACCS/VCIS). Nghiêm cấm các
+hình thức nhập gộp, nhập tắt thông tin vào hệ thống;
+1.3. Dữ liệu sau khi được chính thức cập
+nhật vào hệ thống thông tin chỉ được điều chỉnh hoặc sửa đổi bởi người có thẩm
+quyền và phải tuân thủ theo quy trình nghiệp vụ. Nghiêm cấm mọi hành vi truy cập
+và sửa đổi dữ liệu trái phép;
+1.4. Đảm bảo tính bí mật đối với các dữ
+liệu của hệ thống thông tin trong phạm vi quản lý của đơn vị mình theo quy định
+bí mật thông tin của Nhà nước.
+2. Trách nhiệm của các đơn vị, cá nhân
+trong quản lý, vận hành
+2.1. Lãnh đạo các cấp Hải quan có
+trách nhiệm tổ chức, phân công, kiểm tra, đôn đốc thực hiện đúng các quy định về
+xử lý, cập nhật, khai thác thông tin trên hệ thống, đảm bảo dữ liệu được cập nhập
+đầy đủ, chính xác và chịu trách nhiệm về toàn bộ các công việc vận hành hệ thống
+tại đơn vị mình quản lý, bao gồm:
+a. Duy trì hoạt động liên tục, ổn định
+và an toàn cho các hệ thống, thiết bị công nghệ thông tin được triển khai tại
+đơn vị và đảm bảo tính toàn vẹn của dữ liệu tại đơn vị mình;
+b. Quản lý quyền sử dụng hệ thống
+thông tin, phân quyền sử dụng chức năng hệ thống của các phân hệ được triển
+khai tại đơn vị mình cho cán bộ, công chức theo đúng chức năng nhiệm vụ được
+phân công;
+c. Thay đổi các mật khẩu, mã khóa mặc
+định ngay khi đưa các phân hệ vào vận hành chính thức;
+d. Thực hiện lưu trữ dữ liệu, kiểm
+tra, đảm bảo khôi phục được hoàn toàn thông tin từ bản lưu trữ khi cần thiết
+theo đúng quy định;
+đ. Quản lý chặt chẽ các bản lưu trữ,
+tránh nguy cơ mất mát, bị thay đổi và khai thác bất hợp pháp;
+e. Thường xuyên kiểm tra tình hình cập
+nhật thông tin, tình trạng của hệ thống thông tin cả về mặt vật lý và logic;
+g. Cập nhật kịp thời các bản nâng cấp,
+bản vá lỗi phần mềm ứng dụng, phần mềm hệ thống theo hướng dẫn của Cục Công nghệ
+thông tin và Thống kê Hải quan;
+2.2. Trung tâm Dữ liệu và Công nghệ
+thông tin, bộ phận chuyên trách công nghệ thông tin, các đơn vị nghiệp vụ tại
+các Cục Hải quan tỉnh thành phố có trách nhiệm: Thường xuyên theo dõi đảm bảo
+hoạt động của hệ thống máy chủ, máy trạm, thiết bị mạng theo phân cấp quản lý;
+2.3. Công chức Hải quan sử dụng hệ thống
+công nghệ thông tin có trách nhiệm:
+a. Được trang bị các kiến thức cơ bản
+về công nghệ thông tin và đã qua các khóa đào tạo, tập huấn về hệ thống thông
+tin được giao vận hành;
+b. Chỉ được thực hiện những công việc
+được giao, tuân thủ đúng quy trình kỹ thuật nghiệp vụ, quy trình kỹ thuật vận
+hành của hệ thống thông tin;
+c. Chịu trách nhiệm về thông tin do
+mình cập nhật, sửa chữa, khai thác, loại bỏ khỏi hệ thống những sai sót, chậm
+trễ, mất an toàn do chủ quan mình gây ra;
+d. Có trách nhiệm thông báo kịp thời
+cho người quản trị hệ thống về những sự cố đối với hệ thống.
+2.4. Công chức Hải quan làm nhiệm vụ
+quản trị mạng và quản trị hệ thống máy chủ tại đơn vị các cấp Hải quan có trách
+nhiệm:
+a. Phải tuân thủ những quy định tại
+Quy định này;
+b. Thực hiện công tác quản lý, vận
+hành hệ thống, quản trị, giám sát và khắc phục sự cố theo các quy định khác có
+liên quan.
+Điều 5. Các hành vi bị
+nghiêm cấm
+1. Không tuân thủ các quy định về an
+ninh hệ thống công nghệ thông tin của Nhà nước, của Ngành và của đơn vị.
+2. Truy cập, cung cấp, phát tán thông
+tin bất hợp pháp.
+3. Tiết lộ kiến trúc hệ thống, các thuật
+toán của hệ thống công nghệ thông tin.
+4. Sửa đổi trái phép kiến trúc, cơ chế
+hoạt động của hệ thống công nghệ thông tin.
+5. Làm sai lệch dữ liệu khác với hồ sơ
+giấy và dữ liệu trên hệ thống công nghệ thông tin.
+6. Sử dụng các chức năng của hệ thống
+thông tin sai thẩm quyền;
+7. Sử dụng các trang thiết bị của hệ
+thống thông tin phục vụ cho mục đích cá nhân.
+8. Các hành vi khác làm cản trở, phá
+hoại hoạt động của hệ thống công nghệ thông tin.
+Chương II
+QUẢN
+LÝ, VẬN HÀNH HỆ THỐNG VNACCS/VCIS
+Điều 6. Quản lý các tệp
+dữ liệu chuẩn CSF
+Các tệp dữ liệu chuẩn (CSF) phải được
+cập nhật kịp thời đảm bảo vận hành hệ thống VNACCS/VCIS.
+Trách nhiệm chuẩn bị, cập nhật các
+file dữ liệu chuẩn thuộc các đơn vị nghiệp vụ tại Tổng cục Hải quan (Vụ, Cục và
+tương đương) và Cục Công nghệ thông tin và Thống kê Hải quan. Phân công trách
+nhiệm chuẩn bị và quy trình cập nhật chi tiết theo Phụ lục I.
+Điều 7. Quản lý tiêu
+chí đánh giá rủi ro, đánh giá doanh nghiệp trên hệ thống VNACCS/VCIS
+Tiêu chí đánh giá rủi ro (tiêu chí lựa
+chọn...), tiêu chí đánh giá doanh nghiệp phải được cập nhật vào hệ thống theo
+quy định.
+Ban Quản lý rủi ro chịu trách nhiệm quản
+lý tiêu chí đánh giá rủi ro, đánh giá doanh nghiệp trên hệ thống VNACCS/VCIS.
+Cục Hải quan các tỉnh, thành phố có
+trách nhiệm cập nhật và quản lý tiêu chí rủi ro, thông tin doanh nghiệp trên hệ
+thống VNACCS/VCIS tại đơn vị mình theo thẩm quyền được phân công.
+Điều 8. Quản lý người
+sử dụng của hệ thống VNACCS/VCIS
+Các Cục Hải quan tỉnh, thành phố; Các
+Vụ, Cục chức năng và tương đương tại cơ quan Tổng cục có trách nhiệm quản lý việc
+đăng ký, phân quyền, hủy hiệu lực người sử dụng hệ thống VNACCS/VCIS tại đơn vị
+mình.
+Quy trình quản lý người sử dụng là cán
+bộ, công chức hải quan thực hiện theo Phụ lục II.
+Cục Công nghệ thông tin và Thống kê Hải
+quan có trách nhiệm quản lý người sử dụng là người khai hải quan, cán bộ thuộc các
+Bộ, Ngành theo quy định.
+Điều 9. Quản lý các
+máy chủ vùng
+1. Phần mềm đầu cuối do các cán bộ hải
+quan sử dụng, vận hành sẽ kết nối, xử lý thông tin chủ yếu với hệ thống máy chủ
+tập trung tại Tổng cục Hải quan. Để đảm bảo hiệu năng của hệ thống, một số bước
+xử lý được thực hiện tại máy chủ vùng (base server). Các trung tâm được bố trí
+máy chủ vùng (base server) và phạm vi quản lý chi tiết trong Phụ lục III.
+2. Trách nhiệm phối hợp của các đơn vị
+trong quản lý, vận hành máy chủ vùng (base server):
+2.1. Trách nhiệm của các Cục Hải quan
+có đặt máy chủ vùng:
+a. Đảm bảo hoạt động liên tục của base
+server theo quy định;
+b. Đảm bảo hạ tầng mạng, đường truyền
+thông suốt và phối hợp với các Cục Hải quan liên quan trong việc đảm bảo kết nối
+các máy trạm hải quan với base server;
+c. Thông báo cho các Cục Hải quan dùng
+chung base server nếu có các hoạt động ảnh hưởng tới việc vận hành base server
+(nâng cấp, bảo trì, bảo dưỡng, xử lý vướng mắc phát sinh.
+d. Kiểm tra, đối chiếu và cập nhật các
+file cấu hình kết nối máy trạm với base server (theo hướng dẫn cài đặt và sử dụng
+phần mềm đầu cuối hải quan) do các Cục Hải quan liên quan chuyển tới khi có
+phát sinh;
+2.2. Trách nhiệm của các Cục Hải quan
+không đặt máy chủ vùng:
+a. Cung cấp các file cấu hình kết nối
+máy trạm với base server (theo tài liệu hướng dẫn cài đặt và sử dụng phần mềm đầu
+cuối) cho Cục Hải quan quản lý base server để cập nhật vào hệ thống khi có phát
+sinh;
+b. Phối hợp với Cục Hải quan quản lý
+base server trong trường hợp có các vướng mắc phát sinh.
+Điều 10. Quản lý máy
+trạm và cập nhật phiên bản phần mềm VNACCS/VCIS
+Cục Công nghệ thông tin và Thống kê Hải
+quan có trách nhiệm nâng cấp phần mềm VNACCS/VCIS đáp ứng yêu cầu nghiệp vụ.
+Các Cục Hải quan tỉnh, thành phố có bố
+trí máy chủ vùng (base server) có trách nhiệm vận hành hệ thống để nâng cấp ứng
+dụng đầu cuối (client software) khi có phiên bản mới và phối hợp với các Cục hải
+quan thuộc cùng nhóm xử lý thông tin nâng cấp đáp ứng yêu cầu nghiệp vụ.
+Việc quản lý máy trạm và cài đặt phần
+mềm đầu cuối VNACCS/VCIS theo hướng dẫn tại Phụ lục IV.
+Điều 11. Vận hành hệ
+thống VNACCS/VCIS
+Người sử dụng hệ thống VNACCS/VCIS
+phía Hải quan bao gồm các cán bộ, công chức nghiệp vụ, lãnh đạo Chi cục hải
+quan; cán bộ, công chức lãnh đạo các đơn vị nghiệp vụ có liên quan tại Cục Hải
+quan và Tổng cục Hải quan;
+Người sử dụng là cán bộ, công chức
+nghiệp vụ tại Chi cục phải được phân rõ thuộc nhóm nghiệp vụ nào trên hệ thống
+(nhóm kiểm tra hồ sơ, nhóm kiểm tra thực tế hàng hóa,...). Không phân quyền tùy
+tiện một cán bộ, công chức thuộc nhiều nhóm nghiệp vụ. Việc phê duyệt quyền hạn
+của cán bộ, công chức sử dụng hệ thống phải do thủ trưởng của đơn vị (Chi cục
+trưởng, trưởng phòng và cấp tương đương đối với các Cục Hải quan tỉnh, thành phố;
+Cục trưởng và cấp tương đương đối với các đơn vị thuộc Tổng cục Hải quan) xem
+xét, quyết định bằng văn bản;
+Người sử dụng với vai trò Lãnh đạo
+trong dây chuyền xử lý tại Chi cục trên hệ thống VNACCS/VCIS phải là Lãnh đạo
+Chi cục hoặc cán bộ, công chức có thẩm quyền theo quy định và chỉ được thực hiện
+đúng phạm vi quyền hạn được phân công trên hệ thống. Các Chi cục hải quan phải
+có bản phân công trách nhiệm, quyền hạn xử lý thông tin cụ thể đối với từng cán
+bộ, công chức, lãnh đạo trong đơn vị mình theo mẫu in ra từ hệ thống đăng ký
+người sử dụng VNACCS/VCIS.
+Một số nghiệp vụ đặc thù trên hệ thống
+như nghiệp vụ xác nhận hoàn thành nghĩa vụ về thuế (RCC)... chỉ được phân công
+cho cán bộ, công chức có trách nhiệm theo quy định. Nghiệp vụ EUC chỉ được phân
+quyền sử dụng tại một số bộ phận thuộc các Cục và Chi cục (quản lý rủi ro,
+thông quan, công nghệ thông tin...) và một số đơn vị tại Tổng cục Hải quan (Ban
+Quản lý rủi ro, Cục Công nghệ thông tin và Thống kê Hải quan...). Mọi thông tin
+khai thác để phục vụ công tác nghiệp vụ được thực hiện trên hệ thống thông quan
+điện tử tập trung và hệ thống nghiệp vụ liên quan.
+Chương III
+QUẢN
+LÝ, VẬN HÀNH CÁC HỆ THỐNG THÔNG TIN NGHIỆP VỤ HẢI QUAN
+Điều 12. Quản lý người
+sử dụng
+Định danh truy cập hệ thống thông tin
+nghiệp vụ hải quan được thống nhất trong các phân hệ thuộc hệ thống và thống nhất
+với hệ thống VNACCS/VCIS;
+Người sử dụng có trách nhiệm sử dụng
+thống nhất tài khoản trên cả hai hệ thống: Thông tin nghiệp vụ hải quan và
+VNACCS/VCIS.
+Cục Hải quan tỉnh, thành phố; các Vụ,
+Cục nghiệp vụ và tương đương tại Tổng cục Hải quan có trách nhiệm quản lý; phân
+quyền cho người sử dụng trên hệ thống nghiệp vụ tập trung.
+Điều 13. Quản lý, vận
+hành các hệ thống thông tin nghiệp vụ hải quan
+Việc quản lý, vận hành các hệ thống
+thông tin nghiệp vụ Hải quan (Thông quan điện tử, Kế toán thuế, Giá tính thuế,...)
+và các phân hệ khác (Quản lý rủi ro; Thông tin tình báo; Kiểm tra sau thông
+quan, Vi phạm; Thống kê) thực hiện theo hướng dẫn riêng.
+Chương IV
+QUẢN
+LÝ HỆ THỐNG MÁY CHỦ, MÁY TRẠM, HỆ THỐNG MẠNG VÀ CÁC TRANG THIẾT BỊ KHÁC
+Điều 14. Quy định
+chung
+Người sử dụng và đơn vị sử dụng hệ thống
+ngoài việc tuân thủ những quy định chung về việc quản lý hạ tầng công nghệ
+thông tin (hệ thống máy chủ, máy trạm, mạng, đường truyền và các trang thiết bị
+khác) thì khi quản lý, vận hành hệ thống VNACCS/VCIS và các hệ thống quản lý
+nghiệp vụ hải quan tập trung phải tuân thủ thêm những quy định đặc thù dưới
+đây.
+Điều 15. Quản lý máy
+chủ, máy trạm
+Đảm bảo các máy trạm cài đặt ứng dụng
+nghiệp vụ (cài đặt phần mềm đầu cuối hải quan VNACCS/VCIS, chạy các chương
+trình ứng dụng tập trung: Thông quan điện tử, Kế toán thuế xuất nhập khẩu, Giá
+tính thuế...) kết nối mạng thông suốt với các máy chủ ứng dụng tập trung và các
+máy chủ vùng (base server);
+Thiết lập, cấu hình các máy trạm theo
+đúng yêu cầu. Các tham số phục vụ kết nối phải được thiết lập chính xác, phù hợp
+với từng cán bộ, công chức sử dụng máy trạm (Mã người sử dụng - User ID, Mật khẩu
+truy cập - Password, Mã máy trạm - Terminal ID); Đảm bảo các tham số được thiết
+lập theo đúng quy định, không trùng lặp dẫn tới việc trao đổi thông tin không
+chính xác.
+Các máy trạm cài đặt hệ thống VNACCS/VCIS
+yêu cầu độ tương thích rất cao, vì vậy chỉ được cài đặt các ứng dụng phục vụ
+cho công tác nghiệp vụ. Bất kỳ việc cài đặt nào khác phải thông qua cán bộ quản
+trị của Chi cục (sau khi đã tham vấn ý kiến của Tổng cục và Cục).
+Điều 16. Quản lý hệ
+thống mạng
+Đảm bảo hạ tầng mạng nội bộ (WAN, LAN)
+được kết nối thông suốt, đáp ứng yêu cầu vận hành hệ thống tập trung, cụ thể:
+1. Kết nối giữa các vùng, cục Hải quan
+tỉnh, thành phố với Tổng cục Hải quan;
+2. Kết nối giữa các Cục Hải quan không
+có máy chủ vùng với các Cục Hải quan có máy chủ vùng;
+3. Kết nối giữa các Chi cục Hải quan với
+các vùng và với Tổng cục Hải quan;
+4. Kết nối tại khu vực giám sát (văn
+phòng giám sát và cổng giám sát).
+Điều 17. Quản lý các
+trang thiết bị khác
+Đảm bảo các máy in hoạt động thông suốt,
+luôn sẵn sàng cho công tác in ấn (tờ khai...) tại các bộ phận (thông quan, giám
+sát...) đảm bảo theo yêu cầu nghiệp vụ (ví dụ: in thông tin chung tờ khai và
+giao cho doanh nghiệp sau khi thực hiện kiểm tra hồ sơ/thực tế hàng hóa, tại
+văn phòng giám sát...).
+Chương V
+QUY
+ĐỊNH VỀ BẢO TRÌ, BẢO DƯỠNG, HỖ TRỢ NGƯỜI SỬ DỤNG VÀ CÁC NỘI DUNG KHÁC
+Điều 18. Quản lý tài khoản
+truy cập hệ thống
+Thực hiện theo quy định tại quyết định
+số 2926/QĐ-TCHQ ngày 06/10/2014 của Tổng cục trưởng Tổng cục Hải quan về việc
+ban hành Quy chế bảo đảm an ninh, an toàn hệ thống công nghệ thông tin Hải quan
+cùng một số quy định sau:
+1. Quy định chung về tài khoản truy cập
+hệ thống
+Mỗi cán bộ, công chức khi tham gia hệ
+thống VNACCS/VCIS và các hệ thống nghiệp vụ hải quan tập trung sẽ được cấp một
+tài khoản truy cập.
+Khi truy cập vào hệ thống VNACCS/VCIS
+người sử dụng được phép nhập mật khẩu tối đa 5 lần. Nếu vượt quá 5 lần thì tài khoản
+sẽ bị khóa.
+2. Quản lý tài khoản truy cập và xử lý
+tình huống phát sinh
+Người sử dụng phải có trách nhiệm bảo
+mật tài khoản truy cập của mình (bao gồm cả mã người sử dụng User ID và mật khẩu),
+không được chia sẻ và cho người khác biết. Chỉ trong trường hợp cần thiết mới
+cung cấp thông tin mã người sử dụng (User ID) cho người có thẩm quyền (ví dụ:
+Lãnh đạo Chi cục/Lãnh đạo đội khi phân công kiểm tra hồ sơ, kiểm tra thực tế
+hàng hóa hoặc người quản trị khi đăng ký người sử dụng, mở khóa trong trường hợp
+người sử dụng bị khóa do nhập sai mật khẩu quá số lần cho phép...).
+Cán bộ, công chức hải quan phải ghi nhớ
+mã người sử dụng (User ID) của mình không được phép sử dụng nhầm hoặc cố tình sử
+dụng mã người sử dụng (User ID) của người khác để truy cập vào phần mềm đầu cuối
+dẫn đến tài khoản đó bị khóa.
+Trường hợp tài khoản truy cập bị khóa,
+công chức thực hiện các bước sau:
+2.1. Thông báo cho cán bộ quản trị người
+sử dụng cấp Cục, Chi cục biết (kèm theo lý do);
+2.2. Cán bộ quản trị tại cấp Cục, Chi
+cục thông báo tới Bộ phận hỗ trợ người sử dụng của Tổng cục Hải quan qua email
+theo địa chỉ bophanhotrotchq@customs.gov.vn các thông tin liên quan tới tài khoản
+bị khóa (bao gồm: Họ và tên, số hiệu công chức, đơn vị/bộ phận công tác, mã người
+sử dụng UserlD, điện thoại liên hệ) để Bộ phận hỗ trợ có cơ sở thực hiện, đồng
+thời ghi nhận để theo dõi và có biện pháp xử lý nhằm hạn chế tình trạng này xảy
+ra. Với những trường hợp thường xuyên vi phạm thì có chế tài xử lý phù hợp.
+2.3. Cán bộ vận hành tại Tổng cục Hải
+quan sau khi mở khóa thông báo cho cán bộ quản trị tại cấp Cục, Chi cục và ghi
+nhận để theo dõi.
+Điều 19. Lưu trữ dữ liệu
+1. Trách nhiệm của Cục Công nghệ thông
+tin và Thống kê Hải quan:
+Thực hiện việc quản lý và lưu trữ
+thông tin dữ liệu khai báo của người khai hải quan (thông qua các hệ thống
+VNACCS/VCIS, Thông quan điện tử...), các dữ liệu thống kê và các dữ liệu chứng
+từ gốc (Original document Data) theo quy định và đảm bảo an ninh, an toàn về dữ
+liệu được chia sẻ;
+2. Trách nhiệm của các Cục Hải quan và
+Chi cục Hải quan và các đơn vị liên quan:
+Thực hiện việc lưu trữ các dữ liệu báo
+cáo, thống kê từ hệ thống thông qua các nghiệp vụ tra cứu trực tuyến/xử lý
+batch (TK01A, TK01B, EUC, Thông tin tài liệu thống kê...) theo quy định và đảm
+bảo an ninh, an toàn về dữ liệu.
+Điều 20. Đảm bảo hoạt
+động liên tục của hệ thống công nghệ thông tin
+1. Duy trì hoạt động của hệ thống liên
+tục 24 giờ trong ngày và 7 ngày trong tuần (24/7)
+Các cấp Hải quan phải có kế hoạch,
+phương án đảm bảo hoạt động liên tục của các hệ thống công nghệ thông tin, được
+sự phê duyệt của Lãnh đạo có thẩm quyền và phổ biến đến các cá nhân, đơn vị có
+liên quan. Định kỳ kiểm tra khả năng khắc phục sự cố, đảm bảo hoạt động liên tục
+của các hệ thống công nghệ thông tin.
+Mọi sự cố liên quan đến hoạt động của
+hệ thống công nghệ thông tin phải được báo cáo ngay đến Lãnh đạo và cán bộ phụ
+trách hệ thống.
+2. Bảo trì, bảo dưỡng định kỳ
+2.1. Tổng cục Hải quan (Cục Công nghệ
+thông tin và Thống kê Hải quan)
+Thực hiện việc bảo trì, bảo dưỡng các
+tệp dữ liệu chuẩn CSF sẽ thực hiện định kỳ hàng ngày;
+Bảo trì hệ thống VNACCS/VCIS sẽ thực
+hiện định kỳ hàng tuần (từ 3:00 - 6:00 vào sáng chủ nhật hàng tuần).
+2.2. Cục Hải quan tỉnh, thành phố
+Kịp thời phản ánh những vướng mắc, thiếu
+sót trong việc thiết lập dữ liệu tập trung lên Tổng cục Hải quan để được hướng
+dẫn, xử lý bằng văn bản hoặc thông qua Bộ phận Hỗ trợ người sử dụng của Tổng cục
+Hải quan bằng thư điện tử theo địa chỉ bophanhotrotchq@customs.gov.vn hoặc qua
+các số điện thoại liên lạc của Bộ phận Hỗ trợ người sử dụng.
+Điều 21. Xử lý vướng
+mắc và hỗ trợ người sử dụng (Help Desk)
+1. Các hình thức xử lý vướng mắc và hỗ
+trợ người sử dụng
+1.1. Hỏi đáp thông qua cổng thông tin
+điện tử hải quan (Mục “Tiếp nhận vướng mắc vận hành hệ thống VNACCS”, “Tư vấn -
+Hỗ trợ trực tuyến” và các mục hỗ trợ được Tổng cục Hải quan thông báo);
+1.2. Điện thoại trực tiếp tới các bộ
+phận hỗ trợ thuộc Tổng cục Hải quan và các Cục Hải quan tỉnh, thành phố.
+1.3. Gửi thư điện tử tới Bộ phận Hỗ trợ
+người sử dụng tại Tổng cục Hải quan qua địa chỉ: bophanhotrotchq@customs.gov.vn.
+1.4. Hỗ trợ trực tiếp tại các quầy thủ
+tục thuộc các Chi cục Hải quan.
+1.5. Gửi văn bản tới Tổng cục Hải
+quan, các đơn vị thuộc và trực thuộc Tổng cục Hải quan.
+2. Trách nhiệm của các đơn vị
+2.1. Tổng cục Hải quan
+2.1.1. Bộ phận hỗ trợ người sử dụng
+a. Trực tiếp giải đáp các vướng mắc của
+doanh nghiệp và cán bộ, công chức trong phạm vi và thẩm quyền được phân cấp;
+b. Tổng hợp các vướng mắc ngoài phạm
+vi xử lý và gửi tới (bằng văn bản hoặc thư điện tử) các Vụ, Cục, các đơn vị thuộc
+và trực thuộc Tổng cục Hải quan hoặc đối tác bên ngoài có trách nhiệm để được xử
+lý kịp thời;
+c. Tổng hợp câu trả lời về các vướng mắc
+ngoài phạm vi xử lý từ các Vụ, Cục, các đơn vị thuộc và trực thuộc Tổng cục Hải
+quan hoặc các đơn vị ngoài ngành (ví dụ: các Bộ, Ngành, các nhà cung cấp phần mềm
+đầu cuối) có trách nhiệm để trả lời cho doanh nghiệp và cán bộ, công chức;
+d. Tổng hợp và biên soạn vào cơ sở dữ
+liệu FAQ các vướng mắc trong quá trình thực hiện trên hệ thống VNACCS/VCIS.
+2.1.2. Các Vụ, Cục thuộc Tổng cục
+a. Trực tiếp giải đáp các vướng mắc của
+doanh nghiệp và cán bộ, công chức trong phạm vi và thẩm quyền được phân cấp;
+b. Trả lời các văn bản về những vướng
+mắc liên quan đến các lĩnh vực thuộc phạm vi do đơn vị phụ trách;
+c. Trả lời (bằng văn bản hoặc thư điện
+tử) các vướng mắc do Bộ phận hỗ trợ người sử dụng gửi tới (chậm nhất 5 ngày làm
+việc);
+d. Phối hợp với các đơn vị liên quan
+trong việc giải đáp những vướng mắc ngoài phạm vi xử lý.
+2.2. Cục Hải quan tỉnh, thành phố
+a. Trực tiếp giải đáp các vướng mắc của
+doanh nghiệp và cán bộ, công chức trong phạm vi và thẩm quyền được phân cấp;
+b. Tổng hợp các vướng mắc ngoài phạm
+vi xử lý và gửi về (bằng văn bản hoặc thư điện tử) các Vụ, Cục, các đơn vị thuộc
+và trực thuộc Tổng cục Hải quan có trách nhiệm để được xử lý kịp thời;
+c. Phối hợp với Tổng cục Hải quan và
+các đơn vị liên quan trong giải đáp những vướng mắc ngoài phạm vi xử lý.
+2.3. Các nhà cung cấp phần mềm đầu cuối
+Phối hợp với Tổng cục Hải quan giải
+đáp và hỗ trợ xử lý các vướng mắc liên quan tới phần mềm đầu cuối do đơn vị
+cung cấp.
+3. Nguyên tắc hỗ trợ
+3.1. Các bộ phận hỗ trợ khi tiếp nhận
+các vướng mắc từ doanh nghiệp và cán bộ, công chức Hải quan cần phân loại các
+câu hỏi/vướng mắc theo phạm vi và thẩm quyền xử lý;
+3.2. Đối với những câu hỏi thuộc thẩm
+quyền xử lý thì trực tiếp trả lời và tổng hợp lại vào cơ sở dữ liệu FAQ;
+3.3. Đối với những câu hỏi ngoài phạm
+vi thì chuyển đến các đơn vị chức năng để được hỗ trợ xử lý;
+3.4. Đối với những câu hỏi liên quan tới
+các đơn vị ngoài ngành (ví dụ: các Bộ, Ngành, các nhà cung cấp phần mềm đầu cuối)
+thì áp dụng cơ chế phối hợp, đảm bảo công tác hỗ trợ được nhanh chóng.
+4. Cục Công nghệ thông tin và Thống kê
+có trách nhiệm xây dựng và trình Tổng cục ban hành nội dung chi tiết về công
+tác hỗ trợ người sử dụng (Help Desk).
+Điều 22. Quy định về
+khai thác số liệu phục vụ công tác báo cáo thống kê
+1. Các hình thức khai thác dữ liệu
+1.1. Khai thác trên hệ thống VNACCS/VCIS
+thông qua các chức năng nghiệp vụ trực tuyến (TK01A, TK01B, EUC,...) hoặc xử lý
+batch (EUC, “Thông tin tài liệu thống kê: Vào phần mềm đầu cuối Hải quan =>
+mục Tài liệu tham khảo => Thông tin tài liệu thống kê”);
+1.2. Khai thác trên hệ thống thông tin
+nghiệp vụ Hải quan tập trung (Thông quan điện tử, Kế toán thuế xuất nhập khẩu,
+Giá tính thuế...);
+1.3. Khai thác trên hệ thống nghiệp vụ
+khác.
+2. Nguyên tắc khai thác dữ liệu
+Việc khai thác số liệu phải tuân thủ
+các nguyên tắc sau:
+2.1. Chỉ những yêu cầu thực hiện khai
+thác cho kết quả với dung lượng nhỏ (ví dụ: dưới 1MB đối với nghiệp vụ EUC) thì
+mới thực hiện trực tuyến (online). Các yêu cầu xử lý với dữ liệu lớn cần thực
+hiện ở thời điểm phù hợp và thông qua xử lý batch (ví dụ: từ 1MB trở lên đối với
+nghiệp vụ EUC);
+2.2. Để đảm bảo hiệu năng của hệ thống
+được sử dụng tốt nhất, các yêu cầu khai thác số liệu cần được thực hiện vào những
+thời điểm hệ thống ít tải nhất, đặc biệt hạn chế những lúc cao điểm (từ 9:00 đến
+12:00 và từ 14:00 đến 17:00 hàng ngày).
+Các đơn vị phân công cụ thể cán bộ,
+công chức thực hiện công tác khai thác số liệu và báo cáo thống kê; đảm bảo việc
+khai thác theo đúng quy trình nghiệp vụ, tuân thủ quy định về lưu trữ dữ liệu
+trong và sau khi khai thác, đảm bảo không mất mát số liệu. Ví dụ: khi sử dụng
+chức năng “Thông tin tài liệu thống kê (T)” trên thực đơn (menu) của phần mềm đầu
+cuối hải quan, cần giao cho một cán bộ chuyên trách thực hiện để khai thác và
+lưu trữ dữ liệu hàng ngày ở một địa chỉ cố định để những người sử dụng khác
+theo thẩm quyền có thể truy cập vào địa chỉ đó để khai thác.
+Điều 23. Quy định về
+sử dụng tối ưu tài nguyên của hệ thống
+Khi tham gia vào sử dụng hệ thống
+VNACCS/VCIS và các hệ thống thông tin nghiệp vụ tập trung, cán bộ, công chức phải
+tuân thủ các nguyên tắc sau nhằm đảm bảo sử dụng tối ưu, tránh lãng phí tài
+nguyên, có thể dẫn đến làm giảm tốc độ và hiệu năng của các hệ thống:
+1. Chỉ mở các ứng dụng và những chức
+năng khi cần phục vụ cho công tác nghiệp vụ;
+2. Đối với những chức năng và các ứng
+dụng sau khi đã hoàn thành mà không tiếp tục sử dụng thì phải thoát ra khỏi ứng
+dụng, tránh duy trì kết nối với hệ thống và duy trì các phiên làm việc quá lâu
+hoặc không cần thiết dẫn đến chiếm dụng tài nguyên của hệ thống;
+3. Không thực hiện đồng thời nhiều yêu
+cầu tác nghiệp phục vụ những mục tiêu khác nhau khiến hệ thống liên tục xử lý
+(ví dụ: vừa thực hiện xử lý hồ sơ vừa đưa ra các yêu cầu tìm kiếm đối tới hệ thống
+để báo cáo, thống kê...), hoặc thực hiện đồng thời nhiều yêu cầu tra cứu, kết
+xuất dữ liệu;
+4. Thường xuyên khởi động lại các chức
+năng, ứng dụng để giải phóng tài nguyên của hệ thống và định kỳ (hàng ngày) tắt
+và khởi động lại các máy trạm để tự động cập nhật các phiên bản phần mềm đầu cuối
+mới nhất.
+Chương VI
+TỔ
+CHỨC THỰC HIỆN
+Điều 24. Trách nhiệm
+của các đơn vị
+1. Cục Công nghệ thông tin và thống kê
+Hải quan
+1.1. Trực tiếp vận hành hệ thống
+VNACCS/VCIS và các hệ thống có liên quan: Hệ thống thông tin nghiệp vụ, Cổng
+thông tin hải quan một cửa quốc gia,... triển khai tập trung tại Tổng cục Hải
+quan;
+1.2. Tổ chức bộ phận hỗ trợ (HelpDesk)
+hỗ trợ người sử dụng các hệ thống thông tin.
+2. Các Vụ, Cục và tương đương thuộc cơ
+quan Tổng cục
+Chịu trách nhiệm quản lý người sử dụng;
+tệp dữ liệu chuẩn (CSF) theo quy định tại Phụ lục I và Phụ lục II.
+Phối hợp với Cục Công nghệ thông tin
+và thống kê Hải quan trong đảm bảo vận hành hệ thống thông quan VNACCS/VCIS;
+Phối hợp với Cục Công nghệ thông tin
+và thống kê Hải quan trong xây dựng, ban hành các quy trình, quy định đảm bảo
+khả năng xây dựng, nâng cấp, triển khai các hệ thống thông tin theo quy định phục
+vụ công tác nghiệp vụ.
+3. Các Cục Hải quan tỉnh, thành phố
+3.1. Phân công xử lý nghiệp vụ trên hệ
+thống VNACCS/VCIS với từng cán bộ, công chức bằng văn bản. Cập nhật ngay về
+thay đổi vị trí, phân công nhiệm vụ của từng cán bộ, công chức trên hệ thống;
+3.2. Thường xuyên giám sát vận hành, sử
+dụng hệ thống của cán bộ, công chức thuộc đơn vị.
+3.3. Bố trí các nguồn lực cần thiết để
+thực hiện việc triển khai, vận hành, quản lý, giám sát và xử lý các sự cố đảm bảo
+các hệ thống công nghệ thông tin được triển khai hoạt động ổn định, an toàn phù
+hợp với yêu cầu hoạt động nghiệp vụ.
+3.4. Tuyển chọn, đào tạo đội ngũ cán bộ,
+công chức làm công tác công nghệ thông tin, cán bộ quản trị hệ thống công nghệ
+thông tin đảm bảo các tiêu chuẩn: có đạo đức nghề nghiệp, có kiến thức về an
+ninh công nghệ thông tin, được trang bị các kiến thức liên quan tới hoạt động
+nghiệp vụ và hệ thống công nghệ thông tin của đơn vị. Quyết định phân công nhiệm
+vụ quản trị hệ thống công nghệ thông tin phải được thể hiện bằng văn bản;
+3.5. Đảm bảo hệ thống công nghệ thông
+tin sẵn sàng ở mức độ cao; phối hợp với Cục Công nghệ thông tin và Thống kê Hải
+quan xây dựng kế hoạch dự phòng và khôi phục hệ thống công nghệ thông tin khi xảy
+ra sự cố hoặc thảm họa;
+3.6. Trung tâm dữ liệu và công nghệ thông
+tin hoặc bộ phận chuyên trách công nghệ thông tin tổ chức kiểm tra nội bộ việc
+tuân thủ các quy định về vận hành, đảm bảo an toàn, bảo mật hệ thống công nghệ
+thông tin tại đơn vị tối thiểu 06 tháng một lần. Bao gồm các nội dung sau:
+a. Kiểm tra về chấp hành quản lý ngưởi
+sử dụng; cập nhật, xử lý thông tin trên hệ thống;
+b. Kiểm tra tuân thủ chính sách an
+ninh công nghệ thông tin;
+c. Đánh giá những rủi ro có thể xảy ra
+và kiến nghị xử lý; trường hợp kiểm tra phát hiện những vi phạm hoặc dấu hiệu
+có thể dẫn đến mất an toàn, trong báo cáo kiểm tra phải liệt kê cụ thể danh mục
+những vấn đề đó, đánh giá mức độ ảnh hưởng đối với hoạt động của đơn vị và dự
+kiến thời gian phải được hoàn tất xử lý đối với từng vấn đề;
+d. Nội dung kiểm tra phải được lập
+thành báo cáo gửi Lãnh đạo đơn vị.
+4. Thanh tra Tổng cục Hải quan; các Vụ,
+Cục nghiệp vụ và tương đương tại Tổng cục Hải quan có trách nhiệm phối hợp với
+Cục Công nghệ thông tin và thống kê Hải quan kiểm tra việc chấp hành Quy định
+này.
+Điều 25. Khen thưởng
+và kỷ luật
+1. Cá nhân, đơn vị có thành tích trong
+việc triển khai thực hiện tốt các điều khoản của Quy định này được khen thưởng
+theo chế độ chung của Nhà nước.
+2. Các hành vi vi phạm quy định tại
+Quy định này, tùy theo mức độ, số lần vi phạm sẽ bị xử lý theo quy định.
+Điều 26. Tổ chức thực
+hiện và xử lý vướng mắc
+Quy định này được phổ biến đến các đơn
+vị thuộc Tổng cục, các Cục Hải quan tỉnh, thành phố để quán triệt và thực hiện.
+Trong quá trình thực hiện có khó khăn, vướng mắc hoặc kiến nghị bổ sung Quy định
+thì các đơn vị kịp thời báo cáo về Tổng cục (qua Cục Công nghệ thông tin và Thống
+kê Hải quan) xem xét giải quyết và điều chỉnh bổ sung./.
+ 
+PHỤ
+LỤC I
+QUY
+TRÌNH CẬP NHẬT CÁC TỆP DỮ LIỆU CHUẨN (CSF) TRONG HỆ THỐNG VNACCS/VCIS
+(Kèm theo Quyết định số 833/QĐ-TCHQ ngày 26/3/2015)
+I. TỔNG QUAN CSF
+Tệp dữ liệu chuẩn (CSF - Center Setup
+File và Master File): là các tệp dữ liệu chứa thông tin về các danh mục chuẩn
+(mã đơn vị hải quan, cảng xếp hàng/dỡ hàng, biểu thuế...) được cập nhật vào hệ
+thống VNACCS/VCIS thông qua các cách thức khác nhau: thủ công (thiết lập bằng
+công cụ rồi đưa trực tiếp vào hệ thống thông qua xử lý batch định kỳ hàng ngày
+hoặc phản ánh tức thời trong trường hợp khẩn cấp), tự động (kết nối thông qua
+cơ sở dữ liệu DB to DB), hoặc trực tuyến (thông qua chức năng chương trình
+VCIS). Các tệp dữ liệu chuẩn trong VNACCS là các CSF file và trong VCIS là các
+Master file (để thuận tiện sau đây gọi chung là tệp dữ liệu chuẩn CSF).
+Lưu ý khi tạo lập dữ liệu chuẩn:
+- Đối với VNACCS: cần cập nhật những nội
+dung thay đổi bao gồm: thêm/sửa đổi/xóa.
+- Đối với VCIS: cần phải đưa vào toàn
+bộ nội dung (bao gồm cả dữ liệu có sẵn, không thay đổi).
+II. PHÂN CÔNG XÂY DỰNG VÀ QUẢN LÝ DỮ
+LIỆU CHUẨN
+1. Cục Công nghệ thông tin và Thống kê
+Hải quan
+<jsontable name="bang_2"> </jsontable>
+2. Ban Quản lý rủi ro
+<jsontable name="bang_3"> </jsontable>
+3. Cục Thuế Xuất nhập khẩu
+<jsontable name="bang_4"> </jsontable>
+4. Cục Giám sát quản lý về Hải quan
+<jsontable name="bang_5"> </jsontable>
+II. QUY TRÌNH TIẾP NHẬN VÀ XỬ LÝ YÊU CẦU
+CẬP NHẬT
+1. Trường hợp thông thường
+a. Các đơn vị nghiệp vụ
+- Các đơn vị nghiệp vụ có trách nhiệm
+tạo lập dữ liệu để cập nhật vào hệ thống;
+- Định dạng file:
++ VNACCS
+§ Định dạng file: text
+§ Đuôi file: .txt
+§ Encoding: UTF-8 without BOM
+§ Tên file: TableID_[Ngày dữ liệu có hiệu lực
+theo kiểu YYYYMMDD]. Ví dụ: A528A_0140215.txt
++ VCIS
+§ Định dạng file: csv, tsv
+§ Đuôi file: .csv
+§ Encoding: UTF-8 with Signature
+§ Tên file: TableID_[Ngày dữ liệu có hiệu lực
+theo kiểu YYYYMMDD]. Ví dụ: UC207_20140215.ccv
+- Trường hợp cần kiểm tra các dữ liệu
+hiện có trên hệ thống, các nhóm nghiệp vụ yêu cầu bộ phận Vận hành cung cấp dữ
+liệu của các bảng tương ứng được lấy ra từ hệ thống;
+- Điền đầy đủ thông tin vào Phiếu yêu
+cầu cập nhật CSF (Phụ lục I, Mẫu phiếu 1). Người yêu cầu và Lãnh đạo đơn vị
+(Lãnh đạo Cục) ký xác nhận về nội dung yêu cầu trên phiếu;
+- Bàn giao kèm theo nội dung file cần
+cập nhật cho bộ phận Quản lý CSF thuộc nhóm Vận hành hệ thống VNACCS/VCIS
+(Trung tâm Quản lý vận hành hệ thống công nghệ thông tin - Cục Công nghệ thông
+tin và Thống kê Hải quan) chậm nhất vào 16h00 ngày liền trước ngày áp dụng dữ
+liệu để có thể kịp thời đưa vào hệ thống. Nội dung bàn giao bao gồm: Phiếu
+yêu cầu cập nhật, các đề nghị cập nhật nếu có.
+b. Cách bàn giao: Qua email và
+gửi trực tiếp qua đầu mối của bộ phận vận hành hệ thống - Trung tâm Quản lý vận
+hành hệ thống CNTT Hải quan là qlvhht.vanhanh@customs.gov.vn. đồng thời gửi kèm
+cho Lãnh đạo Trung tâm phụ trách công tác vận hành là đ/c Phạm Thành Trung theo
+địa chỉ email trungpt@customs.gov.vn (cc: tuanvm2@customs.gov.vn).
+c. Bộ phận Quản lý CSF
+- Tiếp nhận Phiếu yêu cầu cập nhật CSF
+từ các đơn vị nghiệp vụ;
+- Chuyển nội dung cần cập nhật cho Bộ
+phận vận hành để cập nhật vào hệ thống. Theo dõi và thông báo cho đơn vị nghiệp
+vụ kiểm tra sau khi có kết quả.
+d. Bộ phận Vận hành hệ thống
+- Tiếp nhận nội dung cần cập nhật và
+thực hiện theo quy trình.
+2. Trường hợp khẩn cấp
+Trong trường hợp khẩn cấp cần phải cập
+nhật ngay dữ liệu vào hệ thống để phục vụ công tác nghiệp vụ, quản lý hoặc sửa
+lỗi thì tiến hành như sau:
+a. Các đơn vị nghiệp vụ
+- Các đơn vị nghiệp vụ tạo lập dữ liệu
+cần cập nhật vào hệ thống (định dạng các file theo cấu trúc như trên)
+- Điền đầy đủ thông tin vào Phiếu yêu
+cầu cập nhật ngay CSF (Phụ lục I, Mẫu phiếu 2). Ghi rõ lý do cần phải cập nhật
+ngay vào cột Ghi chú đối với các bảng cần cập nhật ngay; Người yêu cầu và Lãnh
+đạo đơn vị (Lãnh đạo Cục) ký xác nhận về nội dung yêu cầu trên phiếu;
+- Bàn giao kèm theo nội dung file cần
+cập nhật cho Bộ phận Quản lý CSF của nhóm Vận hành hệ thống VNACCS/VCIS (Trung
+tâm Quản lý vận hành hệ thống công nghệ thông tin - Cục Công nghệ thông tin và
+Thống kê Hải quan) theo cách thức như trên.
+b. Bộ phận Quản lý CSF
+- Tiếp nhận Phiếu yêu cầu cập nhật CSF
+từ các đơn vị nghiệp vụ; Kiểm tra theo danh sách các bảng dữ liệu có thể cập nhật
+ngay;
+- Báo cáo Lãnh đạo Cục Công nghệ thông
+tin và Thống kê Hải quan, Lãnh đạo Trung tâm Quản lý vận hành hệ thống công nghệ
+thông tin về yêu cầu cập nhật ngay dữ liệu bằng văn bản (theo mẫu Tờ trình Lãnh
+đạo của Cục Công nghệ thông tin và Thống kê Hải quan);
+- Thực hiện theo ý kiến chỉ đạo của
+Lãnh đạo Cục Công nghệ thông tin và Thống kê Hải quan và Lãnh đạo Trung tâm Quản
+lý vận hành hệ thống công nghệ thông tin.
++ Lãnh đạo phê duyệt đồng ý: Chuyển nội
+dung cần cập nhật cho Bộ phận vận hành để cập nhật ngay vào hệ thống. Theo dõi
+và thông báo cho đơn vị nghiệp vụ kiểm tra sau khi có kết quả.
++ Lãnh đạo phê duyệt không đồng ý: thông
+báo cho đơn vị nghiệp vụ. Chuyển nội dung cần cập nhật cho Bộ phận vận hành để
+cập nhật vào hệ thống theo cách thông thường.
+c. Bộ phận Vận hành hệ thống
+- Tiếp nhận nội dung cần cập nhật và
+thực hiện theo quy trình.
+Lưu ý:
+- Kiểm tra danh sách các bảng dữ liệu
+có thể cập nhật ngay.
+- Quá trình kiểm tra và đưa file vào
+môi trường thật để phản ánh vào hệ thống phải thực hiện chậm nhất trước 21h00.
+ 
+PHỤ
+LỤC II
+QUẢN
+LÝ THÔNG TIN NGƯỜI SỬ DỤNG LÀ CÁN BỘ, CÔNG CHỨC HẢI QUAN TRÊN HỆ THỐNG VNACCS/VCIS
+(Kèm theo Quyết định số 833/QĐ-TCHQ ngày 26/3/2015)
+Lưu ý: Phụ lục này
+chỉ quy định về mặt nguyên tắc và bổ sung thêm một số quy định mới. Các nội
+dung không quy định tại Phụ lục này đề nghị thực hiện theo hướng dẫn tại công văn
+số 6352/TCHQ-VNACCS ngày 29/10/2013 về hướng dẫn đăng ký người sử dụng hệ thống
+VNACCS/VCIS.
+I. Tài khoản người sử dụng hệ thống
+VNACCS/VCIS
+Cán bộ, công chức hải quan tham gia sử
+dụng hệ thống VNACCS/VCIS được cấp tài khoản để truy cập hệ thống thông qua phần
+mềm đầu cuối hải quan (Customs Terminal Software).
+Tài khoản truy cập hệ thống VNACCS/VCIS
+bao gồm: Mã người sử dụng (User ID) và mật khẩu truy cập.
+1. Mã người sử dụng (User ID)
+Mã người sử dụng (User ID) gồm 8 ký tự
+chia làm 2 phần:
+<jsontable name="bang_6"> </jsontable>
+- User Code: Gồm 5 ký tự đầu tiên (đặc trưng cho từng đơn vị,
+ví dụ cho một chi cục Hải quan hay 1 doanh nghiệp…);
+- User Identification: Gồm 3 ký tự
+(để phân biệt cho mỗi cá nhân trong đơn vị).
+a. User Code
+- 02 ký tự đầu tiên: Đại diện cho Cục
+Hải quan tỉnh, thành phố (ví dụ: 01 - Cục Hải quan Hà Nội, 02 - Cục Hải quan
+TP. Hồ Chí Minh…);
+- 02 ký tự tiếp theo kết hợp với 02 ký
+tự đầu tiên: Đại diện cho Chi cục Hải quan trực thuộc Cục Hải quan tỉnh, thành
+phố (ví dụ: 01AB - Chi cục Hải quan sân bay quốc tế Nội Bài);
+- Lưu ý: Nếu người sử dụng cấp tổng cục
+hoặc cục thì 2 ký tự đầu là mã Tổng cục/Cục, 2 ký tự sau là “ZZ”;
+- Ký tự thứ 5 có giá trị mặc định là số
+“0”.
+b. User Identification
+Là các ký tự chữ và số được
+đánh tuần tự từ 000, 001, ..., 999,…., ZZZ.
+2. Mật khẩu
+Có độ dài từ 08 đến 16 ký tự (cho phép
+ký tự chữ cái viết Hoa, chữ cái viết thường và ký tự số).
+II. Quản lý tài khoản người sử dụng hệ
+thống VNACCS/VCIS
+1. Các nguyên tắc khi sử dụng tài khoản
+Tài khoản truy cập hệ thống VNACCS/VCIS
+sẽ bị tạm khóa nếu liên tục nhập sai mật khẩu đến 05 lần.
+Cán bộ, công chức Hải quan sau khi nhận
+được tài khoản truy cập hệ thống VNACCS/VCIS phải lập tức tiến hành thay đổi mật
+khẩu.
+2. Quản lý tài khoản người sử dụng
+Cán bộ, công chức Hải quan khi bắt đầu
+tham gia hệ thống VNACCS/VCIS sẽ được cấp mới tài khoản truy cập hệ thống
+VNACCS/VCIS. Đơn vị phụ trách có trách nhiệm đăng ký mới tài khoản và thực hiện
+việc phân quyền đối với các tài khoản này trên hệ thống.
+Khi cán bộ, công chức Hải quan luân
+chuyển sang đơn vị mới (ví dụ: sang chi cục khác hoặc Cục Hải quan khác dẫn tới
+việc thay đổi User Code), chuyển công tác hoặc nghỉ việc, tài khoản truy cập hệ
+thống VNACCS/VCIS cần phải được thu hồi (hủy hiệu lực). Đơn vị phụ trách phải lập
+tức thông báo cho đơn vị có thẩm quyền về việc thu hồi tài khoản truy cập hệ thống
+VNACCS/VCIS. Trường hợp luân chuyển trong nội bộ một đơn vị (ví dụ: cùng chi cục/phòng
+ban) thì không phải thu hồi tài khoản truy cập mà chỉ cần thay đổi nội dung
+phân nhóm (quyền) người sử dụng cho phù hợp với chức năng, nhiệm vụ mới của
+công chức.
+Trường hợp cán bộ, công chức luân chuyển
+trở lại đơn vị đã từng công tác trước đây, thì có thể kích hoạt (làm cho có hiệu
+lực) lại tài khoản đã được cấp trong thời gian đó để tiếp tục sử dụng mà không
+cần phải tạo tài khoản mới.
+III. Yêu cầu khi đăng ký người sử dụng
+là cán bộ, công chức hải quan
+1. Các bộ phận của Cục Hải quan tỉnh,
+thành phố tham gia vào Hệ thống VNACCS/VCIS bao gồm:
+- Tất cả các đội nghiệp vụ thuộc các
+Chi cục Hải quan;
+- Các phòng, ban, đơn vị nghiệp vụ thuộc
+các Cục Hải quan tỉnh, thành phố (Giám sát quản lý, thuế, quản lý rủi ro, kiểm
+tra sau thông quan, điều tra chống buôn lậu, tham mưu xử lý vi phạm, thanh tra,
+đội kiểm soát);
+- Trung tâm dữ liệu và CNTT (hoặc bộ
+phận phụ trách về CNTT);
+- Lãnh đạo Cục, Chi cục.
+2. Tất cả cán bộ, công chức thuộc các
+bộ phận nghiệp vụ tại điểm 1 nêu trên khi tham gia sử dụng hệ thống VNACCS/VCIS
+đều phải được đăng ký để được cấp tài khoản truy cập vào hệ thống. Các thông
+tin đăng ký bao gồm:
+- Thông tin về người sử dụng (họ và
+tên, mã số công chức, đơn vị hải quan, chức vụ,...);
+- Thông tin chi tiết về lĩnh vực công
+tác mà người sử dụng đang đảm nhiệm (Thông quan, Giá thuế, CNTT, QLRR,...).
+3. Việc đăng ký thông tin phải đảm bảo
+chính xác để hệ thống làm căn cứ xác lập quyền hạn của người sử dụng đối với
+các chức năng của hệ thống, phù hợp với nhiệm vụ, quyền hạn của người sử dụng
+trong các công tác nghiệp vụ hải quan.
+4. Trường hợp các thông tin về người sử
+dụng thay đổi thì phải cập nhật kịp thời vào hệ thống (ví dụ: khi luân chuyển
+đơn vị công tác, chuyển đổi vị trí làm việc,...).
+5. Thông tin đăng ký người sử dụng
+trong giai đoạn chạy thử sẽ tiếp tục được sử dụng khi hệ thống vận hành chính
+thức mà không cần phải đăng ký lại (nếu không có thay đổi, bổ sung).
+IV. Trách nhiệm của các bên liên quan
+trong Quy trình đăng ký
+1. Đối với các đơn vị thuộc và trực
+thuộc Cục Hải quan tỉnh, thành phố
+- Lập danh sách cán bộ, công chức hải
+quan tham gia vào Hệ thống VNACCS/VCIS theo quy định tại điểm 1, điểm 2 mục III
+nêu trên;
+- Sử dụng phần mềm đăng ký người sử dụng
+để nhập các thông tin vào Hệ thống VNACCS/VCIS;
+- Thủ trưởng các đơn vị xác nhận thông
+tin đăng ký người sử dụng được lập tại đơn vị của mình để trình Cục phê duyệt;
+2. Đối với Cục Hải quan tỉnh, thành phố
+- Tiếp nhận các danh sách đăng ký
+thông tin người sử dụng được gửi từ các đơn vị thuộc và trực thuộc Cục; kiểm
+tra sự phù hợp giữa thông tin được xác nhận trên giấy với thông tin được đăng
+ký trên hệ thống và phê duyệt. Trường hợp phát hiện ra các sai lệch thì yêu cầu
+các đơn vị nơi đăng ký thông tin sửa đổi cho phù hợp;
+- Sau khi Lãnh đạo Cục phê duyệt danh
+sách thông tin đăng ký người sử dụng theo từng đơn vị thì tiến hành cập nhật kết
+quả đăng ký chính thức vào Hệ thống VNACCS/VCIS. Khi đó tài khoản của người sử
+dụng sẽ chính thức có hiệu lực.
+3. Đối với Cán bộ, công chức là người
+sử dụng được đăng ký
+- Khi đăng ký người sử dụng, hệ thống
+sẽ cấp mật khẩu mặc định cho mọi người sử dụng được đăng ký. Sau khi được giao
+tài khoản truy nhập hệ thống, cán bộ, công chức có trách nhiệm truy cập vào phần
+mềm đầu cuối Hải quan để thực hiện đổi mật khẩu;
+- Các cán bộ, công chức đã được đăng
+ký tài khoản sử dụng hệ thống có trách nhiệm bảo mật tài khoản của mình.
+V. Tổ chức thực hiện việc đăng ký người
+sử dụng
+1. Cục Hải quan tỉnh, thành phố chỉ đạo
+các đơn vị thuộc và trực thuộc Cục phân công cán bộ, công chức chuyên trách về
+CNTT (những nơi không có cán bộ chuyên trách về CNTT thì do thủ trưởng đơn vị
+phân công) tại các đơn vị làm tham mưu giúp lãnh đạo trong việc đăng ký thông
+tin người sử dụng tại đơn vị mình.
+2. Trung tâm dữ liệu và CNTT (hoặc bộ
+phận chuyên trách về CNTT) chịu trách nhiệm giúp Cục trưởng trong việc kiểm
+tra, phê duyệt thông tin đăng ký người sử dụng do các đơn vị thuộc Cục trình và
+cập nhật thông tin phê duyệt vào hệ thống.
+3. Mỗi một đơn vị thuộc và trực thuộc
+Cục được cấp 01 tài khoản quản trị để cập nhật các thông tin đăng ký người sử dụng
+vào hệ thống. Mỗi một Cục Hải quan tỉnh, thành phố được cấp 01 tài khoản phê
+duyệt để cập nhật thông tin phê duyệt về đăng ký người sử dụng của Cục Hải quan
+tỉnh, thành phố. Cục Hải quan tỉnh, thành phố chịu trách nhiệm thông báo cho
+các đầu mối được phân công để sử dụng trong quá trình đăng ký thông tin người sử
+dụng.
+VI. Quy trình đăng ký người sử dụng
+cho cán bộ, công chức Hải quan
+Việc đăng ký là người sử dụng của hệ
+thống VNACCS/VCIS được thực hiện thông qua hệ thống đăng ký người sử dụng của
+cơ quan Hải quan tại địa chỉ http://10.224.150.70/Pages/HQ.aspx.
+Quy trình đăng ký thông tin người sử dụng là cán bộ hải quan tại các cấp được
+thực hiện cụ theo trình tự dưới đây.
+Chú ý: Riêng đối với nhóm
+quyền “Quản lý rủi ro” trên VCIS sẽ do Ban Quản lý rủi ro hải quan chịu trách
+nhiệm tiếp nhận và phân quyền theo yêu cầu bằng văn bản giấy từ Cục Hải quan
+các tỉnh, thành phố theo công văn số 15150/TCHQ-QLRR ngày 22/12/2014.
+1. Quy trình đăng ký thông tin đối với
+cán bộ hải quan tại Chi cục
+1.1. Đăng ký thông tin người sử dụng
+- Đăng ký thông tin: Cán bộ được
+giao nhiệm vụ đăng ký thông tin (cán bộ chuyên trách về CNTT hoặc cán bộ được
+phân công đối với những đơn vị không cán bộ chuyên trách về CNTT) tại Chi cục
+đăng ký thông tin của các cán bộ tại Chi cục trên hệ thống đăng ký người sử dụng,
+chi tiết chỉ tiêu thông tin đăng ký được quy định tại Phụ lục 1A.
+- Phê duyệt danh sách người sử dụng: Sau khi nhập
+thông tin người sử dụng, hệ thống cho phép in danh sách các người sử dụng để cập
+nhật thêm thông tin về lĩnh vực công tác mà người sử dụng đang đảm nhiệm (sau
+đây gọi là nhóm công việc) cho từng cán bộ (chi tiết các nhóm công việc quy định
+tại Phụ lục 1C). Danh sách này sẽ được Lãnh đạo Chi cục phê duyệt và ký
+xác nhận trước khi được gửi văn bản tới cấp Cục (Trung tâm dữ liệu và CNTT hoặc
+đơn bộ phận chuyên trách về CNTT).
+- Cập nhật thông tin người sử dụng: Sau khi Lãnh
+đạo Chi cục phê duyệt, cán bộ được giao nhiệm vụ đăng ký thông tin tại Chi cục
+căn cứ danh sách người sử dụng để cập nhật những thông tin còn thiếu của từng
+cán bộ vào hệ thống đăng ký thông tin người sử dụng.
+- Gửi thông tin để phê duyệt: Sau khi cập
+nhật những thông tin còn thiếu của từng công chức vào hệ thống, cán bộ được
+giao nhiệm vụ đăng ký thông tin vào hệ thống để gửi bản khai lên cấp Cục để được
+phê duyệt.
+1.2. Kiểm tra và kích hoạt thông tin
+người sử dụng
+- Kiểm tra thông tin người sử dụng: Trung tâm dữ
+liệu và CNTT hoặc bộ phận chuyên trách về CNTT (sau đây gọi là đơn vị quản lý
+người sử dụng cấp Cục) thực hiện việc kiểm tra thông tin đăng ký trên hệ thống
+và đối chiếu sự phù hợp của thông tin này với thông tin trong danh sách người sử
+dụng đã được Lãnh đạo Chi cục ký xác nhận và gửi lên.
+- Kích hoạt thông tin người sử dụng đã
+đăng ký:
+Trường hợp thông tin đăng ký trên hệ thống và thông tin trên danh sách người sử
+dụng phù hợp, đơn vị quản lý người sử dụng cấp Cục trình Lãnh đạo Cục phê duyệt,
+sau đó xác nhận trên hệ thống để kích hoạt thông tin người sử dụng. Trường hợp
+thông tin đăng ký trên hệ thống và thông tin trên danh sách người sử dụng không
+phù hợp, đơn vị quản lý người sử dụng cấp Cục gửi thông báo nêu rõ lý do và yêu
+cầu đơn vị sửa đổi bổ sung thông tin.
+1.3. Sửa thông tin người sử dụng đã
+đăng ký
+Trường hợp có sự thay đổi thông tin đối
+với người sử dụng thuộc Chi cục, cán bộ được giao nhiệm vụ đăng ký in thông tin
+của người sử dụng để Lãnh đạo Chi cục phê duyệt, sau đó gửi văn bản lên đơn vị
+quản lý người sử dụng cấp Cục. Cán bộ được giao nhiệm vụ đăng ký thông tin tại
+Chi cục căn cứ danh sách người sử dụng mới đã được phê duyệt để cập nhật thông
+tin vào hệ thống.
+Trường hợp đơn vị quản lý người sử dụng
+cấp Cục kiểm tra, phát hiện thông tin không phù hợp thì thông báo và yêu cầu
+đơn vị đăng ký sửa đổi, bổ sung. Cán bộ được giao nhiệm vụ đăng ký thông tin tại
+Chi cục kiểm tra và in danh sách thông tin của người sử dụng để Lãnh đạo Chi cục
+phê duyệt, sau đó gửi văn bản lên đơn vị quản lý người sử dụng cấp Cục và cập
+nhật thông tin mới của cán bộ vào hệ thống đăng ký thông tin người sử dụng.
+Đơn vị quản lý người sử dụng cấp Cục
+thực hiện kiểm tra thông tin sửa đăng ký người sử dụng trên hệ thống với thông
+tin được Chi cục ký xác nhận và gửi lên như quy định tại mục 1.1.
+1.4. Hủy hiệu lực của thông tin người
+sử dụng đã đăng ký
+Trường hợp người sử dụng thôi công tác
+hoặc chuyển đổi vị trí công tác (sang Chi cục Hải quan, đơn vị khác thuộc Cục
+hoặc Cục Hải quan tỉnh, thành phố khác) các quyền sử dụng trên hệ thống VNACCS/VCIS
+đã đăng ký của người sử dụng này phải được xác nhận hết hiệu lực trên hệ thống,
+chi tiết chỉ tiêu thông tin đăng ký được quy định tại Phụ lục 1B.
+Cán bộ được giao nhiệm vụ đăng ký
+thông tin tại Chi cục nhập thông tin về ngày hết hiệu lực của người sử dụng và
+in trên hệ thống danh sách người sử dụng sẽ hết hiệu lực.
+Lãnh đạo Chi cục ký xác nhận danh sách
+người sử dụng tại Chi cục sẽ hết hiệu lực và gửi văn bản lên đơn vị quản lý người
+sử dụng cấp Cục.
+Đơn vị quản lý người sử dụng cấp Cục
+trên cơ sở thông tin hết hiệu lực đã được nhập ở hệ thống và danh sách hết hiệu
+lực được gửi lên từ Chi cục, kiểm tra sự phù hợp thông tin và xác nhận vào hệ
+thống. Trường hợp không chấp nhận thì nêu lý do từ chối trên hệ thống.
+Cán bộ chuyển vị trí công tác sau khi
+hủy hiệu lực tại vị trí công tác cũ sẽ được đăng ký sử dụng hệ thống tại vị trí
+công tác mới theo quy trình đăng ký tại mục 1.1.
+2. Quy trình đăng ký thông tin đối với
+cán bộ hải quan tại Cục hải quan
+2.1. Đăng ký thông tin người sử dụng
+- Đăng ký thông tin: Cán bộ được
+giao nhiệm vụ đăng ký thông tin tại cấp Cục và các phòng, ban, đơn vị thuộc Cục
+(sau đây gọi là đơn vị thuộc Cục) có trách nhiệm đăng ký thông tin của cán bộ hải
+quan thuộc đơn vị mình trên hệ thống đăng ký người sử dụng, chi tiết chỉ tiêu
+thông tin đăng ký được quy định tại Phụ lục 1A.
+- Phê duyệt danh sách người sử dụng: Sau khi nhập
+thông tin người sử dụng, hệ thống cho phép in danh sách người sử dụng để cập nhật
+thêm thông tin phân nhóm công việc cho từng cán bộ (chi tiết các nhóm công việc
+quy định tại Phụ lục 1C). Danh sách này sẽ được Lãnh đạo đơn vị thuộc Cục
+phê duyệt và ký xác nhận trước khi được gửi văn bản tới đơn vị quản lý người sử
+dụng cấp Cục.
+- Cập nhật thông tin người sử dụng: Sau khi Lãnh
+đạo đơn vị thuộc Cục phê duyệt, cán bộ được giao nhiệm vụ đăng ký thông tin tại
+Cục căn cứ danh sách người sử dụng để cập nhật những thông tin còn thiếu của từng
+cán bộ vào hệ thống đăng ký thông tin người sử dụng.
+- Gửi thông tin để phê duyệt: Sau khi cập
+nhật những thông tin còn thiếu của từng công chức vào hệ thống, cán bộ được
+giao nhiệm vụ đăng ký thông tin vào hệ thống để gửi bản khai lên cấp Cục để được
+phê duyệt.
+2.2. Kiểm tra và kích hoạt thông tin
+người sử dụng
+- Kiểm tra thông tin người sử dụng: Đơn vị quản
+lý người sử dụng cấp Cục kiểm tra thông tin đăng ký trên hệ thống và đối chiếu
+sự phù hợp của thông tin này với thông tin trong danh sách người sử dụng đã được
+Lãnh đạo đơn vị thuộc Cục ký xác nhận và gửi đến.
+- Kích hoạt thông tin người sử dụng đã
+đăng ký:
+Trường hợp thông tin đăng ký trên hệ thống và thông tin trên danh sách người sử
+dụng phù hợp, đơn vị quản lý người sử dụng cấp Cục trình Lãnh đạo cục phê duyệt,
+sau đó xác nhận trên hệ thống để kích hoạt thông tin người sử dụng. Trường hợp
+thông tin đăng ký trên hệ thống và thông tin trên danh sách người sử dụng không
+phù hợp, đơn vị quản lý người sử dụng cấp Cục gửi thông báo nêu rõ lý do và yêu
+cầu đơn vị đăng ký thông tin sửa đổi, bổ sung thông tin.
+2.3. Sửa thông tin người sử dụng đã
+đăng ký
+Trường hợp có sự thay đổi thông tin
+người sử dụng thụộc Cục, cán bộ được giao nhiệm vụ đăng ký in thông tin của người
+sử dụng để Lãnh đạo đơn vị thuộc Cục phê duyệt, sau đó gửi văn bản cho đơn vị
+quản lý người sử dụng cấp Cục. Cán bộ được giao nhiệm vụ đăng ký thông tin tại
+đơn vị thuộc Cục căn cứ danh sách người sử dụng mới đã được phê duyệt để cập nhật
+thông tin vào hệ thống.
+Trường hợp đơn vị quản lý người sử dụng
+cấp Cục kiểm tra, phát hiện thông tin không phù hợp thì thông báo và yêu cầu
+đơn vị đăng ký sửa đổi, bổ sung. Cán bộ được giao nhiệm vụ đăng ký kiểm tra và
+in danh sách thông tin của người sử dụng để Lãnh đạo đơn vị thuộc Cục phê duyệt,
+sau đó gửi văn bản cho đơn vị quản lý người sử dụng cấp Cục và cập nhật thông
+tin mới của cán bộ vào hệ thống đăng ký thông tin người sử dụng.
+Đơn vị quản lý người sử dụng cấp Cục
+thực hiện kiểm tra thông tin sửa đăng ký người sử dụng trên hệ thống với thông
+tin được Lãnh đạo đơn vị thuộc Cục ký xác nhận và gửi tới như quy định tại mục
+2.1.
+2.4. Hủy hiệu lực của thông tin người
+sử dụng đã đăng ký
+Trường hợp người sử dụng thôi công tác
+hoặc chuyển đổi vị trí công tác (sang Chi cục Hải quan, đơn vị khác thuộc Cục
+hoặc Cục Hải quan tỉnh, thành phố khác) các quyền sử dụng trên hệ thống VNACCS/VCIS
+đã đăng ký của người, sử dụng này sẽ phải được xác nhận hết hiệu lực trên hệ thống,
+chi tiết chỉ tiêu thông tin đăng ký được quy định tại Phụ lục 1B.
+Cán bộ được giao nhiệm vụ tại đơn vị
+thuộc Cục nhập thông tin về ngày hết hiệu lực của người sử dụng và in trên hệ
+thống danh sách người sử dụng sẽ hết hiệu lực.
+Lãnh đạo đơn vị thuộc Cục ký xác nhận
+danh sách người sử dụng tại đơn vị sẽ hết hiệu lực và gửi văn bản cho đơn vị quản
+lý người sử dụng cấp Cục.
+Đơn vị quản lý người sử dụng cấp Cục trên
+cơ sở thông tin hết hiệu lực đã được nhập ở hệ thống và danh sách hết hiệu lực
+được gửi đến, kiểm tra sự phù hợp thông tin và xác nhận vào hệ thống. Trường hợp
+không chấp nhận thì nêu lý do từ chối trên hệ thống.
+Cán bộ chuyển vị trí công tác sau khi
+hủy hiệu lực tại vị trí công tác cũ sẽ được đăng ký sử dụng hệ thống tại vị trí
+công tác mới theo quy trình đăng ký tại 2.1.
+3. Quy trình đăng ký thông tin đối với
+cán bộ hải quan tại Tổng cục Hải quan
+3.1. Đăng ký thông tin người sử dụng
+- Đăng ký thông tin: Cán bộ hải
+quan tại Vụ, Cục, Ban và tương đương trực thuộc Tổng cục Hải quan (sau đây gọi
+là đơn vị đăng ký thông tin thuộc Tổng cục Hải quan) được giao nhiệm vụ đăng ký
+thông tin của các cán bộ thuộc đơn vị mình trên hệ thống đăng ký người sử dụng,
+chi tiết chỉ tiêu thông tin đăng ký được quy định tại Phụ lục 1A.
+- Phê duyệt danh sách người sử dụng: Sau khi nhập
+thông tin người sử dụng, hệ thống cho phép in danh sách các người sử dụng để cập
+nhật thêm thông tin phân nhóm công việc cho từng cán bộ (chi tiết các nhóm công
+việc quy định tại Phụ lục 1C). Danh sách này sẽ được Lãnh đạo đơn vị
+đăng ký thông tin thuộc Tổng cục Hải quan phê duyệt và ký xác nhận trước khi gửi
+văn bản tới Cục CNTT& Thống kê Hải quan.
+- Cập nhật thông tin người sử dụng: Sau khi Lãnh
+đạo đơn vị đăng ký thông tin thuộc Tổng cục Hải quan phê duyệt, cán bộ được
+giao nhiệm vụ đăng ký thông tin tại đơn vị căn cứ danh sách người sử dụng để cập
+nhật những thông tin còn thiếu của từng cán bộ vào hệ thống đăng ký thông tin
+người sử dụng.
+- Gửi thông tin để phê duyệt: Sau khi cập
+nhật những thông tin còn thiếu của từng công chức vào hệ thống, cán bộ được
+giao nhiệm vụ đăng ký thông tin vào hệ thống để gửi bản khai để được phê duyệt.
+3.2. Kiểm tra và xác nhận thông tin người
+sử dụng
+- Kiểm tra thông tin người sử dụng: Cán bộ được
+phân công thuộc Cục CNTT & Thống kê Hải quan thực hiện kiểm tra thông tin
+đăng ký trên hệ thống và đối chiếu sự phù hợp của thông tin này với thông tin
+trong danh sách người sử dụng đã được Lãnh đạo đơn vị đăng ký thông tin thuộc Tổng
+cục Hải quan ký xác nhận và gửi đến.
+- Kích hoạt thông tin người sử dụng đã
+đăng ký:
+Trường hợp thông tin đăng ký trên hệ thống và thông tin trên danh sách người sử
+dụng phù hợp, Cục CNTT & Thống kê Hải quan thực hiện xác nhận trên hệ thống
+để kích hoạt thông tin người sử dụng. Trường hợp thông tin đăng ký trên hệ thống
+và thông tin trên danh sách người sử dụng không phù hợp, Cục CNTT & Thống
+kê Hải quan gửi thông báo nêu rõ lý do và yêu cầu đơn vị đăng ký thông tin thuộc
+Tổng cục Hải quan sửa đổi bổ sung thông tin.
+3.3. Sửa thông tin người sử dụng đã
+đăng ký
+Trường hợp có sự thay đổi thông tin
+người sử dụng thuộc Tổng cục, cán bộ được giao nhiệm vụ đăng ký thông tin tại đơn
+vị in thông tin của người sử dụng để Lãnh đạo đơn vị đăng ký thông tin thuộc Tổng
+cục Hải quan phê duyệt, sau đó gửi văn bản cho Cục CNTT & Thống kê Hải
+quan. Cán bộ được giao nhiệm vụ đăng ký thông tin tại đơn vị thuộc Tổng cục căn
+cứ danh sách người sử dụng mới đã được phê duyệt để cập nhật thông tin vào hệ
+thống.
+Trường hợp Cục CNTT & Thống kê Hải
+quan kiểm tra, phát hiện thông tin không phù hợp thì thông báo và yêu cầu đơn vị
+đăng ký sửa đổi, bổ sung. Cán bộ được giao nhiệm vụ đăng ký thông tin tại đơn vị
+thuộc Tổng cục kiểm tra và in danh sách thông tin của người sử dụng để Lãnh đạo
+đơn vị đăng ký thuộc Tổng cục phê duyệt, sau đó ký gửi văn bản cho Cục CNTT
+& Thống kê Hải quan và cập nhật thông tin mới của cán bộ vào hệ thống đăng
+ký thông tin người sử dụng.
+Cục CNTT & Thống kê Hải quan thực
+hiện kiểm tra thông tin sửa đăng ký người sử dụng trên hệ thống với thông tin được
+Lãnh đạo đơn vị thuộc Tổng cục ký xác nhận và gửi tới như quy định tại mục 3.1.
+3.4. Hủy thông tin người sử dụng đã
+đăng ký
+Trường hợp người sử dụng thôi công tác
+hoặc chuyển đổi vị trí công tác (sang Vụ, Cục, Ban và tương đương khác hoặc Cục
+Hải quan tỉnh, thành phố) các quyền sử dụng trên hệ thống VNACCS/VCIS đã đăng
+ký của người sử dụng này sẽ phải được xác nhận hết hiệu lực trên hệ thống, chi tiết
+chỉ tiêu thông tin đăng ký được quy định tại Phụ lục 1B.
+Cán bộ được giao nhiệm vụ đăng ký
+thông tin tại đơn vị thuộc Tổng cục nhập thông tin về ngày hết hiệu lực của người
+sử dụng và in trên hệ thống danh sách người sử dụng sẽ hết hiệu lực.
+Lãnh đạo đơn vị đăng ký thông tin thuộc
+Tổng cục ký xác nhận danh sách người sử dụng tại đơn vị sẽ hết hiệu lực và gửi
+văn bản cho Cục CNTT & Thống kê Hải quan.
+Cục CNTT & Thống kê Hải quan trên
+cơ sở thông tin hết hiệu lực đã được nhập ở hệ thống và danh sách hết hiệu lực
+được gửi đến, kiểm tra sự phù hợp thông tin và xác nhận vào hệ thống. Trường hợp
+không chấp nhận cần nêu lý do từ chối.
+Cán bộ chuyển vị trí công tác sau khi
+hủy hiệu lực tại vị trí công tác cũ sẽ được đăng ký sử dụng hệ thống tại vị trí
+công tác mới theo quy trình đăng ký tại 3.1.
+4. Lưu ý với phân quyền quản lý rủi ro
+tại nhóm VCIS cho cán bộ công chức
+Tổng cục Hải quan có công văn số 10367/TCHQ-VNACCS
+ngày 19/8/2014 về việc rà soát, kiểm tra và chấn chỉnh lại việc phân quyền trên
+Hệ thống VNACCS/VCIS và công văn số 10611/TCHQ-QLRR ngày 27/8/2014 của Tổng cục
+Hải quan hướng dẫn phân quyền về quản lý rủi ro trên VCIS, theo đó:
+- Hướng dẫn việc phân quyền “Quản lý rủi
+ro” tại Nhóm VCIS chỉ được phân cho công chức chuyên trách quản lý rủi ro tại cấp
+Cục được phân công trực tiếp thiết lập tiêu chí quản lý rủi ro trên hệ thống
+VCIS;
+- Đối với nhóm quyền “Chia sẻ thông
+tin quản lý rủi ro”: Chỉ phân quyền cho công chức được phân công nhiệm vụ quản
+lý rủi ro tại các đơn vị cấp Cục và Chi cục Hải quan.
+Lưu ý: Việc phân quyền nhóm “Quản lý rủi
+ro” sẽ được thực hiện tập trung tại cấp Tổng cục.
+ 
+PHỤ
+LỤC 1A
+CHỈ
+TIÊU THÔNG TIN ĐĂNG KÝ ĐỐI VỚI NGƯỜI SỬ DỤNG HỆ THỐNG VNACCS/VCIS
+<jsontable name="bang_7"> </jsontable>
+ 
+PHỤ
+LỤC 1B
+CHỈ
+TIÊU THÔNG TIN HỦY ĐĂNG KÝ ĐỐI VỚI NGƯỜI SỬ DỤNG HỆ THỐNG VNACCS/VCIS
+<jsontable name="bang_8"> </jsontable>
+ 
+PHỤ
+LỤC 1C
+DANH
+SÁCH CÁC NHÓM CÔNG VIỆC CỦA HỆ THỐNG VNACCS/VCIS
+<jsontable name="bang_9"> </jsontable>
+ 
+PHỤ
+LỤC III
+QUẢN
+LÝ CÁC MÁY CHỦ VÙNG (BASE SERVER) VÀ CÁC MÁY CHỦ CẤP ĐỊA CHỈ IP (DHCP SERVER)
+(Kèm theo Quyết định số 833/QĐ-TCHQ ngày 26/3/2015)
+I. Địa điểm cài đặt các máy chủ vùng
+(Base Server)
+Phần mềm đầu cuối do các cán bộ hải
+quan sử dụng, vận hành sẽ kết nối, xử lý thông tin chủ yếu với hệ thống máy chủ
+tập trung tại Tổng cục Hải quan. Để đảm bảo hiệu năng của hệ thống, một số bước
+xử lý được thực hiện tại máy chủ cấp Vùng (Base Server). Các trung tâm được bố
+trí máy chủ vùng và phạm vi quản lý được chi tiết như sau:
+<jsontable name="bang_10"> </jsontable>
+II. Trách nhiệm của các Cục Hải quan
+có đặt máy chủ vùng (Base Server)
+Máy chủ Base server đã được cài đặt tại
+09 TTDL có chức năng chứa các bản nâng cấp của hệ thống VNACCS dành cho phần mềm
+đầu cuối và lưu trữ kết quả báo cáo của nghiệp vụ VCIS-EUC.
+Kiểm tra dịch vụ File sharing và dịch
+vụ FTP Client (WinSCP), cụ thể như sau.
+1. Kiểm tra dịch vụ File Sharing:
+a. Login vào máy chủ Base server
+b. Vào Run/cmd gõ: Net share để
+kiểm tra xem thư mục có đang được share không.
+2. Kiểm tra dịch vụ WinSCP:
+
+File protocol: FTP 
+Host name: IPcủa Base server
+Port number: 21
+Nhấn Login để đăng nhập
+
+III. Trách nhiệm của các Cục
+Hải quan không đặt máy chủ vùng (base server) và các Chi cục Hải quan
+Hiện tại các máy tính để bàn tại các
+Chi cục/Cục Hải quan tỉnh thành phố đã được Tổng cục Hải quan triển khai hệ thống
+cấp địa chỉ lP (qua máy chủ DHCP Server) nên trong quá trình vận hành không được
+thay đổi các thông số kỹ thuật. Để đảm bảo dịch vụ cấp phát địa chỉ IP được hoạt
+động thông suốt, hàng ngày các cán bộ phụ trách tin học có trách nhiệm kiểm tra
+máy chủ cấp địa chỉ IP động theo quy trình như sau:
+1. Kiểm tra việc kết nối với máy chủ
+Base server cần sử sụng.
+a. Login vào một máy tính để bàn
+b. Vào Run/cmd gõ: telnet IP_Base
+server 21 để kiểm tra việc kết nối dịch vụ FTP Client với máy chủ Base
+server.
+2. Kiểm tra dịch vụ cấp DHCP server
+a. Login vào máy chủ DHCP Server
+b. Vào Run-> gõ services.msc ->
+tìm đến dịch vụ DHCP server
+c. Kiểm tra trạng thái của dịch vụ DHGP
+server: Running/Automatic (thì máy đang hoạt động tốt).
+3. Kiểm tra việc cấp phát IP cho máy
+trạm.
+a. Login vào một máy tính để bàn
+b. Vào Run/cmd gõ: ipconfig /all
+để kiểm tra xem máy tính để bàn đầu cuối được cấp địa chỉ IP chưa.
+Khi hệ thống Base server tại một Cục
+HQ nào gặp sự cố thì cán bộ tin học tại Cục HQ đó cần tiến hành khôi phục lại
+toàn bộ dịch vụ mà máy chủ Base server đảm nhận theo quy trình đã có. Trong quá
+trình thực hiện công tác khôi phục lại máy chủ Base server, việc cập nhật các bản
+nâng cấp của hệ thống VNACCS dành cho phần mềm đầu cuối và kết quả báo cáo của
+nghiệp vụ VCIS-EUC không đến được các máy trạm đầu cuối, các máy trạm đầu cuối
+không được thay đổi cấu hình.
+ 
+PHỤ
+LỤC IV
+HƯỚNG
+DẪN CÀI ĐẶT PHẦN MỀM ĐẦU CUỐI HẢI QUAN
+(Kèm theo Quyết định số 833/QĐ-TCHQ ngày 26/3/2015)
+I. DANH SÁCH DẢI ĐỊA CHỈ IP CỦA CÁC CỤC
+HẢI QUAN TỈNH, THÀNH PHỐ
+1. Đối với các Cục Hải quan đã có hệ
+thống cấp địa chỉ IP động, đề nghị đơn vị tiếp tục sử dụng hệ thống này.
+2. Danh sách các điểm chưa có máy chủ
+cấp địa chỉ IP động:
+<jsontable name="bang_11"> </jsontable>
+II. QUY TRÌNH CÀI ĐẶT MÁY CHỦ CẤP ĐỊA
+CHỈ IP ĐỘNG (DHCP SERVER)
+1. Quy trình cài đặt DHCP Server trên
+máy chủ ứng dụng hiện có tại đơn vị chạy hệ điều hành Windows Server 2008:
+1.1. Cài đặt máy chủ:
+1. Login vào máy chủ mới với quyền
+Admin. Vào Server Manager ® nhấn chuột vào Manage tại góc phải phía trên của cửa sổ
+Server Manager ®
+Chọn
+Add Roles and Features.
+2. Trong cửa sổ Add Roles and Features
+® nhấn Next
+tại phần Before You Begin.
+3. Trong cửa sổ Select installation
+Type chọn Role-base or feature-based installation click Next.
+4. Trong cửa sổ Select destination
+server chọn Select a server from the server pool click Next.
+5. Trong cửa sổ Select Server
+Roles
+® chọn DHCP
+Server click Next.
+6. Trong cửa sổ Select features click Next.
+7. Trong cửa sổ DHCP Server click Next.
+8. Trong cửa sổ Confirm Installation selections click
+Install.
+9. Sau khi tiến trình cài đặt hoàn
+thành, chọn vào biểu tượng cảnh báo màu vàng tại góc trên bên phải của cửa sổ Server
+Manager chọn vào phần Complete DHCP Configuration.
+10. Trong cửa sổ Description click Next.
+11. Trong cửa sổ Authorization chọn User
+following user’s
+credentials,
+click Commit.
+12. Trong cửa sổ Sumary click Close.
+13. Vào CMD gõ lệnh
+dhcpmgmt.msc để mở mang hình dịch vụ DHCP
+14. Tạo và cấu hình DHCP scope:
+Kích Administrative Tools ® DHCP. Trong cửa sổ
+DHCP nhấp phải
+IPv4 và chọn New Scope. Sau đó nhập vào các thông tin của Chi cục Hải quan
+vào các mục như dưới đây.
+Name:
+IP Address
+Range: 50-254
+Length: 24
+Subnet Mask: 255.255.255.0
+Exclusions:
+Configure options:
+Sử dụng các thiết lập mặc định và sau
+đó active scope.
+1.2. Cấu hình switch tại các đơn vị
+triển khai (DHCP Relay)
+Trong trường hợp mạng LAN tại đơn vị Hải
+quan (Cục/Chi cục) có chia VLAN, dải địa chỉ IP cấp phát khác lớp mạng với địa
+chỉ của DHCP Server, nhất thiết phải cấu hình DHCP Relay trên thiết bị trung
+gian. Phần lớn trong các trường hợp các đơn vị Hải quan là thực hiện trên thiết
+bị Switch. Các bước thực hiện:
+- Truy nhập từ xa (Telnet/SSH) vào thiết
+bị Switch đang cấu hình làm Default Gateway của các VLAN;
+- Cấu hình DHCP Relay trên Interface
+VLAN của dải IP cần cấp phát, sử dụng lệnh ip helper-address
+<IP của DHCPServer>
+
+2. Quy trình cài đặt
+DHCP Server trên máy chủ ứng dụng hiện có tại đơn vị chạy hệ điều hành Windows Server
+2003
+2.1. Cài đặt máy chủ:
+Logon vào máy chủ ứng dụng với quyền
+Admin
+1. Kích vào Start / Control Panel / Add
+or Remove Programs.
+2. Trong Add or Remove Programs hộp
+thoại đó nhấn Add / Remove Windows Components.
+3. Trong Windows Components Wizard, nhấp
+vào Networking Services trong danh sách Components sau đó nhấp
+vào Details.
+4. Trong Networking Services, bấm vào để
+chọn Dynamic Host
+Configuration Protocol
+(DHCP)
+check box, và sau đó nhấn OK.
+5. Trong Windows Components Wizard, nhấn Next để bắt đầu cài đặt. Cho
+đĩa Windows Server 2003 CD-ROM vào ổ đĩa CD-ROM hoặc DVD-ROM vào máy tính nếu cần
+(hoặc sử dụng thư mục 1386 trong đĩa cài đặt).
+6. Khi cài đặt hoàn tất, nhấn Finish.
+7. Vào CMD gõ lệnh dhcpmgmt.msc
+để mở mang hình dịch vụ DHCP
+8. Tạo và cấu hình DHCP scope:
+Kích Administrative Tools ® DHCP. Trong cửa sổ
+DHCP nhấp phải IPv4 và chọn New Scope. Sau đó nhập vào các thông tin của Chi
+cục Hải quan vào các mục như dưới đây.
+Name:
+IP Address Range: 50-254
+Length: 24
+Subnet Mask: 255.255.255.0
+Exclusions:
+Configure options:
+Sử dụng các thiết lập mặc định và sau
+đó active scope.
+2.2. Cấu hình switch tại các đơn vị
+triển khai (DHCP Relay)
+Trong trường hợp mạng LAN tại đơn vị Hải
+quan (Cục/Chi cục) có chia VLAN, dải địa chỉ IP cấp phát khác lớp mạng với địa
+chỉ của DHCP Server, nhất thiết phải cấu hình DHCP Relay trên thiết bị trung
+gian. Phần lớn trong các trường hợp các đơn vị Hải quan là thực hiện trên thiết
+bị Switch. Các bước thực hiện:
+- Truy nhập từ xa (Telnet/SSH) vào thiết
+bị Switch đang cấu hình làm Default Gateway của các VLAN;
+- Cấu hình DHCP Relay trên Interface
+VLAN của dải IP cần cấp phát, sử dụng lệnh ip helper-address <IP của
+DHCP Server>
+
+III. QUY TRÌNH CÀI ĐẶT PHẦN MỀM ĐẦU CUỐI HẢI
+QUAN
+Thực hiện theo hướng dẫn tại công văn
+số 6352/TCHQ-VNACCS ngày 29/10/2013 của Tổng cục Hải quan về việc hướng dẫn cài
+đặt phần mềm đầu cuối hải quan phục vụ chạy thử hệ thống VNACCS/VCIS.
+IV. Kiểm tra thông tin kết nối đến hệ
+thống
+Nhằm kiểm tra, xác nhận các kết nối từ
+máy trạm đầu cuối Hải quan đến hệ thống VNACCS/VCIS, được tiến hành như sau:
+Điều kiện để kiểm tra kết nối:
+- Phần mềm đầu cuối Hải quan đã được
+cài đặt một cách chính xác
+- Terminal ID, địa chỉ máy chủ cơ sở
+đã được thiết lập một cách chính xác bằng cách sử dụng công cụ thiết lập khởi tạo
+(InitSetting)
+Các bước thực hiện:
+Bước 1: Phiên bản nâng cấp
+phần mềm cho thiết bị đầu cuối Hải quan (kết nối tới máy chủ cơ sở (Base sever)
+Chạy biểu tượng phần mềm ở màn hình cửa
+sổ
+
+Sau khi khởi động phần mềm, màn hình kiểm
+tra phiên bản sẽ xuất hiện. Nhấn nút [OK] trên màn hình.
+
+Nếu quá trình cập nhật phiên bản thành công.
+
+Bước 2: Đăng nhập (kết
+nối máy chủ SSO)
+Nếu phiên bản nâng cấp được kết thúc
+thành công, màn hình đăng nhập sẽ xuất hiện.
+Nhập tên người dùng và mật khẩu đã được
+cấp bởi Tổng cục Hải quan.
+
+Nếu tên người dùng và mật khẩu đúng,
+phần mềm đầu cuối Hải quan sẽ bắt đầu và màn hình bên dưới sẽ xuất hiện.
+
+Bước 3: Kiểm tra kết nối
+VNACCS
+Nhập chuỗi “TCC” vào hộp “Mã nghiệp vụ”
+trên cửa sổ “Mã nghiệp vụ VNACCS”, sau đó nhấn [OK].
+
+Màn hình xác nhận kết nối với VNAACS sẽ
+xuất hiện.
+Nhập chuỗi “TEST” vào ô “Trường nhập
+liệu” sau đó nhấn nút [Gửi];
+
+Nếu thành công, trên cửa sổ “Thông điệp
+nghiệp vụ” sẽ xuất hiện dòng “Complete” tại cột [Mã].
+
+Bước 4: Kiểm tra các nghiệp vụ
+VCIS (kết
+nối
+VCIS)
+Chọn tab [VCIS] trên cửa sổ “Trình đơn
+nghiệp vụ”.
+Nếu phần mềm đầu cuối kết nối được với
+hệ thống VCIS, danh sách các nghiệp vụ được phân quyền cho người dùng sẽ được
+hiển thị.
+
+V. Quy trình cài đặt máy
+chủ cấp địa chỉ IP động (DHCP SERVER)
+1. Quy trình cài đặt DHCP Server trên
+máy chủ ứng dụng hiện có tại đơn vị chạy hệ điều hành Windows Server 2008:
+1.1. Cài đặt máy chủ:
+1. Login vào máy chủ mới với quyền
+Admin. Vào Server Manager ® nhấn chuột vào Manage tại góc phải
+phía trên của cửa sổ Server Manager ® Chọn Add Roles and
+Features.
+2. Trong cửa sổ Add Roles and Features
+® nhấn Next
+tại phần Before You Begin.
+3. Trong cửa sổ Select Installation type chọn Role-base
+or feature-based installation click Next.
+4. Trong cửa sổ Select destination
+server chọn Select a server
+from the server pool click Next.
+5. Trong cửa sổ Select Server Roles ® chọn DHCP Server click Next.
+6. Trong cửa sổ Select features click Next.
+7. Trong cửa sổ DHCP Server click Next.
+8. Trong cửa sổ Confirm Installation selections click Install.
+9. Sau khi tiến trình cài đặt hoàn
+thành, chọn vào biểu tượng cảnh báo màu vàng tại góc trên bên phải của cửa sổ Server
+Manager chọn vào phần Complete DHCP Configuration.
+10. Trong cửa sổ Description click Next.
+11. Trong cửa sổ Authorization chọn User
+following user’s credentials,
+click Commit.
+12. Trong cửa sổ Sumary click Close.
+13. Vào CMD gõ lệnh dhcpmgmt.msc
+để mở mang hình dịch vụ DHCP
+14. Tạo và cấu hình DHCP scope:
+Kích Administrative Tools ® DHCP. Trong cửa sổ
+DHCP nhấp phải
+IPv4
+và chọn New Scope. Sau đó nhập vào các thông tin của Chi cục Hải quan vào
+các mục như dưới đây.
+Name:
+IP Address Range: 50-254
+Length: 24
+Subnet Mask: 255.255.255.0
+Exclusions:
+Configure options:
+Sử dụng các thiết lập mặc định và sau
+đó active scope.
+1.2. Cấu hình switch
+tại các đơn vị triển khai (DHCP Relay)
+Trong trường hợp mạng LAN tại đơn vị Hải
+quan (Cục/Chi cục) có chia VLAN, dải địa chỉ IP cấp phát khác lớp mạng với địa
+chỉ của DHCP Server, nhất thiết phải cấu hình DHCP Relay trên thiết bị trung
+gian. Phần lớn trong các trường hợp các đơn vị Hải quan là thực hiện trên thiết
+bị Switch. Các bước thực hiện:
+- Truy nhập từ xa (Telnet/SSH) vào thiết
+bị Switch đang cấu hình làm Default Gateway của các VLAN;
+- Cấu hình DHCP Relay trên Interface
+VLAN của dải IP cần cấp phát, sử dụng lệnh ip helper-address <IP của
+DHCP Server>
+
+2. Quy trình cài đặt DHCP
+Server trên máy chủ ứng dụng hiện có tại đơn vị chạy hệ điều hành Windows
+Server 2003
+2.1. Cài đặt máy chủ:
+Logon vào máy chủ ứng dụng với quyền
+Admin
+1. Kích vào Start / Control Panel /
+Add or Remove Programs.
+2. Trong Add or Remove Programs hộp
+thoại đỏ nhấn Add /
+Remove Windows Components.
+3. Trong Windows
+Components Wizard, nhấp vào Networking
+Services trong danh sách Components sau đó nhấp vào Details.
+4. Trong Networking Services, bấm
+vào để chọn Dynamic Host Configuration Protocol (DHCP) check box, và sau đó
+nhấn OK.
+Trong Windows Components Wizard, nhấn
+Next để bắt đầu cài đặt. Cho đĩa Windows Server 2003 CD-ROM vào ổ đĩa
+CD-ROM hoặc DVD-ROM vào máy tính nếu cần (hoặc sử dụng thư mục 1386 trong đĩa
+cài đặt).
+6. Khi cài đặt hoàn tất, nhấn Finish.
+7. Vào CMD gõ lệnh dhcpmgmt.msc
+để mở mang hình dịch vụ DHCP.
+8. Tạo và cấu hình DHCP scope:
+Kích Administrative Tools ® DHCP. Trong cửa sổ
+DHCP nhấp phải IPv4 và chọn New Scope. Sau đó nhập vào các thông tin của Chi
+cục Hải quan vào các mục như dưới đây.
+Name:
+IPAddress Range: 50-254 
+Length: 24
+Subnet Mask:255.255.255.0 
+Exclusions:
+Configure options:
+Sử dụng các thiết lập mặc định và sau
+đó active scope.
+2.2. Cấu hình switch tại
+các đơn vị triển khai (DHCP Relay).
+Trong trường hợp mạng LAN tại đơn vị Hải
+quan (Cục/Chi cục) có chia VLAN, dải địa chỉ IP cấp phát khác lớp mạng với địa
+chỉ của DHCP Server, nhất thiết phải cấu hình DHCP Relay trên thiết bị trung
+gian. Phần lớn trong các trường hợp các đơn vị Hải quan là thực hiện trên thiết
+bị Switch. Các bước thực hiện:
+- Truy nhập từ xa (Telnet/SSH) vào thiết
+bị Switch đang cấu hình làm Default Gateway của các VLAN;
+- Cấu hình DHCP Relay trên Interface
+VLAN cửa dải IP cần cấp phát, sử dụng lệnh ip helper-address <IP của
+DHCPServer>

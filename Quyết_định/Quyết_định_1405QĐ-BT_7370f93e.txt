@@ -1,0 +1,168 @@
+Index: 162693
+Tiêu đề: Quyết định 1405/QĐ-BTTTT năm 2021 hướng dẫn về các yêu cầu kỹ thuật đối với phân hệ hiển thị mã QR cá nhân thuộc các nền tảng, ứng dụng phòng, chống dịch Covid-19 (Phiên bản 1.1) do Bộ trưởng Bộ Thông tin và Truyền thông ban hành
+Loại văn bản: Quyết định
+Số hiệu: 1405/QĐ-BTTTT
+Ngày ban hành: 11/09/2021
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Huy Dũng
+Nơi ban hành: Bộ Thông tin và Truyền thông
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT
+ĐỊNH
+BAN HÀNH HƯỚNG DẪN VỀ CÁC YÊU CẦU KỸ THUẬT
+ĐỐI VỚI PHÂN HỆ HIỂN THỊ MÃ QR CÁ NHÂN THUỘC CÁC NỀN TẢNG, ỨNG DỤNG PHÒNG,
+CHỐNG DỊCH COVID-19 (PHIÊN BẢN 1.1)
+BỘ
+TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+Căn cứ Nghị định số
+17/2017/NĐ-CP  ngày 17/02/2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền
+hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông;
+Căn cứ Nghị quyết số 78/NQ-CP 
+ngày 20/7/2021 của phiên họp Chính phủ chuyên đề về phòng, chống dịch Covid-19;
+Theo đề nghị của Cục
+trưng Cục Tin học hóa,
+QUYẾT
+ĐỊNH:
+Điều 1. Ban
+hành kèm theo Quyết định này hướng dẫn về các yêu cầu kỹ thuật đối với phân hệ
+hiển thị mã QR cá nhân thuộc các nền tảng, ứng dụng phòng, chống dịch Covid-19
+(Phiên bản 1.1) để hướng dẫn về việc cấp và sử dụng mã QR cá nhân trong các nền
+tảng, ứng dụng công nghệ phục vụ phòng, chống dịch Covid-19.
+Điều 2. Quyết
+định này có hiệu lực thi hành kể từ ngày ký.
+Điều 3. Chánh
+Văn phòng, Cục trưởng Cục Tin học hóa, Thủ trưởng các đơn vị có liên quan chịu
+trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+YÊU CẦU KỸ THUẬT ĐỐI VỚI PHÂN HỆ HIỂN THỊ MÃ
+QR CÁ NHÂN THUỘC CÁC NỀN TẢNG, ỨNG DỤNG PHÒNG, CHỐNG DỊCH COVID-19 (Phiên bản
+1.1)
+(Kèm
+theo Quyết định số:    /QĐ-BTTTT ngày    /   /2021 của Bộ Thông tin và Truyền
+thông)
+DANH MỤC TỪ NGỮ VIẾT
+TẮT VÀ GIẢI THÍCH TỪ NGỮ
+<jsontable name="bang_2"> </jsontable>
+ 
+I. MỤC ĐÍCH BAN HÀNH
+Tài liệu này quy định
+về các yêu cầu kỹ thuật đối với phân hệ hiển thị mã QR cá nhân, hướng dẫn về
+việc cấp và sử dụng mã QR cá nhân trong các nền tảng, ứng dụng công nghệ phục
+vụ phòng, chống dịch Covid-19.
+Mỗi cá nhân sử dụng
+các nền tảng, ứng dụng phòng, chống dịch Covid-19 được cấp một mã QR cá nhân.
+Mã QR cá nhân có thể được sử dụng để cá nhân, tổ chức có thẩm quyền đọc và truy
+vấn các dữ liệu liên quan phục vụ công tác phòng, chống dịch, bệnh Covid-19.
+Việc hiển thị và sử
+dụng một mã QR cá nhân thống nhất trong tất cả các nền tảng, ứng dụng nhằm tạo
+thuận lợi tối đa cho mỗi người dân và các cơ quan, tổ chức khi thực hiện các
+nghiệp vụ phòng, chống dịch Covid-19. Người dân có thể lựa chọn cài đặt, sử
+dụng nền tảng, ứng dụng có cung cấp mã QR cá nhân phù hợp với nhu cầu và không
+cần cài đặt nhiều ứng dụng khác nhau.
+Các nền tảng, ứng
+dụng khi triển khai phục vụ công tác phòng, chống dịch Covid-19 cần đáp ứng các
+yêu cầu kỹ thuật trong tài liệu này.
+Các nền tảng phục vụ
+việc cung cấp, quản lý mã QR cá nhân cần tuân thủ Quy chế số 733/QC-BCĐ ngày
+13/5/2020 của Ban chỉ đạo quốc gia phòng, chống dịch bệnh Covid-19 về quản lý
+dữ liệu y tế của người khai báo y tế từ các phần mềm phục vụ công tác phòng,
+chống dịch bệnh Covid-19.
+II. HƯỚNG DẪN VỀ VIỆC
+SỬ DỤNG MÃ QR CÁ NHÂN
+1.
+Cấu trúc mã QR cá nhân
+Mỗi mã QR cá nhân có
+định dạng là một chuỗi các ký tự có cấu trúc. Cụ thể như sau:
+- Cấu trúc:
+SoGiayTo|HoTen|NgaySinh|LoaiDinhDanh|QID|EXT
+- Ví dụ:
+001093029317|NGUYEN LE KHA
+HAN|1987-01-18|0|162979388586171100|<1<HS4010120878821<0944713700
+Trong đó:
+<jsontable name="bang_3"> </jsontable>
+2.
+Mô hình cung cấp và quản lý mã QR cá nhân
+Hình vẽ sau thể hiện mô
+hình của việc cung cấp và quản lý mã QR cá nhân trên các nền tảng, ứng dụng
+phục vụ phòng, chống dịch Covid-19.
+
+Mô
+hình tổng quan hệ thống
+Trong mô hình trên,
+các thành phần cụ thể gồm có:
+- Các ứng dụng phòng,
+chống dịch Covid-19 là các nền tảng, ứng dụng phục vụ phòng, chống dịch
+Covid-19 do Ban chỉ đạo quốc gia phòng, chống dịch Covid-19, Bộ Y tế, Bộ Thông
+tin và Truyền thông triển khai hoặc các ứng dụng do các bộ, ngành, địa phương,
+doanh nghiệp triển khai;
+- Nền tảng QRQG là
+nền tảng do Bộ Thông tin và Truyền thông xây dựng và quản lý;
+- Nguồn thông tin xác
+thực là hệ thống do một số bộ, ngành, cơ quan trung ương xây dựng và quản lý
+phục vụ việc xác thực thông tin người dùng thuộc các nền tảng, ứng dụng phòng,
+chống dịch Covid-19;
+- Quy trình trao đổi
+dữ liệu giữa các thành phần:
+(1) Các ứng dụng
+phòng, chống dịch Covid-19 gửi yêu cầu cấp QID và QR cá nhân đến nền tảng QRQG;
+(2) Nền tảng QRQG
+tiến hành gửi dữ liệu cần xác thực đến Nguồn thông tin xác thực;
+(3) Nguồn thông tin
+xác thực gửi lại kết quả xác thực;
+(4) Nền tảng QRQG gửi
+trả QID và QR cá nhân hoặc thông báo thông tin chưa chính xác đến các ứng dụng
+phòng, chống dịch Covid-19.
+- Việc trao đổi dữ
+liệu giữa các thành phần trong mô hình được thực hiện thông qua các phương thức
+đảm bảo an toàn, bảo mật thông tin.
+3.
+Cung cấp QID từ nền tảng QRQG
+Mỗi nền tảng, ứng
+dụng khi triển khai phục vụ công tác phòng, chống dịch Covid-19 cần cung cấp
+một mã QR cá nhân thống nhất, theo cấu trúc tại mục II.1 và được cấp từ nền
+tảng QRQG.
+Nền tảng QRQG cung
+cấp cho các ứng dụng phòng, chống dịch Covid-19 dịch vụ đăng nhập và cấp mã QR
+cá nhân nói trên từ một số tham số đầu vào thông qua API REST service.
+- Đặc tả đầu vào API
+<jsontable name="bang_4"> </jsontable>
+- Đặc tả đầu ra API
+<jsontable name="bang_5"> </jsontable>
+4. Xác thực thông tin
+khai báo của cá nhân
+Mỗi người dân khai
+báo thông tin trên các nền tảng, ứng dụng phục vụ phòng, chống dịch Covid-19 sẽ
+được nền tảng QRQG xác thực.
+Nếu thông tin người
+dân khai báo là chính xác, thông tin đó sẽ được cập nhật vào nền tảng. Nếu
+thông tin không chính xác, ứng dụng phòng, chống dịch Covid-19 thông báo để
+người dân biết, cập nhật thông tin khai báo.
+Nền tảng QRQG cung
+cấp cho các ứng dụng phòng, chống dịch Covid-19 dịch vụ xác thực thông tin nói
+trên từ một số tham số đầu vào thông qua API REST service.
+Lưu ý: nền tảng QRQG
+không thực hiện xác thực các trường hợp khai hộ.
+- Đặc tả đầu vào API
+<jsontable name="bang_6"> </jsontable>
+- Đặc tả đầu ra API
+<jsontable name="bang_7"> </jsontable>
+5. Bảng mô tả chi
+tiết mã lỗi
+<jsontable name="bang_8"> </jsontable>
+III. TỔ CHỨC THỰC
+HIỆN
+Các nền tảng, ứng
+dụng phục vụ phòng, chống dịch Covid-19 trước khi triển khai cần được Bộ Thông
+tin và Truyền thông và Bộ Y tế đánh giá đáp ứng yêu cầu kỹ thuật tại tài liệu
+này. 
+Nền tảng, ứng dụng
+phục vụ phòng, chống dịch Covid-19 đáp ứng yêu cầu kỹ thuật được công bố tại
+website: https://covid19.tech.gov.vn.
+Đầu mối tổ chức việc
+tiếp nhận và đánh giá là Trung tâm Công nghệ phòng, chống dịch Covid-19 quốc
+gia./.

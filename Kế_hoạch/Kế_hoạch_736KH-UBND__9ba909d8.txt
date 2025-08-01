@@ -1,0 +1,189 @@
+Index: 185111
+Tiêu đề: Kế hoạch 736/KH-UBND năm 2022 về tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử lý hồ sơ của các dịch vụ công trực tuyến do bộ, ngành Trung ương xây dựng đã được tích hợp, đồng bộ dữ liệu lên Cổng Dịch vụ công quốc gia về Hệ thống thông tin một cửa điện tử tỉnh Quảng Bình để tổng hợp, theo dõi và đánh giá tình hình giải quyết thủ tục hành chính
+Loại văn bản: Kế hoạch
+Số hiệu: 736/KH-UBND
+Ngày ban hành: 06/05/2022
+Ngày hiệu lực: Đã biết
+Người ký: Hồ An Phong
+Nơi ban hành: Tỉnh Quảng Bình
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+KẾ HOẠCH
+TÍCH HỢP, KẾT NỐI, ĐỒNG BỘ DỮ LIỆU, TRẠNG THÁI XỬ LÝ HỒ SƠ CỦA CÁC DỊCH
+VỤ CÔNG TRỰC TUYẾN DO BỘ, NGÀNH TRUNG ƯƠNG XÂY DỰNG ĐÃ ĐƯỢC TÍCH HỢP, ĐỒNG BỘ DỮ
+LIỆU LÊN CỔNG DỊCH VỤ CÔNG QUỐC GIA VỀ HỆ THỐNG THÔNG TIN MỘT CỬA ĐIỆN TỬ TỈNH
+QUẢNG BÌNH ĐỂ TỔNG HỢP, THEO DÕI VÀ ĐÁNH GIÁ TÌNH HÌNH GIẢI QUYẾT THỦ TỤC HÀNH
+CHÍNH
+Thực hiện Nghị định số 61/2018/NĐ-CP 
+ngày 23/4/2018 của Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông
+trong giải quyết thủ tục hành chính (TTHC) và Nghị định số 107/2021/NĐ-CP
+ngày 06/12/2021 của Chính phủ về sửa đổi, bổ sung một số điều của
+Nghị định số 61/2018/NĐ-CP, Nghị định số 45/2020/NĐ-CP 
+ngày 08/4/2020 của Chính phủ về thực hiện TTHC trên môi trường điện tử, Quyết định
+số 468/QĐ-TTg  ngày 27/3/2021 của Thủ tướng Chính phủ phê duyệt Đề án đổi mới việc
+thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết TTHC và các văn bản
+hướng dẫn của Văn phòng Chính phủ và Bộ Thông tin và Truyền thông, UBND tỉnh Quảng
+Bình ban hành Kế hoạch tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử lý hồ
+sơ của các dịch vụ công trực tuyến (DVCTT) do bộ, ngành Trung ương xây dựng đã
+được tích hợp, đồng bộ dữ liệu lên Cổng Dịch vụ công quốc gia về Hệ thống thông
+tin một cửa điện tử tỉnh Quảng Bình để tổng hợp, theo dõi
+và đánh giá tình hình giải quyết TTHC. Cụ thể như sau:
+I. MỤC ĐÍCH, YÊU CẦU
+1. Mục đích
+- Hoàn thiện tính năng báo cáo, theo
+dõi và đánh giá tình hình giải quyết TTHC/DVCTT trên Cổng
+dịch vụ công/Hệ thống thông tin một cửa điện tử tỉnh Quảng Bình; cho phép các
+cơ quan, đơn vị, địa phương trên địa bàn tỉnh thực hiện tổng hợp, theo dõi và
+đánh giá tình hình giải quyết tất cả các TTHC/DVCTT trên một hệ thống thông tin
+thống nhất là Cổng dịch vụ công/Hệ thống thông tin một cửa
+điện tử tỉnh Quảng Bình.
+- Bảo đảm khả năng tích hợp, chia sẻ dữ liệu giữa Cổng dịch vụ công tỉnh Quảng
+Bình với Cổng dịch vụ công của các bộ, ngành Trung ương
+thông qua Cổng Dịch vụ công quốc gia để truy xuất dữ liệu TTHC, kết nối, chia sẻ
+dữ liệu, trạng thái xử lý hồ sơ phục vụ việc giải quyết TTHC và tổng hợp, theo
+dõi và đánh giá tình hình giải quyết TTHC theo quy định tại Nghị định số
+107/2021/NĐ-CP .
+- Giúp cho hoạt động của cơ quan nhà
+nước được minh bạch, mang tính phục vụ cao, góp phần đẩy mạnh cải cách nền hành
+chính nhà nước của tỉnh.
+2. Yêu cầu
+- Việc tích hợp, chia sẻ dữ liệu giữa
+Cổng dịch vụ công của các bộ, ngành Trung ương với Hệ thống thông tin một cửa
+điện tử tỉnh Quảng Bình phải được thực hiện qua Cổng Dịch
+vụ công quốc gia theo hướng dẫn kỹ thuật của Văn phòng Chính phủ và Bộ Thông
+tin và Truyền thông.
+- Hoàn thành và đưa vào khai thác, sử
+dụng có hiệu quả tính năng báo cáo, thống kê, theo dõi và đánh giá tình hình giải
+quyết TTHC/DVCTT trên Cổng dịch vụ công/Hệ thống thông tin
+một cửa điện tử tỉnh Quảng Bình.
+II. NHIỆM VỤ, GIẢI
+PHÁP
+1. Cung cấp tài
+liệu, hướng dẫn kỹ thuật phục vụ tích hợp, kết nối, đồng bộ dữ liệu, trạng thái
+xử lý hồ sơ của các DVCTT thuộc thẩm quyền giải quyết của địa phương do bộ,
+ngành Trung ương xây dựng
+Chủ động đề xuất, liên hệ với Bộ chuyên
+ngành để được cung cấp các tài liệu, hướng dẫn kỹ thuật phục vụ tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử lý hồ sơ
+của các DVCTT thuộc thẩm quyền giải quyết của địa phương do bộ, ngành Trung
+ương xây dựng, đã được tích hợp, đồng bộ dữ liệu lên Cổng
+Dịch vụ công quốc gia, gửi Sở Thông tin và Truyền thông để
+tổng hợp, triển khai kết nối.
+Cơ quan chủ trì: Các sở, ban, ngành
+thuộc UBND tỉnh có DVCTT thuộc thẩm quyền quản lý triển
+khai trên Cổng dịch vụ công của bộ, ngành Trung ương đã được
+tích hợp, đồng bộ dữ liệu lên Cổng Dịch vụ công quốc gia.
+Cơ quan phối hợp: Sở Thông tin và
+Truyền thông.
+Thời gian thực hiện:
+- Đối với các DVCTT đã được bộ, ngành
+Trung ương tích hợp, đồng bộ dữ liệu lên Cổng Dịch vụ công quốc gia trước ngày
+30/4/2022: Hoàn thành trước ngày 30/6/2022.
+- Đối với các DVCTT của bộ, ngành
+Trung ương tích hợp, đồng bộ dữ liệu lên Cổng Dịch vụ công quốc gia sau ngày
+30/4/2022: Hoàn thành chậm nhất trong 02 tháng kể từ ngày DVCTT được Bộ chuyên
+ngành tích hợp, đồng bộ dữ liệu lên Cổng Dịch vụ công quốc gia.
+2. Hoàn thiện các
+chức năng báo cáo, thống kê, theo dõi và đánh giá tình hình giải quyết
+TTHC/DVCTT trên Cổng dịch vụ công/Hệ thống thông tin một cửa điện tử tỉnh Quảng
+Bình
+Tham mưu UBND tỉnh lập, triển khai giải
+pháp xây dựng hạng mục, tính năng kết nối, chia sẻ dữ liệu với Cổng dịch vụ công do bộ, ngành Trung ương xây dựng thông qua Cổng Dịch vụ công quốc gia (gắn với nhiệm vụ đã được UBND tỉnh giao
+tham mưu lập, triển khai Đề án nâng cấp nền
+tảng công nghệ, kỹ thuật của Cổng dịch vụ công/Hệ thống thông tin một cửa điện tử tỉnh tại Kế hoạch
+số 1107/KH-UBND ngày 25/6/2021 về triển khai thực
+hiện Đề án 468 của Thủ tướng Chính phủ và Quyết định
+số 37/QĐ-UBND ngày 07/01/2022 ban hành Kế hoạch hoạt động kiểm soát TTHC năm 2022); bảo
+đảm sự tương thích, đồng bộ giữa các chức năng báo cáo, thống kê, theo dõi và
+đánh giá tình hình giải quyết TTHC/DVCTT của Cổng dịch vụ
+công/Hệ thống thông tin một cửa điện tử tỉnh với tất cả dữ liệu, trạng thái hồ
+sơ được tích hợp, chia sẻ từ Cổng dịch vụ công của các bộ,
+ngành Trung ương thông qua Cổng Dịch vụ công quốc gia.
+Cơ quan chủ trì: Sở Thông tin và Truyền
+thông.
+Cơ quan phối hợp: Các cơ quan, đơn vị,
+địa phương có liên quan.
+Thời gian thực hiện: Hoàn thành trước
+ngày 30 tháng 6 năm 2022.
+3. Triển khai
+tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử lý hồ sơ của các DVCTT do bộ,
+ngành Trung ương xây dựng với Cổng dịch vụ công/Hệ thống thông tin do một cửa
+điện tử tỉnh thông qua Cổng Dịch vụ công quốc gia
+Tiến hành nâng cấp Cổng dịch vụ công/Hệ thống thông tin một cửa điện tử tỉnh, bảo đảm các
+điều kiện kỹ thuật và tổ chức tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử
+lý hồ sơ của các DVCTT do bộ, ngành Trung ương xây dựng với Cổng dịch vụ công/Hệ
+thống thông tin một cửa điện tử tỉnh thông qua Cổng Dịch vụ
+công quốc gia.
+Cơ quan chủ trì: Sở Thông tin và Truyền
+thông.
+Cơ quan phối hợp: Các cơ quan, đơn vị,
+địa phương có liên quan.
+Thời gian thực hiện: Hoàn thành trước
+ngày 30 tháng 11 năm 2022.
+4. Tổ chức triển
+khai ứng dụng, khai thác các chức năng báo cáo, thống kê, theo dõi và đánh giá
+tình hình giải quyết TTHC/DVCTT trên Cổng dịch vụ công/Hệ thống thông tin một cửa
+điện tử tỉnh Quảng Bình
+Tham mưu UBND tỉnh chỉ đạo các sở,
+ban, ngành, địa phương thực hiện báo cáo, thống kê, theo dõi và đánh giá tình
+hình giải quyết TTHC/DVCTT tập trung, duy nhất trên Cổng dịch
+vụ công/Hệ thống thông tin một cửa điện tử tỉnh Quảng Bình; hướng dẫn người dân
+theo dõi và đánh giá chất lượng giải quyết TTHC/DVCTT của cơ quan nhà nước trên
+hệ thống của tỉnh.
+Cơ quan chủ trì: Văn phòng UBND tỉnh.
+Cơ quan phối hợp: Các cơ quan, đơn vị,
+địa phương có liên quan.
+Thời gian thực hiện: Thường xuyên
+ngay sau khi Cổng dịch vụ công/Hệ thống thông tin một cửa
+điện tử tỉnh được nâng cấp, hoàn thiện.
+III. KINH PHÍ THỰC HIỆN
+1. Kinh phí thực hiện tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử lý hồ sơ của các dịch vụ công trực
+tuyến được ngân sách nhà nước bảo đảm theo quy định, phân cấp quản lý hiện
+hành.
+2. Sở Kế hoạch và Đầu tư, Sở Tài
+chính phối hợp với Sở Thông tin và Truyền thông tham mưu UBND tinh ưu tiên đầu
+tư nâng cấp, hoàn thiện Cổng dịch vụ công/Hệ thống thông
+tin một của điện tử của tỉnh theo nhiệm vụ được giao tại Nghị định số
+107/2021/NĐ-CP  ngày 06/12/2021 của Chính phủ và Quyết định số 468/QĐ-TTg  ngày
+27/3/2021 của Thủ tướng Chính phủ; bảo đảm việc tích hợp, kết nối, đồng bộ dữ
+liệu, trạng thái xử lý hồ sơ của các DVCTT.
+IV. TỔ CHỨC THỰC
+HIỆN
+1. Các sở, ban, ngành thuộc UBND tỉnh,
+UBND các huyện, thị xã, thành phố tổ chức quán triệt, triển khai thực hiện Kế
+hoạch này đến các cơ quan, đơn vị, địa phương và cán bộ, công chức,
+viên chức trực thuộc; phối hợp với Sở Thông tin và Truyền
+thông trong quá trình thực hiện tích hợp, kết nối, đồng bộ dữ liệu, trạng thái
+xử lý hồ sơ của các DVCTT để bảo đảm mục tiêu, nhiệm vụ đề ra tại Kế hoạch này.
+2. Sở Thông tin và Truyền thông chủ
+trì triển khai, theo dõi, đôn đốc các sở, ban, ngành, địa phương thực hiện có
+hiệu quả các nhiệm vụ, giải pháp để tích hợp, kết nối, đồng
+bộ dữ liệu, trạng thái xử lý hồ sơ của các DVCTT và tổ chức hướng dẫn khai thác
+các chức năng thống kê, theo dõi và đánh giá tình hình giải quyết TTHC/DVCTT
+trên Cổng dịch vụ công/Hệ thống thông tin một cửa điện tử
+của tỉnh.
+3. Văn phòng UBND tỉnh giám sát, đôn
+đốc các sở, ban, ngành, địa phương thực hiện việc báo cáo, thống kê, theo dõi
+và đánh giá tình hình giải quyết TTHC/DVCTT trên Cổng dịch
+vụ công/Hệ thống thông tin một cửa điện tử tỉnh Quảng Bình.
+4. Sở Kế hoạch và Đầu tư, Sở Tài
+chính phối hợp với Sở Thông tin và Truyền thông tham mưu UBND tỉnh ưu tiên bố
+trí, cân đối nguồn kinh phí, thẩm định dự án /đề án nâng cấp nền tảng công nghệ,
+kỹ thuật của cổng dịch vụ công/Hệ thống thông tin một cửa điện tử của tỉnh theo
+nhiệm vụ được giao tại Nghị định số 107/2021/NĐ-CP  ngày 06/12/2021 của Chính phủ
+và Quyết định số 468/QĐ-TTg  ngày 27/3/2021 của Thủ tướng Chính phủ; bảo đảm đáp
+ứng cho việc tích hợp, kết nối, đồng bộ dữ liệu, trạng thái xử lý hồ sơ của các
+DVCTT theo nội dung nhiệm vụ tại Kế hoạch này.
+5. Đài Phát thanh và Truyền hình tỉnh,
+Báo Quảng Bình, các cơ quan báo chí trên địa bàn tỉnh và các cơ quan, đơn vị, địa
+phương thực hiện tốt công tác truyền thông, thông tin để tuyên truyền, phổ biến,
+hướng dẫn cho người dân, tổ chức và doanh nghiệp tiếp cận, sử dụng DVCTT, đánh
+giá việc giải quyết TTHC/DVCTT trên Cổng dịch vụ công/Hệ thống thông tin một cửa
+điện tử của tỉnh.
+Thủ trưởng các sở, ban, ngành thuộc
+UBND tỉnh, Chủ tịch UBND các huyện, thị xã, thành phố, Chủ tịch UBND các xã,
+phường, thị trấn và các tổ chức, cá nhân có liên quan chịu trách nhiệm thực hiện
+Kế hoạch này./.
+ 
+<jsontable name="bang_1"> </jsontable>

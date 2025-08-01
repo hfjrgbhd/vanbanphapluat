@@ -1,0 +1,346 @@
+Index: 143625
+Tiêu đề: Quyết định 25/2005/QĐ-UBBT về danh sách, tên miền, địa chỉ IP của các đơn vị tham gia hệ thống thông tin diện rộng BINHTHUANNET, CPNET và INTERNET do tỉnh Bình Thuận ban hành
+Loại văn bản: Quyết định
+Số hiệu: 25/2005/QĐ-UBBT
+Ngày ban hành: 30/03/2005
+Ngày hiệu lực: Đã biết
+Người ký: Huỳnh Tấn Thành
+Nơi ban hành: Tỉnh Bình Thuận
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ DANH SÁCH, TÊN MIỀN, ĐỊA CHỈ IP CỦA CÁC ĐƠN
+VỊ THAM GIA HỆ THỐNG THÔNG TIN DIỆN RỘNG BINHTHUANNET, CPNET VÀ INTERNET
+ỦY BAN NHÂN DÂN TỈNH BÌNH THUẬN
+- Căn cứ Luật Tổ chức Hội đồng
+nhân dân và Ủy ban nhân dân đã được Quốc hội khóa XI, kỳ họp thứ 4 thông qua
+ngày 26/11/2003;
+- Căn cứ vào quyết định số
+66/2002/QĐ-UBBT ngày 29/10/2002 của UBND tỉnh Bình Thuận về việc phê duyệt
+chương trình ứng dụng và phát triển công nghệ thông tin tỉnh Bình Thuận giai đoạn
+2001-2005;
+- Căn cứ công văn số
+309/CV-BĐH112 ngày 13 tháng 9 năm 2004 của Ban Điều hành Đề án 112 Chính phủ về
+việc qui định địa chỉ IP và tên miền dùng cho Đề án 112;
+- Căn cứ vào yêu cầu xây dựng
+Trung tâm tích hợp dữ liệu của Ban điều hành 112 Chính Phủ về việc xây dựng và
+quy hoạch danh sách tên miền và địa chỉ IP cho các đơn vị hành chính tham gia
+vào hệ thống thông tin diện rộng của tỉnh (BINHTHUANNET); 
+- Xét đề nghị của Chánh văn
+phòng UBND tỉnh Bình Thuận;
+QUYẾT ĐỊNH
+Điều 1: Ban hành kèm theo quyết định này danh sách, tên
+miền, địa chỉ IP của các đơn vị trong tỉnh tham gia kết nối BINHTHUANNET, CPNET
+và INTERNET; Quy định về tên miền, địa chỉ IP, sử dụng thư điện tử của UBND tỉnh
+Bình Thuận.
+Điều 2: Chánh văn phòng UBND tỉnh, thủ trưởng các đơn vị
+có tên trong danh sách chịu trách nhiệm thi hành quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+DANH SÁCH ĐƠN VỊ THAM GIA
+HỆ THỐNG THÔNG TIN DIỆN RỘNG TỈNH BÌNH
+THUẬN
+(Ban hành kèm theo Quyết định số: /2005/QÐ-UBBT ngày /03/2005 của UBND tỉnh
+Bình Thuận)
+<jsontable name="bang_2"> </jsontable>
+ 
+DANH SÁCH TÊN MIỀN 
+CÁC ĐƠN VỊ THAM GIA HỆ THỐNG THÔNG TIN DIỆN
+RỘNG TỈNH BÌNH THUẬN
+(Ban hành kèm theo Quyết định số: /2005/QÐ-UBBT ngày /03/2005 của UBND tỉnh
+Bình Thuận)
+<jsontable name="bang_3"> </jsontable>
+ 
+QUY ĐỊNH 
+PHÂN BỐ IP TRONG HỆ THỐNG THÔNG TIN
+(Ban hành kèm theo Quyết định số: /2005/QÐ-UBBT ngày /03/2005 của UBND tỉnh
+Bình Thuận)
+1. Địa chỉ IP cho gateway: 10.208.x.1
+2. Địa chỉ IP cho các thiết bị mạng:
+Từ 10.208.x.2 đến 10.208.x.15
+3. Địa chỉ IP cho các thiết bị máy
+trạm: 
+Từ 10.208.x.16 đến 10.208.x.254
+4. Không sử dụng 2 địa chỉ:
+10.208.x.0 và 10.208.x.255
+DANH SÁCH 
+QUY HOẠCH IP CÁC ĐƠN VỊ THAM GIA HỆ THỐNG
+THÔNG TIN DIỆN RỘNG TỈNH BÌNH THUẬN
+
+<jsontable name="bang_4"> </jsontable>
+
+ 
+QUY
+ĐỊNH 
+VỀ TÊN MIỀN VÀ ĐỊA CHỈ IP CỦA UBND TỈNH BÌNH
+THUẬN
+(Ban hành kèm theo Quyết định số: /2005/QÐ-UBBT ngày /03/2005 của UBND tỉnh
+Bình Thuận)
+I. NHỮNG QUY ĐỊNH
+CHUNG
+Ðiều 1: Phạm
+vi và đối tượng áp dụng
+Bản Quy định này áp dụng cho việc
+quản lý miền và phân bổ địa chỉ IP cho các máy tính trong mạng tin học diện rộng
+tỉnh Bình Thuận để sử dụng, khai thác dịch vụ Internet, khai thác thông tin
+trong mạng CPNET.
+Ðiều 2: Các
+thuật ngữ
+Các thuật ngữ sử dụng trong bản
+Quy định này được hiểu như sau:
+Ðịa chỉ Internet là tập hợp các
+nhóm số thập phân cách nhau bằng dấu "." để phân biệt các máy tính kết
+nối vào mạng Internet và mạng CPNET, dưới đây gọi tắt là địa chỉ IP.
+Tên miền Internet là tập hợp các
+nhóm chữ, ký tự cách nhau bằng dấu "." để phân biệt các máy chủ của tỉnh
+Bình Thuận kết nối Internet, dưới đây gọi tắt là tên miền. 
+Ðiều 3: Cơ
+quan quản lý tên miền và địa chỉ IP tỉnh Bình Thuận
+Trung tâm tin học tỉnh Bình Thuận
+là đầu mối quản lý mọi hoạt động liên quan đến tên miền và địa chỉ IP trong hoạt
+động của mạng tin học tỉnh Bình Thuận và hướng dẫn các đơn vị, cá nhân sử dụng
+tên miền và địa chỉ IP.
+II. QUY ĐỊNH VỀ QUẢN
+LÝ, ĐĂNG KÝ TÊN MIỀN
+Ðiều 4: Quy định
+về tên miền và địa chỉ IP của tỉnh Bình Thuận 
+Tên miền của tỉnh Bình Thuận là : 
+ BINHTHUAN.GOV.VN
+Qui định tên miền và địa chỉ của
+các đơn vị thuộc UBND tỉnh Bình Thuận (trong danh sách kèm theo quyết định).
+Ðiều 5: Trung
+tâm tin học tỉnh Bình Thuận có trách nhiệm :
+1. Đăng ký và duy trì tên miền của
+tỉnh Bình Thuận với Bộ Bưu chính Viễn thông.
+2. Quản lý và sử dụng Tên miền của
+tỉnh Bình Thuận theo các quy định hiện hành.
+3. Thông báo cho các đơn vị biết
+tên miền của tỉnh Bình Thuận. 
+4. Căn cứ kế hoạch hàng năm lập dự
+toán kinh phí cho việc quản lý, đăng ký và duy trì tên miền của tỉnh Bình Thuận
+để trình UBND tỉnh Bình Thuận phê duyệt.
+III. QUY ĐỊNH VỀ
+QUẢN LÝ, PHÂN BỔ ĐỊA CHỈ IP
+Ðiều 6 : Quy định
+về địa chỉ IP của tỉnh Bình Thuận
+Địa chỉ IP của tỉnh Bình Thuận sử
+dụng theo quy định của Mạng tin học diện rộng của Chính phủ: 10.208.XX.XX 
+Ðiều 7 : Quản
+lý địa chỉ IP
+Trung tâm tin học tỉnh Bình Thuận
+có trách nhiệm thống nhất địa chỉ IP của tỉnh Bình Thuận theo quy định chung của
+mạng CPNET và thực hiện cấp phát, thu hồi, chuyển địa chỉ IP cho các máy tính
+trong mạng tin học tỉnh Bình Thuận. 
+Ðiều 8 : Cấp địa
+chỉ IP
+Các máy tính của các đơn vị thuộc
+tỉnh Bình Thuận được cấp một địa chỉ IP để kết nối vào mạng tin học cơ quan tỉnh
+Bình Thuận.
+Trung tâm tin học tỉnh Bình Thuận
+có trách nhiệm khai báo và cài đặt địa chỉ IP hoặc bộ địa chỉ IP cho các đơn vị
+sử dụng. 
+Điều 9 : Các đơn vị khác không thuộc khối quản lý hành
+chính của tỉnh muốn tham gia mạng tin học diện rộng của tỉnh phải có công văn
+xin phép và được cấp phát một số địa chỉ riêng
+IV. CÁC ĐIỀU CẤM
+VÀ XỬ LÝ VI PHẠM
+Ðiều 10 : Cấm
+thay đổi tên miền và địa chỉ IP 
+Nghiêm cấm việc tự ý thay đổi tên
+miền và địa chỉ IP dưới bất kỳ hình thức nào. Khi không có nhu cầu sử dụng tên
+miền và địa chỉ IP phải thông báo cho Trung tâm tin học tỉnh Bình Thuận và hủy
+bỏ. 
+Ðiều 11: Xử
+lý vi phạm 
+Mọi vi phạm sẽ bị bị xử lý theo
+quy định của pháp luật. 
+V. ĐIỀU KHOẢN THI
+HÀNH
+Điều 12: Bản
+Quy định này có hiệu lực kể từ ngày ký ban hành.
+Điều 13: Trung tâm tin học, Văn phòng UBND tỉnh Bình Thuận
+và thủ trưởng các đơn vị tham gia vào Hệ thống thư tín điện tử có trách nhiệm tổ
+chức thực hiện trong đơn vị mình các quy định trên. Đơn vị, cá nhân nào vi phạm
+quy định này phải chịu trách nhiệm kỷ luật theo quy định của pháp luật hiện
+hành.
+Điều 14: Các cơ quan, đơn vị khác, các doanh nghiệp
+không tham gia mạng tin học diện rộng của tỉnh không thuộc phạm vi áp dụng của
+quyết định này.
+Điều 15: Trong quá trình thực hiện, nếu có những vấn đề
+vướng mắc cần sửa đổi, bổ sung, đề nghị các đơn vị gửi phản ánh về Văn phòng
+UBND tỉnh để tổng hợp trình UBND tỉnh Bình Thuận xem xét, quyết định./.
+ 
+QUY ĐỊNH
+VỀ VIỆC SỬ DỤNG THƯ TÍN ĐIỆN TỬ CỦA TỈNH BÌNH
+THUẬN
+(Ban hành kèm theo Quyết định số: /2005/QÐ-UB ngày /03/2005 của UBND tỉnh
+Bình Thuận)
+CHƯƠNG I
+QUY ĐỊNH CHUNG
+Điều 1: Hệ
+thống thư tín điện tử của UBND tỉnh Bình Thuận là thành phần của hệ thống thông
+tin điện tử của tỉnh Bình Thuận.
+Hệ thống thư điện tử là một thành
+phần cơ bản của Trung tâm Tích hợp dữ liệu được xây dựng trong chương trình Tin
+học hoá quản lý hành chính Nhà nước giai đoạn 2001-2005 (Đề án 112) nhằm phục vụ
+cán bộ, công chức, viên chức thuộc cơ quan tỉnh Bình Thuận sử dụng gửi, nhận
+thông tin dưới dạng thư tín qua mạng tin học diện rộng, phục vụ công tác chuyên
+môn, nghiệp vụ theo chức năng, nhiệm vụ được phân công.
+Điều 2: Văn phòng UBND tỉnh chịu trách nhiệm quản lý,
+khai thác sử dụng hệ thống thư điện tử của tỉnh. Chánh Văn phòng UBND tỉnh thực
+hiện nhiệm vụ quản lý hệ thống thư điện tử của tỉnh.
+Điều 3: Trung tâm Tin học trực thuộc Văn phòng UBND tỉnh
+chịu trách nhiệm về quản lý kỹ thuật hệ thống thư tín điện tử và các dịch vụ cơ
+bản của hệ thống thông tin điện tử của tỉnh Bình Thuận, hướng dẫn các đơn vị,
+cá nhân sử dụng đúng quy trình khai thác và mục đích sử dụng Hệ thống thư tín
+điện tử.
+Điều 4: Quy định này áp dụng cho tất cả các đơn vị và
+cán bộ, công chức của tỉnh Bình Thuận khi sử dụng và khai thác hệ thống thư tín
+điện tử của tỉnh.
+CHƯƠNG II
+TỔ CHỨC HỆ THỐNG THƯ ĐIỆN TỬ TRONG TỈNH
+BÌNH THUẬN
+Điều 5: Hệ
+thống thư điện tử được thiết lập và vận hành trên hạ tầng kỹ thuật của tỉnh gồm
+trung tâm Tích hợp dữ liệu, mạng LAN thành phần ở các Sở, Ban, Ngành, UBND các
+Huyện Thành phố.
+Hệ thống thư điện tử được đặt tên
+duy nhất trong tỉnh có dạng:
+tên_sd@binhthuan.gov.vn
+Hộp thư dành cho cá nhân: dành cho
+các cán bộ, công chức của tỉnh.
+Hộp thư dành cho đơn vị hành chính
+của Tỉnh (Sở, Ban, Ngành, UBND các Huyện, Thành phố). Hộp thư dành cho đơn vị
+(còn gọi là hộp thư đơn vị) được qui định đánh tên theo hướng dẫn tại công văn
+số 309/CV-BĐH112 ngày 13/9/2004 của Ban Điều hành Đề án 112 Chính phủ về qui định
+địa chỉ IP và tên miền của mạng tin học Chính phủ.
+Mọi thông tin cá nhân, tổ chức khi
+đăng ký sử dụng hộp thư điện tử của tỉnh được lưu trữ trong một cơ sở dữ liệu đặt
+tại Trung tâm tích hợp dữ liệu của tỉnh - gọi là danh bạ điện tử của tỉnh.
+CHƯƠNG III
+QUY ĐỊNH QUẢN LÝ VÀ SỬ DỤNG THƯ ĐIỆN TỬ
+Điều 6:
+Trách nhiệm của các đơn vị tham gia quản lý thư điện tử của tỉnh Bình Thuận
+Văn phòng UBND tỉnh:
+Chánh Văn phòng UBND tỉnh có quyền
+quản lý danh bạ điện tử của tỉnh, cho phép đăng nhập, sửa đổi, loại bỏ các hộp
+thư của tỉnh.
+Trung tâm tin học tỉnh Bình Thuận
+có trách nhiệm giúp Chánh Văn phòng UBND tỉnh thực hiện cập nhật thông tin vào
+hệ thống thư điện tử của tỉnh theo quyết định của Chánh Văn phòng.
+Sở Nội vụ cung cấp thông tin cập
+nhật về thay đổi thông tin của mỗi cán bộ công chức cho Văn phòng UBND tỉnh để cập
+nhật kịp thời vào danh bạ điện tử của tỉnh.
+Các đơn vị hành chính trong tỉnh
+phải báo cáo các thông tin thay đổi về cá nhân, tổ chức cho Văn phòng UBND tỉnh.
+Điều 7:
+Trung tâm Tin học tỉnh Bình Thuận có nhiệm vụ:
+1. Quản trị hệ thống danh bạ điện
+tử cơ quan tỉnh Bình Thuận, thông tin về danh bạ thư điện tử trong tỉnh.
+2. Cấp cho từng cán bộ, công chức
+viên chức cơ quan tỉnh Bình Thuận địa chỉ thư tín điện tử và mật khẩu sử dụng,
+khai thác thư điện tử khi được Chánh Văn phòng UBND tỉnh yêu cầu.
+3.Quản trị Hệ thống thư tín điện tử
+của tỉnh Bình Thuận, bảo đảm cho Hệ thống thư tín điện tử của tỉnh Bình Thuận
+hoạt động thông suốt, liên tục.
+4. Bảo đảm an toàn, bảo mật thông
+tin đối với Hệ thống thư tín điện tử của tỉnh Bình Thuận theo chế độ mật, quản
+lý quyền truy cập của các đơn vị, của mỗi cán bộ, công chức, viên chức cơ quan
+tỉnh Bình Thuận.
+5. Xóa bỏ thư rác và các thư điện
+tử có nội dung không phù hợp với mục đích phục vụ công tác nghiệp vụ chuyên
+môn.
+6. Cài đặt hệ thống phòng chống
+Virus tin học đối với Hệ thống thư tín điện tử của tỉnh Bình Thuận.
+7. Tạo lập chế độ lưu trữ thông
+tin.
+8. Xây dựng và thực hiện kế hoạch
+bồi dưỡng, tập huấn cho cán bộ, công chức viên chức cơ quan tỉnh Bình Thuận
+khai thác sử dụng Hệ thống thư tín điện tử của tỉnh Bình Thuận.
+9. Căn cứ kế hoạch hàng năm lập dự
+toán kinh phí cho việc quản lý, xây dựng và phát triển Hệ thống thư tín điện tử
+của tỉnh Bình Thuận để trình UBND tỉnh Bình Thuận phê duyệt.
+Điều 8: Cung
+cấp và quản lý thư điện tử
+Việc cung cấp và quản lý thư điện
+tử được áp dụng cho đối tượng mới được tuyển vào làm việc trong tỉnh, thuyên
+chuyển công tác hoặc thôi không làm việc trong tỉnh Bình Thuận.
+Đối với trường hợp công chức mới
+vào làm việc trong tỉnh Bình Thuận.
+Sau khi có Quyết định tuyển dụng
+hoặc tiếp nhận cán bộ mới, đơn vị phải có thông báo cho Văn phòng UBND tỉnh để
+tạo lập một hộp thư điện tử cho cán bộ đó.
+Đối với trường hợp công chức thay
+đổi vị trí công tác.
+Trung tâm tin học tỉnh Bình Thuận
+căn cứ vào thông báo của đơn vị để cập nhật thông tin vào danh bạ điện tử của tỉnh
+để bảo đảm tính thống nhất quản lý người sử dụng trong hệ thống thông tin của tỉnh
+Bình Thuận.
+Đối với trường hợp công chức
+thuyên chuyển công tác ra khỏi tỉnh hoặc về hưu.
+Trung tâm tin học tỉnh Bình Thuận
+căn cứ vào thông báo của đơn vị để cập nhật thông tin vào danh bạ điện tử của tỉnh
+và loại bỏ hộp thư của cán bộ này ra khỏi hệ thống thông tin điện tử của tỉnh.
+Điều 9:
+Trách nhiệm của người sử dụng hộp thư cá nhân
+Các cán bộ, công chức viên chức
+thuộc cơ quan tỉnh Bình Thuận được cấp hộp thư điện tử cá nhân có trách nhiệm :
+1. Bảo vệ mật khẩu sử dụng thư điện
+tử.
+2. Quản lý và lưu trữ các thư điện
+tử của cá nhân.
+3. Chịu trách nhiệm về nội dung
+thông tin của mình gửi lên mạng.
+4. Không truy nhập vào hộp thư của
+người khác và không để người khác sử dụng địa chỉ, hộp thư điện tử của mình.
+5. Không được cung cấp mật khẩu,
+hoặc để lộ mật khẩu vào Hệ thống thư điện tử cho người khác. Trường hợp mật khẩu
+bị lộ phải báo cáo cho Trung tâm tin học tỉnh Bình Thuận để được thay đổi mật
+khẩu.
+6. Không phát tán thư rác hoặc các
+thư điện tử không đúng mục đích của Hệ thống thư tín điện tử cơ quan tỉnh Bình
+Thuận thông qua địa chỉ sử dụng của mình.
+7. Khi phát hiện những thư điện tử
+không đúng mục đích, thư điện tử có Virus, thư rác phải xóa bỏ hoặc báo cho
+Trung tâm tin học tỉnh Bình Thuận để xóa bỏ.
+8. Khi gặp sự cố về hệ thống phải
+báo cho Trung tâm tin học tỉnh Bình Thuận để khôi phục, sửa chữa.
+Điều 10:
+Trách nhiệm của người sử dụng hộp thư cơ quan
+Hộp thư cơ quan là loại hộp thư đại
+diện đặc biệt của đơn vị hành chính, dành để trao đổi công tác của đơn vị.
+Hộp thư cơ quan do thủ trưởng đơn
+vị quản lý. Thủ trưởng đơn vị có thể ủy quyền cho một số người trong đơn vị sử
+dụng.
+Khi thay đổi thủ trưởng đơn vị thì
+phải bàn giao hộp thư, mật khẩu và toàn bộ nội dung dữ liệu của hộp thư đơn vị
+cho thủ trưởng đơn vị mới.
+Khi nhận được thư điện tử gửi vào
+hộp thư cơ quan thì Thủ trưởng đơn vị (hoặc người được Thủ trưởng ủy quyền) phải
+có trách nhiệm xử lý và thực hiện.
+Thủ trưởng cơ quan ban hành qui chế
+sử dụng và chấp hành thông tin được truyền qua hộp thư cơ quan và phải coi đó
+như phương tiện công bố mệnh lệnh hành chính của thủ trưởng đơn vị.
+Điều 11:
+Các đơn vị hành chính cấp Sở, Huyện không tự tổ chức hệ thống thư điện tử
+riêng.
+Không sử dụng các hộp thư cá nhân
+dạng khác (như yahoo, hotmail, gmail….) để trao đổi công việc trên mạng của tỉnh
+Bình Thuận.
+Không tự tổ chức mạng riêng với địa
+chỉ IP riêng và tên miền (domain) riêng.
+CHƯƠNG IV
+TỔ CHỨC THỰC HIỆN
+Điều 12: Bản
+Quy định này có hiệu lực kể từ ngày ký ban hành.
+Điều 13: Trung tâm tin học, Văn phòng UBND tỉnh Bình
+Thuận và thủ trưởng các đơn vị tham gia vào Hệ thống thư tín điện tử có trách
+nhiệm tổ chức triển khai thực hiện trong đơn vị mình các quy định trên. 
+Đơn vị, cá nhân nào vi phạm quy định
+này phải chịu trách nhiệm theo quy định của pháp luật hiện hành.
+Điều 14: Trong quá trình thực hiện, nếu có những vấn đề
+vướng mắc cần sửa đổi, bổ sung, đề nghị các đơn vị gửi phản ánh về Văn phòng
+UBND tỉnh để tổng hợp trình UBND tỉnh xem xét, quyết định./.

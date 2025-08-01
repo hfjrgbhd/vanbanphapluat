@@ -1,0 +1,468 @@
+Index: 190154
+Tiêu đề: Quyết định 198/QĐ-BYT năm 2021 quy định về danh mục chuẩn định dạng dữ liệu kết nối liên thông y tế cơ sở với Nền tảng quản lý thông tin y tế cơ sở V20 do Bộ Y tế ban hành
+Loại văn bản: Quyết định
+Số hiệu: 198/QĐ-BYT
+Ngày ban hành: 13/01/2021
+Ngày hiệu lực: Đã biết
+Người ký: Trần Văn Thuấn
+Nơi ban hành: Bộ Y tế
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+VỀ VIỆC QUY ĐỊNH DANH MỤC CHUẨN ĐỊNH DẠNG DỮ LIỆU KẾT NỐI
+LIÊN THÔNG Y TẾ CƠ SỞ VỚI NỀN TẢNG QUẢN LÝ THÔNG TIN Y TẾ CƠ SỞ V20
+BỘ TRƯỞNG BỘ Y TẾ
+Căn cứ Nghị quyết số
+20-NQ/TW ngày 25/10/2017 tại Hội nghị lần thứ sáu Ban chấp hành Trung ương khóa
+XII về tăng cường công tác bảo vệ, chăm sóc, nâng cao sức khỏe nhân dân trong
+tình hình mới;
+Căn cứ Nghị định số
+75/2017/NĐ-CP  ngày 20/6/2017 của Chính phủ quy định về chức năng, nhiệm vụ, quyền
+hạn và cơ cấu tổ chức của Bộ Y tế;
+Căn cứ Quyết định
+4888/QĐ-BYT  ngày 18/10/2019 của Bộ trưởng Bộ Y tế phê duyệt đề án ứng dụng và
+phát triển công nghệ thông tin y tế thông minh giai đoạn 2019-2025;
+Căn cứ Quyết định
+3532/QĐ-BYT  ngày 12/8/2020 của Bộ trưởng Bộ Y tế quy định về xây dựng và triển
+khai hệ thống thông tin quản lý Trạm Y tế xã, phường, thị trấn;
+Theo đề nghị của Cục trưởng
+Cục Công nghệ thông tin,
+QUYẾT ĐỊNH:
+Điều 1.
+Ban hành kèm theo Quyết định này quy định danh mục
+chuẩn định dạng dữ liệu kết nối liên thông y tế cơ sở với Nền tảng quản lý
+thông tin y tế cơ sở V20, gồm:
+1. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Dân số;
+2. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Khám chữa bệnh;
+3. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Tiêm chủng;
+4. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Bệnh không lây nhiễm;
+5. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Nhân lực y tế;
+6. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Bệnh truyền nhiễm;
+7. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Thuốc, vật tư thiết yếu;
+8. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Tai nạn thương tích, tử vong;
+9. Các bảng mô tả dữ liệu kết nối,
+chia sẻ dữ liệu Vệ sinh môi trường;
+10. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu An toàn thực phẩm;
+11. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu HIV/AIDS;
+12. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu Sổ theo dõi sức khoẻ Bà mẹ và trẻ em;
+13. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu Quản lý uống Vitamin A;
+14. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu Quản lý tài sản trang thiết bị;
+15. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu Quản lý truyền thông giáo dục sức khỏe;
+16. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu Quản lý tài chính kế toán;
+17. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu Quản lý phòng chống suy dinh dưỡng;
+18. Các bảng mô tả dữ liệu kết
+nối, chia sẻ dữ liệu chăm sóc sức khỏe sinh sản.
+Điều 2.
+Tổ chức thực hiện:
+1. Nền tảng quản lý thông tin y
+tế cơ sở V20 thu thập dữ liệu từ các đơn vị y tế cơ sở theo chuẩn định dạng dữ
+liệu tại Quy định này.
+2. Các đơn vị thuộc, trực thuộc
+Bộ Y tế triển khai phần mềm chuyên ngành để thu thập các dữ liệu của Trạm Y tế
+xã, phường, thị trấn theo yêu cầu quản lý phải thực hiện kết nối, chia sẻ thông
+qua Nền tảng quản lý thông tin y tế cơ sở V20 theo chuẩn định dạng dữ liệu tại
+Quy định này.
+3. Các đơn vị khác khi có nhu cầu
+thu thập, khai thác dữ liệu của Trạm Y tế xã, phường, thị trấn phải thực hiện kết
+nối và khai thác thông qua Nền tảng quản lý thông tin y tế cơ sở V20 theo chuẩn
+định dạng dữ liệu tại Quy định này.
+Điều 3.
+Quyết định này có hiệu lực thi hành kể từ ngày ký,
+ban hành.
+Điều 4.
+Các Ông/Bà: Chánh Văn phòng Bộ, Cục trưởng Cục Công
+nghệ thông tin, Thủ trưởng các đơn vị thuộc, trực thuộc Bộ Y tế, Giám đốc Sở Y
+tế các tỉnh, thành phố trực thuộc Trung ương và Thủ trưởng các đơn vị có liên
+quan chịu trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+DANH MỤC CHUẨN ĐỊNH DẠNG DỮ LIỆU KẾT NỐI LIÊN THÔNG Y TẾ CƠ
+SỞ VỚI NỀN TẢNG QUẢN LÝ THÔNG TIN Y TẾ CƠ SỞ V20
+(Ban hành kèm theo Quyết định số 198/QĐ-BYT ngày 13 tháng 01 năm 2021 của Bộ
+trưởng Bộ Y tế)
+DANH
+MỤC TỪ VIẾT TẮT
+<jsontable name="bang_2"> </jsontable>
+Nhóm 1. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Dân
+số
+Bảng 1. Bảng lưu thông tin Cộng
+tác viên
+<jsontable name="bang_3"> </jsontable>
+Bảng 2. Bảng lưu thông tin Địa
+chỉ
+<jsontable name="bang_4"> </jsontable>
+Bảng 3. Bảng lưu thông tin Hộ
+gia đình
+<jsontable name="bang_5"> </jsontable>
+Bảng 4. Bảng lưu thông tin Cá
+nhân
+<jsontable name="bang_6"> </jsontable>
+Bảng 5. Bảng lưu thông tin biến
+động
+<jsontable name="bang_7"> </jsontable>
+Bảng 6. Bảng lưu thông tin Sức
+khỏe sinh sản
+<jsontable name="bang_8"> </jsontable>
+Bảng 7. Bảng lưu thông tin Kế
+hoạch hóa gia đình
+<jsontable name="bang_9"> </jsontable>
+Bảng 8. Bảng lưu thông tin Quản
+lý giấy chứng sinh
+<jsontable name="bang_10"> </jsontable>
+Bảng 9. Bảng lưu thông tin Quản
+lý giấy chứng tử
+<jsontable name="bang_11"> </jsontable>
+Bảng 10. Bảng thông tin người
+chăm sóc
+<jsontable name="bang_12"> </jsontable>
+Nhóm 2.
+Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Khám chữa bệnh
+Bảng 1. Bảng Tổng hợp khám bệnh,
+chữa bệnh
+<jsontable name="bang_13"> </jsontable>
+Bảng 2. Bảng Chi tiết thuốc
+thanh toán
+<jsontable name="bang_14"> </jsontable>
+Bảng 3. Bảng Chi tiết dịch vụ kỹ
+thuật và vật tư y tế
+<jsontable name="bang_15"> </jsontable>
+Bảng 4. Bảng Chỉ số kết quả cận
+lâm sàng
+<jsontable name="bang_16"> </jsontable>
+Bảng 5. Bảng Theo dõi diễn biến
+lâm sàng
+<jsontable name="bang_17"> </jsontable>
+Nhóm 3.
+Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Tiêm chủng
+Bảng 1. Bảng Cơ sở tiêm chủng
+<jsontable name="bang_18"> </jsontable>
+Bảng 2. Bảng Danh sách Vacxin
+<jsontable name="bang_19"> </jsontable>
+Bảng 3. Bảng báo cáo Kết quả
+tiêm chủng mẫu 01
+<jsontable name="bang_20"> </jsontable>
+Bảng 4. Bảng Báo cáo Kết quả
+tiêm chủng theo mẫu 02
+<jsontable name="bang_21"> </jsontable>
+Bảng 5. Bảng Báo cáo Kết quả
+tiêm chủng 03
+<jsontable name="bang_22"> </jsontable>
+Bảng 6. Bảng Báo cáo Phản ứng
+thông thường sau tiêm
+<jsontable name="bang_23"> </jsontable>
+Bảng 7. Bảng Báo cáo tai biến nặng
+sau tiêm
+<jsontable name="bang_24"> </jsontable>
+Nhóm 4. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Bệnh
+không lây nhiễm
+Bảng 1. Bảng Thông tin chi tiết
+đối tượng mắc bệnh không lây nhiễm
+
+<jsontable name="bang_25"> </jsontable>
+
+Bảng 2. Bảng Quản lý thông tin
+bệnh án
+<jsontable name="bang_26"> </jsontable>
+Bảng 3. Bảng Thông tin chi tiết
+lần khám chữa bệnh điều trị bệnh không lây nhiễm
+<jsontable name="bang_27"> </jsontable>
+Bảng 4. Bảng Thông tin chi tiết
+nơi khám bệnh
+<jsontable name="bang_28"> </jsontable>
+Bảng 5. Bảng Thông tin đơn thuốc
+<jsontable name="bang_29"> </jsontable>
+Bảng 6. Bảng Thông tin phiếu chỉ
+định cận lâm sàng
+
+<jsontable name="bang_30"> </jsontable>
+
+Bảng 7. Bảng Thông tin chi tiết
+phiếu chỉ định cận lâm sàng
+<jsontable name="bang_31"> </jsontable>
+Nhóm 5. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Nhân lực
+Bảng 1. Bảng lưu Thông tin cán
+bộ
+<jsontable name="bang_32"> </jsontable>
+Bảng 2. Bảng lưu Chứng chỉ hành
+nghề
+<jsontable name="bang_33"> </jsontable>
+Bảng 3. Bảng lưu Đơn vị công
+tác
+<jsontable name="bang_34"> </jsontable>
+Nhóm 6. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Bệnh
+truyền nhiễm
+Bảng 1. Bảng Đối tượng mắc bệnh
+<jsontable name="bang_35"> </jsontable>
+Bảng 2. Bảng Quản lý thông tin
+bệnh án của đối tượng mắc bệnh truyền nhiễm
+<jsontable name="bang_36"> </jsontable>
+Bảng 3. Bảng Quản lý thông tin
+lần khám
+<jsontable name="bang_37"> </jsontable>
+Bảng 4. Bảng Thông tin đơn thuốc
+<jsontable name="bang_38"> </jsontable>
+Bảng 5. Bảng Thông tin chi tiết
+cơ sở điều trị
+<jsontable name="bang_39"> </jsontable>
+Bảng 6. Bảng Thông tin phiếu cận
+lâm sàng
+<jsontable name="bang_40"> </jsontable>
+Bảng 7. Bảng Thông tin chi tiết
+phiếu cận lâm sàng
+<jsontable name="bang_41"> </jsontable>
+Nhóm 7. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Thuốc,
+vật tư thiết yếu
+Bảng 1. Bảng Quản lý danh mục
+kho dược - vật tư
+<jsontable name="bang_42"> </jsontable>
+Bảng 2. Bảng Quản lý danh mục
+thuốc - vật tư
+<jsontable name="bang_43"> </jsontable>
+Bảng 3. Bảng Phiếu dự trù
+<jsontable name="bang_44"> </jsontable>
+Bảng 4. Bảng Thuốc vật tư trong
+phiếu dự trù
+<jsontable name="bang_45"> </jsontable>
+Bảng 5. Bảng Phiếu xuất duyệt dự
+trù
+<jsontable name="bang_46"> </jsontable>
+Bảng 6. Bảng Thuốc vật tư trong
+phiếu xuất duyệt dự trù
+<jsontable name="bang_47"> </jsontable>
+Bảng 7. Bảng Phiếu nhận thuốc
+<jsontable name="bang_48"> </jsontable>
+Bảng 8. Bảng Thuốc vật tư trong
+phiếu nhận thuốc
+<jsontable name="bang_49"> </jsontable>
+Bảng 9. Bảng Phiếu hoàn trả
+<jsontable name="bang_50"> </jsontable>
+Bảng 10. Bảng Thuốc vật tư
+trong phiếu hoàn trả
+<jsontable name="bang_51"> </jsontable>
+Bảng 11. Bảng Biên bản kiểm kê
+<jsontable name="bang_52"> </jsontable>
+Bảng 12. Nhân sự kiểm kê
+<jsontable name="bang_53"> </jsontable>
+Bảng 13. Thuốc vật tư trong
+biên bản kiểm kê
+<jsontable name="bang_54"> </jsontable>
+Bảng 14. Phiếu xuất huỷ thuốc -
+vật tư
+<jsontable name="bang_55"> </jsontable>
+Bảng 15. Thuốc trong phiếu xuất
+huỷ
+<jsontable name="bang_56"> </jsontable>
+Bảng 16. Bảng đơn thuốc
+<jsontable name="bang_57"> </jsontable>
+Bảng 17. Bảng phiếu nhập
+<jsontable name="bang_58"> </jsontable>
+Bảng 18. Bảng phiếu nhập chi tiết
+<jsontable name="bang_59"> </jsontable>
+Bảng 19. Bảng phiếu xuất
+<jsontable name="bang_60"> </jsontable>
+Bảng 20. Bảng phiếu xuất chi tiết
+<jsontable name="bang_61"> </jsontable>
+Nhóm 8. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Tai
+nạn thương tích, tử vong
+Bảng 1. Bảng thông tin người bị
+tai nạn thương tích
+<jsontable name="bang_62"> </jsontable>
+Nhóm 9. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Vệ
+sinh môi trường
+Bảng 1. Bảng Danh mục phân loại
+công trình (Nhà tiêu, nguồn nước...)
+<jsontable name="bang_63"> </jsontable>
+Bảng 2. Bảng Danh mục loại công
+trình (Nhà tiêu 2 ngăn, nhà tiêu thấm dội nước, giếng đào, giếng khoan...)
+<jsontable name="bang_64"> </jsontable>
+Bảng 3. Bảng Danh sách công
+trình vệ sinh
+<jsontable name="bang_65"> </jsontable>
+Bảng 4. Bảng Kiểm tra công
+trình vệ sinh
+<jsontable name="bang_66"> </jsontable>
+Nhóm 10. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+An toàn thực phẩm
+Bảng 1. Danh sách Cơ sở thực phẩm
+<jsontable name="bang_67"> </jsontable>
+ 
+Bảng 2. Thông tin giấy chứng nhận
+ATTP
+<jsontable name="bang_68"> </jsontable>
+Bảng 3. Danh sách Cơ sở vi phạm
+<jsontable name="bang_69"> </jsontable>
+Bảng 4. Danh sách Vụ ngộ độc thực
+phẩm
+<jsontable name="bang_70"> </jsontable>
+Bảng 5. Danh sách trường hợp Ngộ
+độc thực phẩm
+<jsontable name="bang_71"> </jsontable>
+Bảng 6. Danh sách nguồn lực an
+toàn thực phẩm
+<jsontable name="bang_72"> </jsontable>
+Bảng 7. Truyền thông an toàn thực
+phẩm
+<jsontable name="bang_73"> </jsontable>
+Bảng 8. Hoạt động truyền thông
+an toàn thực phẩm
+<jsontable name="bang_74"> </jsontable>
+Bảng 9. Kết quả thanh tra, kiểm
+tra
+<jsontable name="bang_75"> </jsontable>
+Bảng 10. Danh sách kiểm nghiệm
+thực phẩm
+<jsontable name="bang_76"> </jsontable>
+Bảng 11. Nguồn kinh phí
+<jsontable name="bang_77"> </jsontable>
+Nhóm 11. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+HIV/AIDS
+Bảng 1. Quản lý thông tin bệnh
+nhân HIV/AIDS
+<jsontable name="bang_78"> </jsontable>
+Bảng 2. Thông tin quản lý bệnh
+án của bệnh nhân HIV/AIDS
+<jsontable name="bang_79"> </jsontable>
+Bảng 3. Thông tin quản lý tiền
+sử bệnh gia đình
+<jsontable name="bang_80"> </jsontable>
+Bảng 4. Bảng đợt điều trị
+<jsontable name="bang_81"> </jsontable>
+Bảng 5. Bảng Xử trí
+<jsontable name="bang_82"> </jsontable>
+Bảng 6. Bảng Thuốc
+<jsontable name="bang_83"> </jsontable>
+Nhóm 12. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm Sổ
+Theo dõi sức khỏe Bà mẹ và trẻ em
+Bảng 1. Quản lý thông tin của
+Bà mẹ, trẻ em
+<jsontable name="bang_84"> </jsontable>
+Bảng 2. Quản lý quan hệ giữa trẻ
+và người giám hộ
+<jsontable name="bang_85"> </jsontable>
+Bảng 3. Quản lý thông tin tiêm
+chủng
+<jsontable name="bang_86"> </jsontable>
+Bảng 4. Quản lý thông tin lịch
+sử khám thai
+<jsontable name="bang_87"> </jsontable>
+Bảng 5. Quản lý tiền sử bệnh tật
+<jsontable name="bang_88"> </jsontable>
+Bảng 6. Quản lý kết quả khám chữa
+bệnh của mẹ và bé
+<jsontable name="bang_89"> </jsontable>
+Bảng 7. Theo dõi cân dưỡng của
+trẻ nặng, chiều cao, dinh
+<jsontable name="bang_90"> </jsontable>
+Bảng 8. Thông tin đơn thuốc
+<jsontable name="bang_91"> </jsontable>
+Bảng 9. Quản lý thông tin danh
+sách cơ cở y tế
+<jsontable name="bang_92"> </jsontable>
+Nhóm 13. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Quản lý uống Vitamin A
+Bảng 1. Danh sách Viatamin
+<jsontable name="bang_93"> </jsontable>
+Bảng 2. Danh mục địa điểm
+<jsontable name="bang_94"> </jsontable>
+Bảng 3. Bảng đối tượng
+<jsontable name="bang_95"> </jsontable>
+Bảng 4. Lịch sử uống Vitamin
+<jsontable name="bang_96"> </jsontable>
+Nhóm 14. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Quản lý tài sản trang thiết bị
+Bảng 1. Danh sách tài sản trang
+thiết bị
+<jsontable name="bang_97"> </jsontable>
+Bảng 2. Danh mục tài sản
+<jsontable name="bang_98"> </jsontable>
+Bảng 3. Danh mục phòng ban
+<jsontable name="bang_99"> </jsontable>
+Bảng 4. Phiếu dự trù tài sản
+trang thiết bị
+<jsontable name="bang_100"> </jsontable>
+Bảng 5. Tài sản trang thiết bị
+trong phiếu dự trù
+<jsontable name="bang_101"> </jsontable>
+Bảng 6. Phiếu xuất duyệt dự trù
+<jsontable name="bang_102"> </jsontable>
+Bảng 7. Tài sản trang thiết bị
+trong phiếu xuất duyệt dự trù
+<jsontable name="bang_103"> </jsontable>
+Bảng 8. Phiếu nhận tài sản
+trang thiết bị
+<jsontable name="bang_104"> </jsontable>
+Bảng 9. Tài sản trang thiết bị
+trong phiếu nhận
+<jsontable name="bang_105"> </jsontable>
+Bảng 10. Biên bản kiểm kê
+<jsontable name="bang_106"> </jsontable>
+Bảng 11. Nhân sự kiểm kê
+<jsontable name="bang_107"> </jsontable>
+Bảng 12. Tài sản trang thiết bị
+trong biên bản kiểm kê
+<jsontable name="bang_108"> </jsontable>
+Nhóm 15. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Quản lý truyền thông giáo dục sức khỏe
+Bảng 1. Quản lý truyền thông,
+giáo dục sức khỏe
+<jsontable name="bang_109"> </jsontable>
+Nhóm 16. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Quản lý tài chính kế toán
+Bảng 1. Danh mục khoản chi
+<jsontable name="bang_110"> </jsontable>
+Bảng 2. Phiếu dự toán
+<jsontable name="bang_111"> </jsontable>
+Bảng 3. Thông tin chi tiết phiếu
+dự toán
+<jsontable name="bang_112"> </jsontable>
+Bảng 4. Phiếu duyệt dự toán
+<jsontable name="bang_113"> </jsontable>
+Bảng 5. Thông tin chi tiết phiếu
+duyệt dự toán
+<jsontable name="bang_114"> </jsontable>
+Bảng 6. Phiếu thu
+<jsontable name="bang_115"> </jsontable>
+Bảng 7. Phiếu chi
+<jsontable name="bang_116"> </jsontable>
+Nhóm 17. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Quản lý phòng chống suy dinh dưỡng
+Bảng 1. Bảng đối tượng
+<jsontable name="bang_117"> </jsontable>
+Bảng 2. Thông tin cân đo
+<jsontable name="bang_118"> </jsontable>
+Bảng 3. Bảng địa điểm
+<jsontable name="bang_119"> </jsontable>
+Bảng 4. Thông tin người chăm
+sóc
+<jsontable name="bang_120"> </jsontable>
+Nhóm 18. Các bảng mô tả dữ liệu kết nối, chia sẻ phần mềm
+Quản lý chăm sóc sức khỏe sinh sản
+Bảng 1. Bảng đối tượng
+<jsontable name="bang_121"> </jsontable>
+Bảng 2. Thông tin khám thai
+<jsontable name="bang_122"> </jsontable>
+Bảng 3. Thông tin sinh đẻ
+<jsontable name="bang_123"> </jsontable>
+Bảng 4. Thông tin phá thai
+<jsontable name="bang_124"> </jsontable>

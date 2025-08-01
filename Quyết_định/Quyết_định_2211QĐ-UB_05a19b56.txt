@@ -1,0 +1,316 @@
+Index: 161933
+Tiêu đề: Quyết định 2211/QĐ-UBND năm 2021 phê duyệt Kiến trúc Chính quyền điện tử tỉnh Bình Dương, phiên bản 2.0
+Loại văn bản: Quyết định
+Số hiệu: 2211/QĐ-UBND
+Ngày ban hành: 23/09/2021
+Ngày hiệu lực: Đã biết
+Người ký: Mai Hùng Dũng
+Nơi ban hành: Tỉnh Bình Dương
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+PHÊ
+DUYỆT KIẾN TRÚC CHÍNH QUYỀN ĐIỆN TỬ TỈNH BÌNH DƯƠNG, PHIÊN BẢN 2.0
+ỦY BAN NHÂN DÂN TỈNH
+Căn cứ Luật Tổ chức chính quyền địa
+phương ngày 19/6/2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính
+phủ và Luật Tổ chức chính quyền địa phương ngày 22/12/2019;
+Căn cứ Luật Giao dịch điện tử ngày
+29/11/2005;
+Căn cứ Luật Công nghệ thông tin ngày
+29/6/2016;
+Căn cứ Nghị định số 64/2007/NĐ-CP  ngày
+10/4/2007 của Chính phủ về ứng dụng công nghệ thông tin trong hoạt động của cơ
+quan nhà nước;
+Căn cứ Nghị quyết số 17/NQ-CP  ngày
+07/3/2019 của Chính phủ về một số nhiệm vụ, giải pháp trọng tâm phát triển giai
+đoạn 2019 - 2020, định hướng đến 2025;
+Căn cứ Quyết định số 2323/QĐ-BTTTT 
+ngày 31/12/2019 của Bộ Thông tin và Truyền thông về việc ban hành Khung Kiến
+trúc Chính phủ điện tử Việt Nam phiên bản 2.0;
+Căn cứ Quyết định số 3004/QĐ-UBND  ngày
+25/10/2018 của UBND tỉnh phê duyệt Kiến trúc Chính quyền điện tử tỉnh Bình
+Dương, Phiên bản 1.0;
+Căn cứ Công văn số 39/THH-CSCNTT ngày
+13/01/2020 của Cục Tin học hóa về việc hướng dẫn mẫu Đề cương Kiến
+trúc Chính phủ điện tử/Kiến trúc Chính quyền điện tử, phiên bản 2.0;
+Căn cứ Công văn số 289/THH-CSCNTT ngày
+15/3/2021 của Cục Tin học hóa - Bộ Thông tin và Truyền thông về việc góp ý Dự thảo Kiến
+trúc phiên bản 2.0 tỉnh Bình Dương;
+Theo đề nghị của Giám đốc Sở Thông tin
+và Truyền thông tại Tờ trình số 49/TTr-STTTT ngày 04/06/2021,
+QUYẾT ĐỊNH:
+Điều 1. Phê duyệt Kiến trúc Chính quyền điện tử (CQĐT) tỉnh Bình
+Dương, phiên bản 2.0, với các nội dung chủ yếu như sau:
+1. Sơ đồ tổng thể Kiến trúc Chính quyền điện
+tử tỉnh Bình Dương
+
+Kiến trúc trên gồm các thành phần sau:
+(1) Người sử dụng là các tác
+nhân tham gia sử dụng dịch vụ CQĐT, bao gồm: người dân, doanh nghiệp; Lãnh đạo
+tỉnh, các
+CBCCVC của các sở/ban/ngành; các đơn vị hành chính của tỉnh và các tổ chức, cá
+nhân liên quan.
+(2) Kênh giao tiếp là các kênh
+triển khai dịch vụ qua hệ thống CQĐT. Các đối tượng trong lớp Người dùng và
+Hệ thống bên ngoài có thể tương tác, truy cập và sử dụng các dịch vụ do tỉnh
+cung cấp. Người dùng giao tiếp với hệ thống thông qua các kênh (các phương thức)
+mà hệ thống trao đổi thông tin với người sử dụng. Các kênh giao tiếp chính bao
+gồm:
+- Giao diện cổng (Cổng thông tin nội bộ;
+Cổng thông tin điện tử (Internet); Cổng dịch vụ công trực tuyến, Cổng thông tin
+quản lý và khai thác dữ liệu, Cổng thông tin hỗ trợ công dân, doanh nghiệp, Cổng
+thương mại điện tử,...);
+- Điện thoại/Fax, đường dây nóng, đa
+phương tiện kết nối người sử dụng
+với các hệ thống;
+- Hệ thống Thư điện tử (Email);
+- Các ứng dụng trên nền tảng di động;
+- Quầy thông tin (Kiosk);
+- Dịch vụ bưu chính;
+- Trực tiếp đến giao dịch tại Trung
+tâm hành chính công tỉnh hoặc các cơ quan nhà nước liên quan.
+(3) Dữ liệu và ứng dụng: Là các hệ thống
+ứng dụng, cơ sở dữ liệu của CQĐT mà tỉnh Bình Dương cần xây dựng/phát triển mới
+hoặc nâng cấp từ các hệ thống đã có (nếu đủ điều kiện), bảo đảm đáp ứng nhu cầu
+thực tế của tỉnh Bình Dương, giúp cung cấp các dịch vụ tốt hơn cho công dân,
+doanh nghiệp. Các ứng dụng của tỉnh Bình Dương cơ bản gồm:
+1) Các ứng dụng/CSDL chuyên ngành theo
+từng lĩnh vực cụ thể thuộc thẩm quyền/trách nhiệm quản lý nhà nước của các cơ
+quan hành chính trong bộ máy chính quyền;
+2) Các ứng dụng dùng chung cấp tỉnh để
+bảo đảm tính kết nối liên thông, đồng bộ, thống nhất, tránh đầu tư dàn trải
+lãng phí.
+Bên cạnh đó, tại các địa phương còn có
+các ứng dụng/phân hệ ứng dụng của các HTTT/CSDL cấp quốc gia hoặc các HTTT/CSDL
+khác do các bộ, ngành triển khai từ cấp Trung ương đến cơ quan hành chính các cấp
+trên địa bàn tỉnh.
+(4) Kỹ thuật - công
+nghệ
+Thành phần kỹ thuật - công nghệ bao gồm
+các thành phần kỹ thuật công nghệ thông tin (CNTT) như máy tính, thiết bị lưu
+trữ, hạ tầng
+truyền dẫn LAN (mạng cục bộ), WAN (mạng diện rộng), hạ tầng kỹ thuật dùng
+chung (trung tâm dữ liệu,...). Dựa trên hiện trạng, nhu cầu, giải pháp kỹ thuật
+đề xuất
+áp dụng các công nghệ, xu thế công nghệ tiên tiến hiện nay như Điện toán đám
+mây (Cloud
+Computing),
+Trí tuệ nhân tạo (AI), Dữ liệu lớn (Big Data), Internet kết nối vạn vật (IoT),...
+Về mặt hạ tầng mạng, các hệ thống CQĐT của tỉnh Bình
+Dương sử dụng Mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước, kết
+hợp các hạ tầng mạng khác để kết nối, truyền tải thông tin, dữ liệu trong các hệ
+thống CQĐT.
+(5) An toàn thông tin
+Việc bảo đảm an toàn thông tin phục vụ
+phát triển CQĐT phải được triển khai cụ thể, thống nhất, đồng bộ giữa các thành
+phần trong Sơ đồ khái quát CQĐT tỉnh Bình Dương. Hệ thống bảo đảm an toàn thông
+tin quy mô quốc gia bao gồm các hệ thống chính: Hệ thống hỗ trợ giám sát và
+phòng chống tấn công mạng vào các hệ thống CQĐT; Hệ thống tổng hợp, phân tích,
+chia sẻ và cảnh báo các mối đe dọa, nguy cơ về an toàn thông tin. Các hệ thống
+thành phần được kết nối, chia sẻ thông tin với hệ thống kỹ thuật của Trung tâm
+Giám sát an toàn không gian mạng quốc gia phục vụ hoạt động hỗ trợ giám sát,
+phòng chống tấn công mạng
+và điều phối ứng cứu sự cố an toàn thông tin.
+(6) Chỉ đạo, chính sách
+Bao gồm các công tác chỉ đạo, quản lý,
+tổ chức, hướng dẫn, đào tạo, môi trường pháp lý, truyền thông nhằm bảo đảm các
+điều kiện triển khai các hệ thống thông tin của CQĐT tỉnh Bình Dương.
+(7) Các hệ thống
+ngoài
+là các hệ thống bên trong và bên ngoài hệ thống chính trị Việt Nam như: Các cơ
+sở dữ liệu hoặc hệ thống thông tin cấp Quốc gia, các hệ thống thông tin của các
+bộ, ban, ngành (Tổng cục Thuế, Bộ Y tế, Bộ Lao động - Thương binh và Xã hội, Bộ
+Kế hoạch và Đầu tư...), các hệ thống thông tin của các địa phương, các hệ thống
+thông tin của các đối tác, đơn vị cung cấp sử dụng dịch vụ (như Cổng thanh toán
+Ngân hàng...). Các hệ thống bên ngoài này được tương tác trực tiếp với các hệ
+thống của tỉnh Bình Dương thông qua Nền tảng chia sẻ, tích hợp (LGSP) trừ các trường
+hợp bắt buộc phải thực hiện kết nối, chia sẻ, liên thông qua Nền tảng tích hợp,
+chia sẻ Quốc gia (NGSP).
+(Nội dung chi tiết Kiến trúc CQĐT tỉnh
+Bình Dương, phiên bản 2.0 kèm theo Tờ trình số 49/TTr-STTTT ngày 04/06/2021 của
+Sở Thông tin và Truyền thông).
+2. Tổ chức thực hiện
+2.1 Lộ trình ưu tiên triển khai các
+thành phần trong Kiến trúc CQĐT tỉnh Bình Dương
+Giai đoạn 2020 - 2022: Hoàn thiện các
+nền tảng phục vụ triển khai CQĐT tỉnh Bình Dương, từng bước ứng dụng CNTT để
+tăng cường cải cách hành chính và nâng cao mức độ hài lòng của công dân, doanh
+nghiệp đối với Chính quyền tỉnh Bình Dương.
+Giai đoạn 2023 - 2025: Phát triển hoàn
+thiện các hệ thống thông tin, cơ sở dữ liệu để phục vụ xử lý nghiệp vụ của các
+cơ quan nhà nước tỉnh Bình Dương trên mọi lĩnh vực trên cơ sở ứng dụng các sản
+phẩm, giải pháp công nghệ của CMCN 4.0, đồng thời, nâng cao hiệu quả, tính minh
+bạch trong việc cung cấp các dịch vụ phục vụ các tổ chức, công dân,
+doanh nghiệp.
+2.2 Trách nhiệm của các đơn vị
+a) UBND tỉnh Bình Dương
+UBND tỉnh Bình Dương thống nhất chỉ đạo
+tất cả các đơn vị của tỉnh triển khai thực hiện quy hoạch tổng thể CNTT và phê
+duyệt Kiến trúc CQĐT của tỉnh Bình Dương. Ngoài ra, UBND tỉnh có các trách nhiệm
+sau:
+- Xem xét, quyết định về cơ chế phối hợp
+giữa các Sở, Ban, ngành và các bên có liên quan để đảm bảo sự phối hợp nhịp
+nhàng, hiệu quả giữa các bên, tránh tình trạng chồng chéo hoặc không rõ ràng về
+chức năng nhiệm vụ của các đơn vị;
+- Quản lý tình hình triển khai xem xét
+và giải quyết các khó khăn, vướng mắc trong quá trình thực hiện Kiến trúc CQĐT
+tỉnh Bình Dương qua sự phối hợp với các Sở, Ban, ngành;
+- Chủ trì định kỳ hàng năm tổ chức rà
+soát, cập nhật Kiến trúc để đảm bảo Kiến trúc bám sát theo nhu cầu, điều kiện
+thực tế của tỉnh; tình hình triển khai các công việc, dự án cụ thể; các chỉ đạo,
+định hướng mới của Đảng, Nhà nước, Chính phủ cũng như các tiêu chuẩn, bài học
+kinh nghiệm thực tiễn trong nước và quốc tế. Các nội dung chính cần rà soát, cập nhật định
+kỳ hàng năm bao gồm: danh mục các dự án, mức độ ưu tiên của các dự án, lộ trình
+thực hiện dự án, kế hoạch triển khai cụ thể...
+- Chỉ đạo các Sở, Ban, ngành phối hợp
+với Sở Thông tin và Truyền thông hoàn thiện bộ tiêu chí đo lường, đánh giá hiệu
+quả triển khai Kiến trúc và các kết quả, hiệu quả đạt được trên thực tế (chu kỳ
+đánh giá theo hàng năm).
+b) Ban Chỉ đạo Chuyển đổi số và Ứng dụng
+công nghệ thông tin phục vụ xây dựng Thành phố thông minh
+Bình Dương
+- Thực hiện nhiệm vụ tham vấn, kiểm
+tra, đánh giá và kịp thời tư vấn cho UBND tỉnh trong việc xem xét, phê duyệt
+triển khai các dự án ứng dụng CNTT tuân thủ theo Kiến trúc CQĐT tỉnh Bình
+Dương, đặc biệt là các dự án dùng chung của tỉnh;
+- Thành lập Hội đồng kiến trúc tỉnh
+Bình Dương để hỗ trợ cho Ban Chỉ đạo trong hoạt động tham vấn, kiểm tra, đánh
+giá các đề xuất về kế hoạch, dự án ứng dụng CNTT phục vụ triển khai Kiến trúc
+CQĐT tỉnh Bình Dương.
+c) Sở Thông tin và Truyền thông tỉnh
+Bình Dương
+Chịu trách nhiệm chính trong việc tổ
+chức triển khai Kiến trúc CQĐT tỉnh Bình Dương với các trách nhiệm cụ thể sau:
+- Là cơ quan thường trực giúp việc cho
+UBND tỉnh trong việc theo dõi, giám sát quá trình triển khai Kiến trúc CQĐT; phối
+hợp với các Sở, Ban, ngành xây dựng kế hoạch triển khai chi tiết cho các dự án
+theo từng lĩnh vực;
+- Chủ trì đề xuất cơ chế, chính sách,
+giải pháp phát triển hạ tầng CNTT và Truyền thông phục vụ triển khai Kiến trúc
+CQĐT của tỉnh để trình Tỉnh ủy, UBND xem xét, quyết định;
+- Quản lý hạ tầng CNTT dùng chung của
+tỉnh và bảo đảm cơ sở hạ tầng CNTT để triển khai các thành phần của Kiến trúc
+CQĐT;
+- Chủ trì, xây dựng kế hoạch triển
+khai chi tiết các hoạt động CQĐT của tỉnh dựa trên Kiến trúc CQĐT tỉnh Bình
+Dương, phiên bản 2.0;
+- Chủ trì, xây dựng ban hành các văn bản
+pháp luật, các văn bản hướng dẫn về việc áp dụng các quy chuẩn, tiêu chuẩn kỹ
+thuật phục vụ cho Kiến trúc CQĐT;
+- Chủ trì xây dựng nền tảng chia sẻ,
+tích hợp CQĐT và triển khai tích hợp dịch vụ, ứng dụng đối với các hệ thống
+thông tin trong tỉnh, đảm bảo khả năng kết nối hệ thống, chia sẻ dữ liệu, dùng
+chung hạ tầng;
+- Chủ động nắm bắt các khó khăn, vướng
+mắc có khả năng ảnh hưởng đến chất lượng, lộ trình/kế hoạch triển khai Kiến
+trúc CQĐT và phối hợp với các Sở, Ban, ngành để tìm phương án giải quyết, báo
+cáo UBND tỉnh xem xét, quyết định đối với các vấn đề vượt quá thẩm quyền. Đồng
+thời, đề xuất các cơ chế chính sách cần thiết thúc đẩy kết quả, tiến độ, chất
+lượng triển khai Kiến trúc CQĐT;
+- Phối hợp với Sở Kế hoạch và Đầu tư,
+Sở Tài chính xây dựng dự toán kinh phí thực hiện các chương trình, dự án trình
+UBND tỉnh xem xét, phê duyệt;
+- Phối hợp với Sở Nội vụ, Sở Lao động
+- Thương binh và Xã hội, Sở Giáo dục và Đào tạo chỉ đạo triển khai trên địa bàn
+các nhiệm vụ đào tạo, phát triển nguồn nhân lực công nghệ, đào tạo kỹ năng sử dụng
+công nghệ cho cán bộ công chức, công dân phục vụ vận hành, khai thác các hệ thống của CQĐT;
+- Chủ trì, đầu mối phối hợp với Sở,
+Ban, ngành để tổ chức triển khai áp dụng Kiến trúc CQĐT của tỉnh trong việc tổ
+chức triển khai các dự án đầu tư ứng dụng CNTT cũng như các hoạt động CQĐT của
+tỉnh; tuyên truyền, phổ biến Kiến trúc CQĐT tỉnh Bình Dương;
+- Phối hợp, hỗ trợ, hướng dẫn các đơn
+vị trong tỉnh trong việc đảm bảo thiết kế kỹ thuật của các hệ thống thông tin của các đơn
+vị đáp ứng các yêu cầu của Kiến trúc CQĐT; kiểm tra và giám sát việc tuân thủ
+Kiến trúc CQĐT tỉnh Bình Dương;
+- Chủ trì theo dõi, giám sát tình hình
+thực hiện nội dung Kiến trúc CQĐT, tổng hợp báo cáo UBND tỉnh (định kỳ hoặc đột
+xuất theo yêu cầu) và tổ chức sơ kết hàng năm thực hiện Kiến trúc CQĐT của tỉnh
+để rút kinh
+nghiệm thực tiễn trong quá
+trình thực hiện;
+- Duy trì, cập nhật, nâng cấp Kiến
+trúc CQĐT khi có sự thay đổi về chính sách, các văn bản chỉ đạo, hướng dẫn về
+Kiến trúc CQĐT của Trung ương hoặc các phát sinh các yêu cầu mới về nghiệp vụ,
+các thay đổi về công nghệ...
+- Tăng cường mối quan hệ, tranh thủ sự
+giúp đỡ của các bộ, ngành Trung ương, đặc biệt về chuyên môn nghiệp vụ và sự hỗ
+trợ, tăng cường năng lực quản lý, ứng dụng và phát triển công nghệ thông tin của
+Bộ Thông tin và Truyền thông trong quá trình thực hiện Kiến trúc.
+d) Sở Kế hoạch và Đầu tư
+- Chủ trì, phối hợp với Sở Tài chính,
+Sở Thông tin và Truyền thông tham mưu UBND tỉnh về việc cân đối, bố trí nguồn vốn
+đầu tư phát triển trung hạn để thực hiện Kiến trúc CQĐT;
+- Phối hợp với Sở Thông tin và Truyền
+thông và các cơ quan liên quan nghiên cứu đề xuất cơ chế, chính sách thu hút đầu
+tư vào lĩnh vực CNTT trên địa bàn tỉnh Bình Dương;
+- Chủ trì, đề xuất các biện pháp thu
+hút, kêu gọi các nguồn vốn ngoài ngân sách như vốn vay ưu đãi từ các tổ chức
+tài trợ nước ngoài, vốn ODA cũng như đưa ra một số mô hình hợp tác công tư
+(PPP) để kêu gọi các tổ chức, doanh nghiệp cùng tham gia thực hiện các chương
+trình, dự án của Kiến trúc CQĐT.
+đ) Sở Tài chính
+Phối hợp với Sở Kế hoạch và Đầu tư, Sở
+Thông tin và Truyền thông tham mưu UBND tỉnh về việc quyết định cân đối, bố trí nguồn
+kinh phí để thực hiện các dự án trên địa bàn tỉnh đảm bảo tuân thủ Kiến trúc
+CQĐT của tỉnh được phê duyệt.
+e) Các Sở, Ban, ngành khác và các đơn
+vị cấp huyện, cấp xã trên địa bàn tỉnh
+- Các Sở, Ban, ngành khác và các đơn vị
+cấp huyện, cấp xã có trách nhiệm chủ trì/phối hợp với Sở Thông tin và Truyền
+thông cùng cơ quan liên quan triển khai các dự án thuộc phạm vi phân công căn cứ
+trên nội dung Kiến trúc CQĐT tỉnh
+Bình Dương, đồng thời, phối hợp với các đơn vị khác trong việc thực hiện các dự
+án liên quan đến nhiều Sở, Ban, ngành và các dự án dùng chung của toàn tỉnh, đặc
+biệt là các dự án cung cấp dịch vụ công trực tuyến mức độ 3, mức độ 4 cho công
+dân, doanh nghiệp có liên thông quy trình;
+- Phối hợp với Sở Thông tin và Truyền
+thông để xây dựng kế hoạch thực hiện hàng năm cho các công việc, dự án được
+giao, xác định quy mô, phạm vi, nhu cầu nguồn lực, giải pháp công nghệ, các bước
+thực hiện cụ thể trình UBND tỉnh phê duyệt;
+- Phối hợp với Sở Thông tin và Truyền
+thông tổ chức khảo sát, đánh giá toàn bộ hiện trạng hạ tầng kỹ thuật CNTT cùng
+các yêu cầu, nhu cầu đầu tư ứng dụng CNTT để phục vụ triển khai các chương
+trình/dự án đề xuất trong Kiến trúc CQĐT tỉnh Bình Dương;
+- Phối hợp với Sở Thông tin và Truyền
+thông, Sở Nội vụ, Sở Lao động - Thương binh và Xã hội rà soát nguồn nhân lực
+CNTT hiện có để đề xuất kế hoạch, phương án bổ sung, phát triển nguồn nhân lực
+CNTT đảm bảo đáp ứng cả về chất lượng, số lượng phục vụ tham gia triển khai Kiến trúc CQĐT tỉnh;
+- Nghiên cứu các nguyên tắc định hướng
+áp dụng vào các hoạt động, dự án, đề xuất của đơn vị liên quan đến việc xây dựng
+CQĐT, trong đó, đặc biệt quan tâm xây dựng lộ trình cung cấp các sản phẩm, dịch
+vụ đảm bảo các lợi ích đến được với mọi tầng lớp nhân dân;
+- Tổ chức triển khai dự án trên cơ sở
+các quy định và hướng dẫn của UBND tỉnh và Sở Thông tin và Truyền thông, đảm
+bảo tuân thủ Kiến trúc CQĐT tỉnh Bình Dương, chịu trách nhiệm thực hiện các dự
+án được phân giao
+và
+định kỳ báo cáo kết quả, tiến độ thực hiện;
+- Chủ động tham mưu cho UBND tỉnh ban
+hành những cơ chế, chính sách tạo điều kiện thuận lợi cho việc phát triển
+CQĐT tỉnh Bình Dương;
+- Thường xuyên tổng kết kinh nghiệm thực
+tiễn, hiệu quả, khó khăn, vướng mắc trong quá trình thực hiện, báo cáo
+UBND tỉnh, nhất là các vấn đề liên quan đến nâng cao chất lượng phục vụ
+công dân, doanh nghiệp và phát triển bền vững;
+- Phối hợp với Sở Thông tin và Truyền
+thông cùng các cơ quan liên quan thực hiện kiểm tra, đánh giá về kết quả, hiệu
+quả triển khai Kiến trúc CQĐT định kỳ hàng
+năm để báo cáo, tham mưu UBND tỉnh về việc đề xuất thay đổi nội dung dự
+án đầu tư, lộ trình, mức độ ưu tiên... đảm bảo phù hợp với tình hình, nhu cầu
+thực tế của cơ quan, đơn vị.
+g) Các tổ chức đoàn thể, hiệp hội khác
+- Phối hợp với các Sở Thông tin và
+Truyền thông và các Sở, Ban, ngành liên quan vận động, tuyên truyền, nâng cao ý
+thức của người dân về ứng dụng CNTT trong hoạt động của CQĐT;
+- Đóng vai trò là cầu nối giữa người
+dân và các cấp chính quyền, tạo điều kiện để người dân tham gia và đóng góp ý kiến
+vào các chương trình, dự án xây dựng Kiến trúc CQĐT tỉnh Bình Dương.
+Điều 2. Quyết định này có hiệu lực kể từ ngày ký. Chánh Văn phòng Ủy
+ban nhân dân tỉnh, Thủ trưởng các Sở, Ban, ngành, Chủ tịch Ủy ban nhân dân các
+huyện, thị xã, thành phố; Thủ trưởng các cơ quan, đơn vị liên quan chịu trách
+nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>

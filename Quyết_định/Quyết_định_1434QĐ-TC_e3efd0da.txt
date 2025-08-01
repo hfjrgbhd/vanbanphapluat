@@ -1,0 +1,144 @@
+Index: 218848
+Tiêu đề: Quyết định 1434/QĐ-TCHQ năm 2017 Quy định về yêu cầu kỹ thuật phục vụ việc kết nối với cổng thông tin tờ khai hải quan điện tử do Tổng cục trưởng Tổng cục Hải quan ban hành
+Loại văn bản: Quyết định
+Số hiệu: 1434/QĐ-TCHQ
+Ngày ban hành: 26/04/2017
+Ngày hiệu lực: Đã biết
+Người ký: Nguyễn Công Bình
+Nơi ban hành: Tổng cục Hải quan
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+BAN
+HÀNH QUY ĐỊNH VỀ YÊU CẦU KỸ THUẬT PHỤC VỤ VIỆC KẾT NỐI VỚI CỔNG THÔNG TIN TỜ
+KHAI HẢI QUAN ĐIỆN TỬ
+
+TỔNG CỤC TRƯỞNG TỔNG CỤC HẢI QUAN
+Căn cứ Luật giao dịch điện tử ngày 29
+tháng 11 năm 2005;
+Căn cứ Luật công nghệ thông tin ngày
+29 tháng 6 năm 2006;
+Căn cứ Luật hải quan
+ngày 23 tháng 6 năm 2014;
+Căn cứ Quyết định số 65/2015/QĐ-TTg ngày 17
+tháng 12 năm 2015 của Thủ tướng Chính phủ quy định chức năng, nhiệm vụ, quyền hạn
+và cơ cấu tổ chức của Tổng cục Hải quan trực thuộc Bộ Tài chính;
+Căn cứ Quyết định số 33/2016/QĐ-TTg
+ngày 19 tháng 8 năm 2016 của Thủ tướng Chính phủ ban hành Quy chế cung cấp, sử
+dụng thông tin tờ khai hải quan điện tử;
+Xét đề nghị của Cục trưởng Cục Công
+nghệ thông tin và Thống kê Hải quan,
+QUYẾT ĐỊNH:
+Điều 1. Ban
+hành kèm theo Quyết định này “Quy định về yêu cầu kỹ thuật phục vụ việc kết nối
+với cổng thông tin tờ khai hải quan điện tử".
+Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.
+Điều 3. Cục trưởng Cục Công nghệ thông tin và Thống kê hải quan chịu
+trách nhiệm thi hành Quyết định này./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+YÊU
+CẦU KỸ THUẬT PHỤC VỤ VIỆC KẾT NỐI VỚI CỔNG THÔNG TIN TỜ KHAI HẢI QUAN ĐIỆN TỬ
+ (Ban
+hành kèm theo Quyết định số 1434/QĐ-TCHQ ngày 26 tháng 4 năm 2017 của
+Tổng cục trưởng Tổng cục Hải
+quan)
+Chương 1
+QUY
+ĐỊNH CHUNG
+Điều 1. Phạm
+vi điều chỉnh
+Quy định này quy định về yêu cầu kỹ
+thuật phục vụ việc kết nối giữa hệ thống thông tin của cơ quan liên quan với cổng
+thông tin tờ khai hải quan điện tử (sau đây gọi tắt là cổng thông tin hải quan)
+để cung cấp, sử dụng thông tin tờ khai hải quan điện tử.
+Điều 2. Đối
+tượng áp dụng
+Hệ thống thông tin của cơ quan hải
+quan và Hệ thống thông tin của cơ quan liên quan thực hiện kết nối để cung cấp,
+sử dụng thông tin tờ khai hải quan điện tử.
+Chương II
+YÊU
+CẦU KỸ THUẬT PHỤC VỤ VIỆC KẾT NỐI VỚI CỔNG THÔNG TIN HẢI QUAN
+Điều 3. Tiêu
+chuẩn chung
+1. Phương thức kết nối: Hệ thống thông
+tin của cơ quan liên quan thực hiện kết nối với cổng thông tin hải quan thông
+qua địa chỉ Web Service do Tổng cục Hải quan quy định và triển khai trên
+Internet.
+2. Phương thức xác thực: Xác thực trên
+ứng dụng kèm theo thông tin của chữ ký số. Các cơ quan liên quan phải cung cấp
+thông tin chữ ký số sử dụng để thực hiện nghiệp vụ xác thực, bảo mật.
+3. Kiểu thông điệp trao đổi: XML
+(eXtensible Markup Language) data format.
+4. Phương thức mã hóa dữ liệu: Base 64
+Encoding.
+5. Yêu cầu kỹ thuật về cơ chế trao đổi:
+a) Yêu cầu về giao thức kết nối trao đổi
+thông tin: đóng gói SOAP trao đổi qua https.
+
+
+
+
+b) Cổng thông tin hải quan chấp nhận tần
+suất yêu cầu tra cứu (request) 5 giây/1 lần. Những kết nối với tần suất cao
+hơn (từ lần thứ 2 trong vòng 5 giây của đối tượng đang kết nối) sẽ bị cổng
+thông tin từ chối để giảm thiểu các rủi ro bảo vệ hệ thống.
+Điều 4. Các loại
+thông điệp
+Các loại thông điệp được trao đổi trên
+hệ thống gồm có:
+<jsontable name="bang_2"> </jsontable>
+1. Chuẩn XML của Thông điệp RQ1
+<jsontable name="bang_3"> </jsontable>
+2. Chuẩn XML của Thông điệp RP1
+<jsontable name="bang_4"> </jsontable>
+3. Chuẩn XML của Thông điệp RQ2
+<jsontable name="bang_5"> </jsontable>
+4. Chuẩn XML của Thông điệp RP2 
+<jsontable name="bang_6"> </jsontable>
+
+
+
+
+Điều 5. Quy trình
+trao đổi thông điệp
+1. Thông điệp sử dụng chuẩn XML.
+2. Chuẩn thông điệp gửi được hệ thống
+thông tin của cơ quan liên quan gửi đến Web Service nhận của Tổng cục Hải quan.
+Chuẩn thông điệp gửi được chia thành 02 loại là RQ1, và RQ2, như mô tả tại Mục
+2.
+3. Chuẩn thông điệp phản hồi được hệ
+thống thông tin của Tổng cục Hải quan phản hồi cho hệ thống thông tin của cơ
+quan liên quan khi nhận được thông điệp gửi. Chuẩn thông điệp phản hồi
+chứa các thông tin đã nhận thành công hoặc có lỗi.
+4. Sơ đồ quy trình trao đổi thông điệp:
+
+
+
+
+Điều 7. Bổ sung nội
+dung cung cấp thông tin tờ khai hải quan điện tử
+Trường hợp Tổng cục Hải quan chấp
+đề nghị bổ sung nội dung cung cấp thông tin tờ khai hải quan điện tử của cơ
+quan liên quan, hai bên cùng thống nhất các chỉ tiêu thông tin bổ sung vào chuẩn thông điệp
+RP2 quy định tại khoản 4 Điều 4 và mô tả Web Service quy định tại Điều 6 của Quy
+định này.
+Chương III
+TỔ
+CHỨC THỰC HIỆN
+Điều 8. Trách nhiệm của
+Cục Công nghệ thông tin và Thống kê hải quan
+1. Xây dựng, triển khai, duy trì địa
+chỉ Web Service để phục vụ việc kết nối với Cổng thông tin hải
+quan.
+2. Phổ biến, hướng dẫn và giải quyết vướng
+mắc việc thực hiện các nội dung của quy định này.
+3. Chủ trì thực hiện việc khảo sát hệ
+thống thông tin của bên sử dụng thông tin để kiểm tra việc đáp ứng các yêu cầu
+kỹ thuật của quy định này trong trường hợp phát sinh thủ tục đăng ký kết nối hệ
+thống của bên sử dụng thông tin với Cổng thông tin hải quan.

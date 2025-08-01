@@ -1,0 +1,231 @@
+Index: 28719
+Tiêu đề: Quyết định 1081/2006/QĐ-UBND Quy định về tên miền và địa chỉ IP cho hệ thống thông tin điện tử của Ủy ban nhân dân thành phố Hải Phòng
+Loại văn bản: Quyết định
+Số hiệu: 1081/2006/QĐ-UBND
+Ngày ban hành: 18/05/2006
+Ngày hiệu lực: Đã biết
+Người ký: Dương Anh Điền
+Nơi ban hành: Thành phố Hải Phòng
+--------------------------------------------------
+NỘI DUNG:
+<jsontable name="bang_0"> </jsontable>
+ 
+QUYẾT ĐỊNH
+V/V: BAN HÀNH QUY ĐỊNH TÊN MIỀN VÀ ĐỊA CHỈ IP CHO HỆ THỐNG
+THÔNG TIN ĐIỆN TỬ CỦA ỦY BAN NHÂN DÂN THÀNH PHỐ HẢI PHÒNG.
+ỦY BAN NHÂN DÂN THÀNH PHỐ HẢI PHÒNG
+Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy
+ban nhân dân;
+Căn cứ Quyết định số 112/2001/QĐ-TTg ngày
+25/7/2001 của Thủ tướng Chính phủ phê duyệt Đề án tin học hóa quản lý hành
+chính Nhà nước giai đoạn 2001 - 2005;
+Căn cứ Quyết định số 1954/QĐ-UB ngày
+30/8/2002 của Ủy ban nhân dân thành phố Hải Phòng về việc phê duyệt Đề án tin học
+hóa quản lý hành chính Nhà nước thành phố Hải Phòng giai đoạn 2001 - 2005;
+Xét đề nghị của ông Chánh Văn phòng Uỷ ban
+nhân dân thành phố tại Tờ trình số 232/VP-TTTT ngày 05 tháng 5 năm 2006,
+QUYẾT ĐỊNH :
+Điều 1. Ban hành kèm theo Quyết
+định này “Quy định tên miền và địa chỉ IP cho Hệ thống thông tin điện tử của Ủy
+ban nhân dân thành phố Hải Phòng”.
+Điều 2. Các ông (bà) Chánh Văn
+phòng Ủy ban nhân dân thành phố; Giám đốc các Sở, Thủ trưởng các ban, ngành, đoàn
+thể; Chủ tịch Ủy ban nhân dân các quận, huyện, thị xã có trách nhiệm thi hành
+Quyết định này.
+Quyết định này có hiệu lực sau 10
+ngày kể từ ngày ký./.
+ 
+<jsontable name="bang_1"> </jsontable>
+ 
+QUY ĐỊNH
+TÊN MIỀN VÀ ĐỊA CHỈ IP CHO HỆ THỐNG THÔNG TIN
+ĐIỆN TỬ CỦA ỦY BAN NHÂN DÂN THÀNH PHỐ HẢI PHÒNG
+(Ban hành kèm theo Quyết định
+số: 1081/2006/QĐ-UBND ngày 18/5/2006 của Ủy ban nhân dân thành phố Hải Phòng)
+Chương I
+NHỮNG QUY ĐỊNH CHUNG
+Điều 1. Phạm
+vi và đối tượng áp dụng.
+Bản quy định này áp dụng cho việc quản
+lý tên miền và phân bổ địa chỉ IP của các máy tính trong hệ thống thông tin điện
+tử (mạng tin học diện rộng) của Uỷ ban nhân dân thành phố Hải Phòng(gọi tắt là
+Hệ thống mạng HPNet) để sử dụng, khai thác và trao đổi thông tin với Hệ thống
+thông tin điện tử của thành phố, với mạng tin học diện rộng của Chính phủ
+(CPNet) và mạng Internet. 
+Điều 2. Giải
+thích thuật ngữ.
+Các thuật ngữ dùng trong Quy định
+này được hiểu như sau:
+1. “Địa chỉ IP” là tập hợp các
+nhóm chữ số thập phân cách nhau bằng dấu “.” để phân biệt các máy tính kết nối
+trong Hệ thống mạng HPNet gọi tắt là địa chỉ IP.
+2. “Tên miền” là tập hợp các nhóm
+chữ, chữ số, ký tự cách nhau bằng dấu “.” để phân biệt các máy chủ trong trong
+Hệ thống mạng HPNet của thành phố Hải Phòng được đăng ký trên mạng Internet hoặc
+mạng CPNet, gọi tắt là tên miền.
+Chương II
+TÊN MIỀN VÀ ĐỊA
+CHỈ IP
+Điều 3. Tên miền
+của Ủy ban nhân dân thành phố Hải Phòng.
+1. Tên miền của Ủy ban nhân dân
+thành phố Hải Phòng trên mạng Internet là: HAIPHONG.GOV.VN
+2. Tên miền của Ủy ban nhân dân
+thành phố Hải Phòng trên mạng tin học diện rộng CPNet của Chính phủ là: HAIPHONG.EGOV.VN
+3. Qui định tên miền của các đơn vị
+hành chính trực thuộc Ủy ban nhân dân thành phố Hải Phòng trong mạng HPNet được
+liệt kê trong phụ lục 01 kèm theo Quy định này.
+Điều 4. Địa chỉ
+IP của Ủy ban nhân dân thành phố Hải Phòng.
+Vùng địa chỉ IP của Ủy ban nhân
+dân thành phố Hải Phòng sử dụng theo quy định của mạng tin học diện rộng CPNet
+của Chính phủ từ : 10.90.0.0 (10.90.0.0-255) đến 10.91.0.0 (10.91.0.0-255).
+Chương III
+QUẢN LÝ TÊN MIỀN,
+PHÂN BỔ VÀ SỬ DỤNG ĐỊA CHỈ IP
+Điều 5. Quản
+lý tên miền.
+Giao cho Văn phòng Ủy ban nhân dân
+thành phố quản lý mọi hoạt động liên quan đến tên miền trong Hệ thống mạng
+HPNet của thành phố Hải Phòng nêu tại Điều 3 Quy định này và có trách nhiệm:
+1. Đăng ký và duy trì tên miền của
+Ủy ban nhân dân thành phố Hải Phòng trên mạng Internet với Bộ Bưu chính Viễn
+thông.
+2. Quản lý và sử dụng tên miền của
+Ủy ban nhân dân thành phố Hải Phòng trong mạng CPNet theo đúng quy định của Nhà
+nước.
+3. Thông báo cho các đơn vị trực
+thuộc Ủy ban nhân dân thành phố biết tên miền trên mạng Internet và tên miền
+trong mạng CPNet của Ủy ban nhân dân thành phố Hải Phòng.
+4. Quản lý, cấp phát và duy trì
+tên miền trong Hệ thống mạng HPNet cho các đơn vị trực thuộc Ủy ban nhân dân
+thành phố Hải Phòng và hướng dẫn các đơn vị sử dụng tên miền được cấp (phụ lục
+01) theo quy định và hướng dẫn của Ban Điều hành Đề án 112 của Chính phủ.
+5. Hàng năm, lập dự toán kinh phí
+cho việc quản lý, đăng ký và duy trì tên miền của Ủy ban nhân dân thành phố
+trên mạng Internet trình Ủy ban nhân dân thành phố Hải Phòng phê duyệt.
+Điều 6. Quản
+lý địa chỉ IP.
+Giao cho Văn phòng Ủy ban nhân dân
+thành phố quản lý, cấp phát thống nhất các vùng địa chỉ IP cho các đơn vị trực
+thuộc Uỷ ban nhân dân thành phố Hải Phòng (phụ lục 02) trong Hệ thống mạng
+HPNet theo quy định chung của Chính phủ được nêu tại Điều 4 Quy định này và có
+trách nhiệm:
+1. Hướng dẫn các đơn vị trực thuộc
+Ủy ban nhân dân thành phố sử dụng, quản lý địa chỉ IP theo quy định.
+2. Thực hiện cấp phát, thu hồi,
+thay đổi địa chỉ IP cho các mạng máy tính trong Hệ thống mạng HPNet.
+3. Khai báo, cài đặt địa chỉ IP hoặc
+vùng địa chỉ IP cho các đơn vị sử dụng.
+Điều 7. Phân bổ
+vùng địa chỉ IP.
+1. Các mạng LAN của các đơn vị trực
+thuộc Ủy ban nhân dân thành phố được Văn phòng Ủy ban nhân dân thành phố cấp một
+vùng địa chỉ IP (phụ lục 02) để kết nối với Hệ thống mạng HPNet.
+2. Qui định vùng địa chỉ IP của
+các đơn vị trực thuộc Ủy ban nhân dân thành phố được liệt kê trong phụ lục 02
+kèm theo Quy định này.
+Điều 8. Quy định
+việc quản lý, sử dụng tên miền và địa chỉ IP.
+1. Các đơn vị có trách nhiệm quản
+lý, sử dụng tên miền và địa chỉ IP để phục vụ việc cung cấp, khai thác và xử lý
+thông tin trong Hệ thống mạng HPNet và mạng diện rộng CPNet của Chính phủ.
+2. Khi các đơn vị không có nhu cầu
+sử dụng tên miền và địa chỉ IP phải có trách nhiệm thông báo cho Văn phòng Ủy
+ban nhân dân thành phố biết.
+Điều 9. Xử lý
+vi phạm.
+1. Văn phòng Ủy ban nhân dân thành
+phố được phép hủy bỏ quyền sử dụng tên miền và thu hồi địa chỉ IP của các đơn vị
+nếu các đơn vị đó vi phạm một trong các trường hợp sau đây:
+- Sử dụng sai mục đích và sai quy
+định của Chính phủ, Ban Điều hành Đề án 112 của Chính phủ.
+- Tự ý cấp phát cho các đơn vị hoặc
+tổ chức khác không thuộc phạm vi áp dụng của quy định này.
+2. Nghiêm cấm các đơn vị tự ý thay
+đổi tên miền và địa chỉ IP của đơn vị mình dưới bất kỳ hình thức nào. Mọi vi phạm
+sẽ bị xử lý theo quy định của pháp luật.
+Chương IV
+ĐIỀU KHOẢN THI
+HÀNH
+Điều 10. Tổ
+chức thực hiện.
+1. Văn phòng Ủy ban nhân dân thành
+phố chủ trì, giao cho Trung tâm Thông tin - Tin học kết, phối hợp với các ngành
+có liên quan để hướng dẫn và tổ chức thực hiện quy định này.
+2. Thủ trưởng các Sở, Ban, ngành,
+Chủ tịch Uỷ ban nhân dân các quận, huyện, thị xã chỉ đạo các đơn vị trong phạm
+vi quản lý tham gia vào Hệ thống mạng HPNet có trách nhiệm tổ chức thực hiện
+nghiêm quy định này. Đơn vị, cá nhân nào vi phạm phải chịu trách nhiệm theo quy
+định của pháp luật hiện hành.
+3. Trong quá trình thực hiện, nếu
+có những vấn đề vướng mắc cần sửa đổi, bổ sung, đề nghị các đơn vị thông báo kịp
+thời về Văn phòng Ủy ban nhân dân thành phố (qua Trung tâm Thông tin - Tin học)
+để tổng hợp trình Ủy ban nhân dân thành phố xem xét, quyết định./.
+ 
+PHỤ LỤC 01
+QUY ĐỊNH TÊN MIỀN TRONG MẠNG TIN HỌC DIỆN
+RỘNG CPNET TẠI THÀNH PHỐ HẢI PHÒNG
+(Kèm theo
+Quyết định số: 1081/2006/QĐ-UB ngày 18/05/2006 của Ủy ban nhân dân thành phố Hải
+Phòng)
+1. Tên miền chung:
+Thành phố Hải Phòng được sử dụng một
+tên miền chung trong hệ thống mạng diện rộng CPNet của Chính phủ là: HAIPHONG.egov.vn
+2. Tên miền của các đơn vị trực
+thuộc (57 đơn vị):
+2.1. Các Sở, Ban, ngành thành
+phố (43 đơn vị):
+<jsontable name="bang_2"> </jsontable>
+2.2. Các quận, huyện, thị xã
+(14 đơn vị):
+<jsontable name="bang_3"> </jsontable>
+ 
+PHỤ LỤC 02
+PHÂN
+BỔ ĐỊA CHỈ IP TRONG MẠNG TIN HỌC DIỆN RỘNG HPNET CỦA UBND THÀNH PHỐ HẢI PHÒNG
+1. Vùng địa chỉ IP của thành phố:
+Thành phố Hải Phòng được sử dụng
+vùng địa chỉ IP trong hệ thống mạng CPNet gồm 2 lớp địa chỉ IP Class B từ:
+10.90.0.0 - 10.91.0.0, trong đó:
++ Vùng địa chỉ IP Class B thứ nhất:
+10.90.0.0 được sử dụng để cấp phát cho các đơn vị hành chính thuộc thành phố Hải
+Phòng.
++ Vùng địa chỉ IP Class B thứ hai:
+10.91.0.0 được sử dụng để cấp phát cho các đơn vị thuộc chủ thể khác nhưng có
+trụ sở đóng trên địa bàn thành phố Hải Phòng.
+2. Địa chỉ IP của các đơn vị
+trên địa bàn thành phố Hải Phòng (57 đơn vị):
+Mỗi đơn vị được cấp 2 lớp địa chỉ
+IP Class C tương đương 508 địa chỉ IP, bắt đầu từ lớp địa chỉ IP: 10.90.16.0.
+Riêng Văn phòng Uỷ ban nhân dân
+thành phố được cấp phát 15 lớp địa chỉ IP Class C tương đương 3.810 địa chỉ IP
+từ 10.90.1.0 đến 10.90.15.0. (Netmask chung của CPNet là : 255.255.255.0)
+<jsontable name="bang_4"> </jsontable>
+3. Quy định riêng địa chỉ IP
+cho Trung tâm Tích hợp dữ liệu thành phố:
+1. Địa chỉ IP của Trung tâm Tích hợp
+dữ liệu thành phố Hải Phòng quản lý vùng địa chỉ từ 10.90.250.0 đến 10.90.254.0.
+Trung tâm sử dụng subnet 10.90.254.0/24; Các cổng truy cập điện thoại
+là 10.90.254.129-159/27; Mạng không dây là: 10.90.253.0/24;....
+2. Hệ thống mạng truy cập của
+thành phố Hải Phòng sử dụng vùng địa chỉ từ 10.90.24N.0/24 (N=[0-9]).
+N=0 đối với mạng do Cục Bưu điện Trung ương cấp; N=1 đối với mạng Ethernet kéo
+dài; N=2 đối với mạng SH.DSL; N=3 đối với mạng ADSL; N=4 đối với mạng không
+dây,...
+3. Cổng địa chỉ kết nối giữa Trung
+tâm tích hợp dữ liệu thành phố Hải Phòng với mạng truy cập là : 10.90.24N.10/24
+(N=[0-9])
+4. Cổng địa chỉ kết nối giữa các
+đơn vị hành chính với mạng truy cập là : 10.90.24N.yyy/24 (N=[0-9])
+4. Quy định phân bổ chi tiết địa
+chỉ IP tại từng đơn vị hành chính (xxx):
+1. Địa chỉ IP cho gateway : 10.90.xxx.1
+và 10.90.xxx.2
+2. Địa chỉ IP cho các thiết bị mạng
+: Từ 10.90.xxx.3 đến 10.90.xxx.15
+3. Địa chỉ IP cho các máy trạm :
+- Từ 10.90.0.16
+đến 10.90.xxx.254
+- Không sử dụng 2
+địa chỉ : 10.90.xxx.0 và 10.90.xxx.255
